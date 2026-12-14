@@ -63,7 +63,7 @@ def test_filter_trusted_orders_and_caps():
 
 
 def test_en_urls_groups_sites_and_sections():
-    urls = sources.en_urls("生成AI", "generative AI", POLICY)
+    urls = sources.en_urls("生成AI", "generative AI", POLICY, group=5)
     assert len(urls) == 3 and "site%3Aa.com" in urls[0] and "site%3Af.com" in urls[1]
     assert sources.en_urls("国際", "", POLICY) == [sources.feed_url("国際", "en", section=True)]
     assert "q=Japan" in sources.en_urls("国内", "", POLICY)[-1]

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import re
+import sys
 import time
 import unicodedata
 from datetime import datetime, timedelta, timezone
@@ -123,8 +124,16 @@ def dedupe(items: list[dict], seen: set[str] | None = None, limit: int | None = 
     return out
 
 
-def _get(url: str) -> list[dict]:
-    resp = httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=30, follow_redirects=True)
+def log(msg: str) -> None:
+    print(msg, file=sys.stderr, flush=True)
+
+
+def _get(url: str, retries: int = 3) -> list[dict]:
+    for attempt in range(retries + 1):
+        resp = httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=30, follow_redirects=True)
+        if resp.status_code != 429 or attempt == retries:
+            break
+        time.sleep(10 * (attempt + 1))
     resp.raise_for_status()
     return parse_feed(resp.content)
 
@@ -142,8 +151,8 @@ def filter_trusted(items: list[dict], policy: dict, per_domain: int = 4) -> list
     return sorted(out, key=lambda it: it["tier"] != "S")
 
 
-def en_urls(topic: str, query_en: str, policy: dict, group: int = 5) -> list[str]:
-    """海外ニュースの取得URL。主要媒体は site: 指定（5媒体ずつ）で確実に拾い、加えて通常検索も行う。"""
+def en_urls(topic: str, query_en: str, policy: dict, group: int = 8) -> list[str]:
+    """海外ニュースの取得URL。主要媒体は site: 指定（8媒体ずつ）で確実に拾い、加えて通常検索も行う。"""
     if topic in SECTIONS and topic not in EN_SECTION_QUERY:
         return [feed_url(topic, "en", section=True)]
     q = EN_SECTION_QUERY.get(topic, query_en)
@@ -163,8 +172,11 @@ def fetch_candidates(topic: str, policy: dict, query_en: str | None = None, quer
     ja = filter_trusted(_get(feed_url(topic if is_section else query_ja or topic, "ja", section=is_section)), policy)
     en_raw: list[dict] = []
     for url in en_urls(topic, query_en or topic, policy):
-        en_raw += _get(url)
-        time.sleep(0.5)
+        try:
+            en_raw += _get(url)
+        except httpx.HTTPError as e:
+            log(f"  海外検索の一部に失敗: {e}")
+        time.sleep(1)
     en = filter_trusted(dedupe([it for it in en_raw if classify(it.get("domain", ""), policy)]), policy)
     for it in en:
         it["lang"] = "en"
