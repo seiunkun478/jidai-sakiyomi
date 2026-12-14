@@ -10,7 +10,7 @@ import httpx
 
 TIMEOUT = 180
 DEFAULT_MODELS = {
-    "gemini": "gemini-2.5-flash",
+    "gemini": "gemini-flash-latest",
     "openai": "gpt-4.1-mini",
     "anthropic": "claude-sonnet-4-5",
 }
