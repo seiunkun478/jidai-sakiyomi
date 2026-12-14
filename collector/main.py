@@ -12,6 +12,7 @@ from collector.llm import LLM
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "topics.json"
+SOURCES = ROOT / "config" / "sources.json"
 DATA_DIR = ROOT / "site" / "data"
 JST = timezone(timedelta(hours=9))
 SECTION_NAMES = {"interests": "自分の興味", "general": "時事・ビジネス"}
@@ -36,16 +37,23 @@ def load_previous(date: str) -> dict | None:
     return None
 
 
-def build_digest(cfg: dict, llm: LLM, date: str) -> dict:
+def build_digest(cfg: dict, llm: LLM, date: str, policy: dict) -> dict:
     seen: set[str] = set()
     sections: dict[str, list] = {}
     errors = []
+    try:
+        queries = analyze.search_queries(llm, [t for t in cfg["interests"] + cfg["general"] if t not in sources.SECTIONS])
+    except Exception as e:
+        log(f"検索キーワード作成に失敗（テーマ名のまま検索）: {e}")
+        queries = {}
     for key in ("interests", "general"):
         sections[key] = []
         for topic in cfg[key]:
             log(f"[{SECTION_NAMES[key]}] {topic}")
             try:
-                cands = sources.fetch_candidates(topic, seen=seen)
+                q = queries.get(topic, {})
+                cands = sources.fetch_candidates(topic, policy, q.get("en"), q.get("ja"), seen=seen)
+                log(f"  候補: 国内{sum(c['lang'] == 'ja' for c in cands)}件 / 海外{sum(c['lang'] == 'en' for c in cands)}件")
                 items = analyze.analyze_topic(llm, SECTION_NAMES[key], topic, cands, cfg["items_per_topic"])
             except Exception as e:  # 1テーマの失敗で全体を止めない
                 log(f"  失敗: {e}")
@@ -85,7 +93,8 @@ def main(argv: list[str] | None = None) -> int:
 
     llm = LLM(provider=args.provider)
     log(f"LLM: {llm.provider}/{llm.model}")
-    digest = build_digest(load_config(), llm, args.date)
+    policy = json.loads(SOURCES.read_text(encoding="utf-8"))
+    digest = build_digest(load_config(), llm, args.date, policy)
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     (DATA_DIR / f"{args.date}.json").write_text(json.dumps(digest, ensure_ascii=False, indent=1), encoding="utf-8")
     update_index()

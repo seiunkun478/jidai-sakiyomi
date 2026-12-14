@@ -11,10 +11,10 @@ from urllib.parse import quote_plus
 import feedparser
 import httpx
 
-GN_PARAMS = "hl=ja&gl=JP&ceid=JP:ja"
-GN_SEARCH = "https://news.google.com/rss/search?q={q}+when:1d&" + GN_PARAMS
-GN_SECTION = "https://news.google.com/rss/headlines/section/topic/{section}?" + GN_PARAMS
-GN_TOP = "https://news.google.com/rss?" + GN_PARAMS
+EDITIONS = {"ja": "hl=ja&gl=JP&ceid=JP:ja", "en": "hl=en-US&gl=US&ceid=US:en"}
+GN_SEARCH = "https://news.google.com/rss/search?q={q}+when:1d&{params}"
+GN_SECTION = "https://news.google.com/rss/headlines/section/topic/{section}?{params}"
+GN_TOP = "https://news.google.com/rss?{params}"
 
 # 時事・ビジネス欄のプリセット名 → Google News のセクション
 SECTIONS = {
@@ -29,15 +29,41 @@ SECTIONS = {
     "スポーツ": "SPORTS",
 }
 
+# 海外版で「国内」は日本関連のニュースを検索する
+EN_SECTION_QUERY = {"国内": "Japan"}
+
 USER_AGENT = "Mozilla/5.0 (compatible; jidai-sakiyomi/1.0)"
 MAX_AGE = timedelta(hours=36)
 
 
-def feed_url(topic: str) -> str:
-    if topic in SECTIONS:
-        section = SECTIONS[topic]
-        return GN_SECTION.format(section=section) if section else GN_TOP
-    return GN_SEARCH.format(q=quote_plus(topic))
+def feed_url(query: str, lang: str = "ja", section: bool = False) -> str:
+    params = EDITIONS[lang]
+    if section:
+        code = SECTIONS[query]
+        return GN_SECTION.format(section=code, params=params) if code else GN_TOP.format(params=params)
+    return GN_SEARCH.format(q=quote_plus(query), params=params)
+
+
+def domain_of(url: str) -> str:
+    host = re.sub(r"^https?://", "", url or "").split("/")[0].lower()
+    return host[4:] if host.startswith("www.") else host
+
+
+def _matches(domain: str, entry: str) -> bool:
+    entry = entry.lower()
+    if entry.startswith("."):
+        return domain.endswith(entry)
+    return domain == entry or domain.endswith("." + entry)
+
+
+def classify(domain: str, policy: dict) -> str | None:
+    """信頼度ランク（S/A）を返す。ブロック対象・リスト外は None（収集しない）。"""
+    if not domain or any(_matches(domain, d) for d in policy.get("blocked", [])):
+        return None
+    for tier in ("S", "A"):
+        if any(_matches(domain, d) for d in policy.get("tiers", {}).get(tier, {}).get("domains", [])):
+            return tier
+    return None
 
 
 def _strip_tags(s: str) -> str:
@@ -59,7 +85,8 @@ def parse_feed(xml: str | bytes, now: datetime | None = None) -> list[dict]:
     parsed = feedparser.parse(xml)
     items = []
     for e in parsed.entries:
-        source = (e.get("source") or {}).get("title", "")
+        src = e.get("source") or {}
+        source = src.get("title", "")
         title = _split_source(e.get("title", "").strip(), source)
         if not title:
             continue
@@ -74,6 +101,7 @@ def parse_feed(xml: str | bytes, now: datetime | None = None) -> list[dict]:
         items.append({
             "title": title,
             "source": source,
+            "domain": domain_of(src.get("href", "")),
             "url": e.get("link", ""),
             "published": published.isoformat() if published else None,
             "snippet": snippet[:300],
@@ -93,7 +121,51 @@ def dedupe(items: list[dict], seen: set[str] | None = None) -> list[dict]:
     return out
 
 
-def fetch_candidates(topic: str, limit: int = 25, seen: set[str] | None = None) -> list[dict]:
-    resp = httpx.get(feed_url(topic), headers={"User-Agent": USER_AGENT}, timeout=30, follow_redirects=True)
+def _get(url: str) -> list[dict]:
+    resp = httpx.get(url, headers={"User-Agent": USER_AGENT}, timeout=30, follow_redirects=True)
     resp.raise_for_status()
-    return dedupe(parse_feed(resp.content), seen)[:limit]
+    return parse_feed(resp.content)
+
+
+def filter_trusted(items: list[dict], policy: dict, per_domain: int = 4) -> list[dict]:
+    """信頼できる媒体だけを残し、S→Aの順、同一媒体は最大 per_domain 件に絞る。"""
+    counts: dict[str, int] = {}
+    out = []
+    for it in items:
+        tier = classify(it.get("domain", ""), policy)
+        if not tier or counts.get(it["domain"], 0) >= per_domain:
+            continue
+        counts[it["domain"]] = counts.get(it["domain"], 0) + 1
+        out.append({**it, "tier": tier})
+    return sorted(out, key=lambda it: it["tier"] != "S")
+
+
+def en_urls(topic: str, query_en: str, policy: dict, group: int = 5) -> list[str]:
+    """海外ニュースの取得URL。主要媒体は site: 指定（5媒体ずつ）で確実に拾い、加えて通常検索も行う。"""
+    if topic in SECTIONS and topic not in EN_SECTION_QUERY:
+        return [feed_url(topic, "en", section=True)]
+    q = EN_SECTION_QUERY.get(topic, query_en)
+    sites = policy.get("global_search_sites", [])
+    urls = [
+        feed_url(f"{q} ({' OR '.join('site:' + s for s in sites[i:i + group])})", "en")
+        for i in range(0, len(sites), group)
+    ]
+    return urls + [feed_url(q, "en")]
+
+
+def fetch_candidates(topic: str, policy: dict, query_en: str | None = None, query_ja: str | None = None,
+                     limit: int = 20, seen: set[str] | None = None) -> list[dict]:
+    """国内（日本語）と海外（英語）の両方から、信頼できる媒体の記事候補を集める。"""
+    seen = seen if seen is not None else set()
+    is_section = topic in SECTIONS
+    ja = filter_trusted(_get(feed_url(topic if is_section else query_ja or topic, "ja", section=is_section)), policy)
+    en_raw: list[dict] = []
+    for url in en_urls(topic, query_en or topic, policy):
+        en_raw += _get(url)
+        time.sleep(0.5)
+    en = filter_trusted(dedupe(en_raw), policy)
+    for it in en:
+        it["lang"] = "en"
+    for it in ja:
+        it["lang"] = "ja"
+    return dedupe(ja, seen)[:limit] + dedupe(en, seen)[:limit]

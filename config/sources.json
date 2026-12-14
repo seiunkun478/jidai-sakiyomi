@@ -1,0 +1,35 @@
+{
+  "tiers": {
+    "S": {
+      "description": "通信社・主要紙・公共放送・公的機関・学術誌",
+      "domains": [
+        "nhk.or.jp", "kyodonews.jp", "kyodonews.net", "47news.jp", "jiji.com", "nikkei.com", "asahi.com", "yomiuri.co.jp",
+        "mainichi.jp", "sankei.com", "tokyo-np.co.jp", "afpbb.com", ".go.jp", "boj.or.jp",
+        "reuters.com", "apnews.com", "afp.com", "bloomberg.com", "bloomberg.co.jp", "ft.com", "wsj.com", "nytimes.com",
+        "washingtonpost.com", "bbc.com", "bbc.co.uk", "theguardian.com", "economist.com", "npr.org", "politico.com",
+        "politico.eu", "nature.com", "science.org", ".gov", "europa.eu", "imf.org", "worldbank.org", "oecd.org", "un.org"
+      ]
+    },
+    "A": {
+      "description": "専門メディア・大手テレビ局・経済誌・大学",
+      "domains": [
+        "news.yahoo.co.jp", "news.tv-asahi.co.jp", "newsdig.tbs.co.jp", "news.ntv.co.jp", "fnn.jp", "toyokeizai.net",
+        "diamond.jp", "itmedia.co.jp", "impress.co.jp", "forbesjapan.com", "businessinsider.jp", "japan.zdnet.com",
+        "ascii.jp", "gigazine.net", "thebridge.jp", "techcrunch.com", "jbpress.ismedia.jp", "newspicks.com", "wired.jp",
+        "gizmodo.jp", "36kr.jp", "coindeskjapan.com", "sbbit.jp", "techblitz.com", "newsweekjapan.jp", "cnn.co.jp",
+        "techno-edge.net", "nikkan.co.jp", "weekly-economist.mainichi.jp", ".ac.jp",
+        "cnbc.com", "axios.com", "cnn.com", "theverge.com", "wired.com", "arstechnica.com", "technologyreview.com",
+        "theinformation.com", "fortune.com", "forbes.com", "businessinsider.com", "semafor.com", "foreignaffairs.com",
+        "foreignpolicy.com", "theatlantic.com", "coindesk.com", "theblock.co", "scmp.com", "aljazeera.com", "dw.com",
+        "france24.com", "venturebeat.com", "engadget.com", "statnews.com", "newscientist.com", "spectrum.ieee.org",
+        "marketwatch.com", "barrons.com", "time.com", "abcnews.go.com", "cbsnews.com", "nbcnews.com", "lemonde.fr",
+        "spiegel.de", "koreaherald.com", "straitstimes.com", "theregister.com", ".edu"
+      ]
+    }
+  },
+  "blocked": ["deloitte.wsj.com", "partners.wsj.com", "sponsored.bloomberg.com", "prtimes.jp", "prwire.jp", "digg.com", "t.co"],
+  "global_search_sites": [
+    "reuters.com", "apnews.com", "bloomberg.com", "ft.com", "wsj.com", "nytimes.com", "bbc.com", "theguardian.com",
+    "economist.com", "cnbc.com", "axios.com", "techcrunch.com", "theverge.com", "technologyreview.com", "nature.com"
+  ]
+}
