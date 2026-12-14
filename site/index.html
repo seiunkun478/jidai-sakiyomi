@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>時代先読み | 毎朝のニュースまとめ</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">時代先読み</div>
+  <nav class="datenav">
+    <button id="prev" aria-label="前の日">‹</button>
+    <select id="date-select" aria-label="日付"></select>
+    <button id="next" aria-label="次の日">›</button>
+  </nav>
+  <a class="settings-link" href="settings.html" aria-label="設定">⚙ 設定</a>
+</header>
+
+<main id="app">
+  <section id="tldr" class="tldr" hidden>
+    <h2>今朝の3行</h2>
+    <ol id="tldr-list"></ol>
+    <p class="meta" id="meta"></p>
+  </section>
+
+  <nav class="jump">
+    <a href="#interests">自分の興味</a>
+    <a href="#general">時事・ビジネス</a>
+    <a href="#outlook">今後の世界情勢</a>
+  </nav>
+
+  <section id="interests" class="part">
+    <h2 class="part-title"><span class="part-no">1</span>自分の興味</h2>
+    <div class="chips" data-filter-for="interests"></div>
+    <div class="topics"></div>
+  </section>
+
+  <section id="general" class="part">
+    <h2 class="part-title"><span class="part-no">2</span>時事・ビジネス</h2>
+    <div class="chips" data-filter-for="general"></div>
+    <div class="topics"></div>
+  </section>
+
+  <section id="outlook" class="part outlook">
+    <h2 class="part-title"><span class="part-no">3</span>今後の世界情勢</h2>
+    <div id="outlook-body"></div>
+  </section>
+
+  <p id="empty" class="empty" hidden>まだデータがありません。設定画面の「今すぐ収集」か、翌朝の自動実行をお待ちください。</p>
+</main>
+
+<template id="card-tpl">
+  <article class="card">
+    <div class="card-head">
+      <span class="label"></span>
+      <span class="tag"></span>
+      <span class="importance"></span>
+    </div>
+    <h4 class="headline"></h4>
+    <p class="one-liner"></p>
+    <details>
+      <summary>詳しく読む</summary>
+      <div class="detail"></div>
+    </details>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>

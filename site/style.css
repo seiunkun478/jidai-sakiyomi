@@ -1,0 +1,83 @@
+:root {
+  --bg: #f6f5f1; --card: #fff; --ink: #1f2328; --muted: #6b7280; --line: #e6e3dc; --accent: #2f5bea;
+  --tech: #2563eb; --money: #059669; --law: #7c3aed; --world: #d97706; --alert: #dc2626; --life: #64748b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+a { color: var(--accent); }
+button { font: inherit; cursor: pointer; }
+.muted { color: var(--muted); font-size: .9em; }
+
+.topbar { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.brand { font-weight: 800; letter-spacing: .05em; color: var(--ink); text-decoration: none; }
+.datenav { display: flex; gap: 4px; margin-left: auto; }
+.datenav button, .datenav select { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 4px 10px; font: inherit; }
+.datenav button:disabled { opacity: .3; cursor: default; }
+.settings-link { color: var(--muted); text-decoration: none; font-size: .9em; white-space: nowrap; }
+
+main { max-width: 860px; margin: 0 auto; padding: 16px; }
+.tldr { background: #1f2a44; color: #fff; border-radius: 16px; padding: 18px 22px; margin-bottom: 16px; }
+.tldr h2 { margin: 0 0 6px; font-size: 1rem; opacity: .8; }
+.tldr ol { margin: 0; padding-left: 1.3em; font-size: 1.05rem; font-weight: 600; }
+.tldr .meta { margin: 10px 0 0; font-size: .75rem; opacity: .6; }
+
+.jump { display: flex; gap: 8px; margin: 0 0 8px; overflow-x: auto; }
+.jump a { flex: none; padding: 4px 12px; border-radius: 999px; background: #fff; border: 1px solid var(--line); text-decoration: none; color: var(--ink); font-size: .85rem; }
+
+.part { margin: 28px 0; scroll-margin-top: 64px; }
+.part-title { display: flex; align-items: center; gap: 10px; font-size: 1.35rem; margin: 0 0 10px; }
+.part-no { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--ink); color: #fff; font-size: .9rem; }
+
+.chips, .selected, .presets { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.chip { border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 3px 12px; font-size: .85rem; color: var(--ink); }
+.chip.active { background: var(--ink); color: #fff; border-color: var(--ink); }
+.chip.removable::after { content: " ×"; opacity: .6; }
+
+.topic h3 { font-size: 1.05rem; margin: 18px 0 8px; padding-left: 8px; border-left: 4px solid var(--ink); }
+.topic .count { color: var(--muted); font-weight: 400; font-size: .8rem; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; margin-bottom: 10px; }
+.card[data-importance="3"] { border-left: 4px solid var(--alert); }
+.card-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: .78rem; }
+.label { color: #fff; font-weight: 700; padding: 2px 10px; border-radius: 6px; }
+.label-tech { background: var(--tech); } .label-money { background: var(--money); } .label-law { background: var(--law); }
+.label-world { background: var(--world); } .label-alert { background: var(--alert); } .label-life { background: var(--life); }
+.tag { color: var(--muted); }
+.importance { margin-left: auto; font-weight: 700; }
+.imp-3 { color: var(--alert); } .imp-2 { color: var(--world); } .imp-1 { color: var(--muted); font-weight: 400; }
+.headline { font-size: 1.08rem; margin: 6px 0 2px; line-height: 1.5; }
+.one-liner { margin: 0; color: #374151; font-size: .95rem; }
+details summary { cursor: pointer; color: var(--accent); font-size: .88rem; margin-top: 6px; }
+.detail { margin-top: 8px; }
+.block { margin: 10px 0; }
+.block h5 { margin: 0 0 2px; font-size: .82rem; color: var(--muted); }
+.block p { margin: 0; }
+.block.story { background: #fff8e6; border-radius: 10px; padding: 10px 12px; }
+.block.sowhat { background: #eef3ff; border-radius: 10px; padding: 10px 12px; }
+.sources ul { margin: 0; padding-left: 1.2em; font-size: .85rem; }
+.src { color: var(--muted); }
+
+.outlook h3 { font-size: 1.05rem; margin: 22px 0 8px; }
+.big-picture, .for-you { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 4px 18px 14px; }
+.big-picture { background: #1f2a44; color: #fff; border: 0; }
+.currents, .forecasts { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.current, .forecast { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+.current h4 { margin: 0 0 4px; }
+.current p, .forecast p { margin: 0; font-size: .93rem; }
+.evidence { margin: 8px 0 0; padding-left: 1.1em; font-size: .8rem; color: var(--muted); }
+.horizon { font-weight: 800; font-size: 1.1rem; }
+.conf { display: inline-block; margin-top: 6px; font-size: .75rem; padding: 1px 8px; border-radius: 6px; background: #eee; }
+.conf-高 { background: #dcfce7; } .conf-中 { background: #fef9c3; } .conf-低 { background: #fee2e2; }
+.watch { padding-left: 1.2em; }
+.empty { text-align: center; color: var(--muted); padding: 60px 0; }
+
+.settings .panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 6px 18px 16px; margin-bottom: 14px; }
+.settings h2 { font-size: 1.1rem; }
+.add { display: flex; gap: 6px; margin-bottom: 12px; }
+.add input, .settings label input, .settings select { flex: 1; font: inherit; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; }
+.settings label { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
+.settings button:not(.chip) { padding: 6px 14px; border-radius: 8px; border: 1px solid var(--line); background: #fff; }
+.settings .primary { background: var(--ink) !important; color: #fff; border-color: var(--ink) !important; }
+.actions { display: flex; gap: 8px; margin-top: 12px; }
+.status.ok { color: var(--money); } .status.error { color: var(--alert); }
+.presets { padding-top: 8px; border-top: 1px dashed var(--line); }

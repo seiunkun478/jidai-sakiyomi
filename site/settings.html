@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>設定 | 時代先読み</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="./">時代先読み</a>
+  <div class="settings-link">設定</div>
+</header>
+
+<main class="settings">
+  <section class="panel">
+    <h2>1. 自分の興味関心</h2>
+    <p class="muted">タップで追加/解除。リストにないものは自由に入力できます（検索キーワードとして使われます。例: 「核融合」「NISA」「ポケモン」）。</p>
+    <div class="selected" id="sel-interests"></div>
+    <form class="add" data-key="interests"><input placeholder="テーマを入力して追加" maxlength="40"><button>追加</button></form>
+    <div class="presets" id="pre-interests"></div>
+  </section>
+
+  <section class="panel">
+    <h2>2. 時事・ビジネス</h2>
+    <p class="muted">ニュースのジャンルを選択。キーワードの自由入力も可能です（例: 「日銀 金利」「米中関係」）。</p>
+    <div class="selected" id="sel-general"></div>
+    <form class="add" data-key="general"><input placeholder="ジャンル/キーワードを入力して追加" maxlength="40"><button>追加</button></form>
+    <div class="presets" id="pre-general"></div>
+  </section>
+
+  <section class="panel">
+    <h2>3. 1テーマあたりの記事数</h2>
+    <select id="items-per-topic">
+      <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+    </select>
+    <span class="muted">件（多いほど読む量とLLM費用が増えます）</span>
+  </section>
+
+  <section class="panel">
+    <h2>4. 保存と実行</h2>
+    <details id="conn">
+      <summary>GitHub 接続設定（初回のみ）</summary>
+      <p class="muted">
+        設定はGitHubリポジトリの <code>config/topics.json</code> に保存されます。
+        <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Fine-grained token</a> を作成し、
+        対象リポジトリをこのリポジトリのみに絞って <b>Contents: Read and write</b> と <b>Actions: Read and write</b> を許可してください。
+        トークンはこのブラウザ内（localStorage）にのみ保存されます。
+      </p>
+      <label>リポジトリ <input id="repo" placeholder="owner/repo"></label>
+      <label>トークン <input id="token" type="password" placeholder="github_pat_..."></label>
+      <button id="save-conn" type="button">接続設定を保存</button>
+    </details>
+    <div class="actions">
+      <button id="save" class="primary" type="button">設定を保存</button>
+      <button id="run" type="button">今すぐ収集する</button>
+    </div>
+    <p id="status" class="status" role="status"></p>
+  </section>
+</main>
+
+<script src="settings.js"></script>
+</body>
+</html>
