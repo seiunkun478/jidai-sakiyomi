@@ -169,7 +169,9 @@ $("#save-conn").onclick = async () => {
   localStorage.setItem("gh_repo", $("#repo").value.trim());
   localStorage.setItem("gh_token", $("#token").value.trim());
   status("接続設定を保存しました。設定を読み込み直します…");
+  const edited = srcDirty ? src : null;
   await load();
+  if (edited) src = edited;
   render();
   status("接続OK", "ok");
 };
