@@ -163,7 +163,7 @@ def fetch_candidates(topic: str, policy: dict, query_en: str | None = None, quer
     for url in en_urls(topic, query_en or topic, policy):
         en_raw += _get(url)
         time.sleep(0.5)
-    en = filter_trusted(dedupe(en_raw), policy)
+    en = filter_trusted(dedupe([it for it in en_raw if classify(it.get("domain", ""), policy)]), policy)
     for it in en:
         it["lang"] = "en"
     for it in ja:
