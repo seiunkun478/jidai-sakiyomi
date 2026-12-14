@@ -13,7 +13,7 @@
 </header>
 
 <main class="settings">
-  <section class="panel">
+  <section class="panel" id="interests-panel">
     <h2>1. 自分の興味関心</h2>
     <p class="muted">タップで追加/解除。リストにないものは自由に入力できます（検索キーワードとして使われます。例: 「核融合」「NISA」「ポケモン」）。</p>
     <div class="selected" id="sel-interests"></div>
@@ -21,7 +21,7 @@
     <div class="presets" id="pre-interests"></div>
   </section>
 
-  <section class="panel">
+  <section class="panel" id="general-panel">
     <h2>2. 時事・ビジネス</h2>
     <p class="muted">ニュースのジャンルを選択。キーワードの自由入力も可能です（例: 「日銀 金利」「米中関係」）。</p>
     <div class="selected" id="sel-general"></div>
@@ -38,7 +38,13 @@
   </section>
 
   <section class="panel">
-    <h2>4. 保存と実行</h2>
+    <h2>4. 情報源の信頼度</h2>
+    <p class="muted">ここに登録した媒体の記事だけを収集します（国内・海外とも）。ドメインで指定し、<code>nikkei.com</code> はサブドメインも含み、<code>.go.jp</code> のように「.」から始めると末尾一致になります。</p>
+    <details><summary>媒体の一覧を見る・編集する</summary><div class="source-lists" id="source-lists"></div></details>
+  </section>
+
+  <section class="panel">
+    <h2>5. 保存と実行</h2>
     <details id="conn">
       <summary>GitHub 接続設定（初回のみ）</summary>
       <p class="muted">
