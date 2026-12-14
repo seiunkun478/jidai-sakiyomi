@@ -109,10 +109,12 @@ def parse_feed(xml: str | bytes, now: datetime | None = None) -> list[dict]:
     return items
 
 
-def dedupe(items: list[dict], seen: set[str] | None = None) -> list[dict]:
+def dedupe(items: list[dict], seen: set[str] | None = None, limit: int | None = None) -> list[dict]:
     seen = seen if seen is not None else set()
     out = []
     for it in items:
+        if limit is not None and len(out) >= limit:
+            break
         key = normalize_title(it["title"])[:40]
         if key in seen:
             continue
@@ -168,4 +170,4 @@ def fetch_candidates(topic: str, policy: dict, query_en: str | None = None, quer
         it["lang"] = "en"
     for it in ja:
         it["lang"] = "ja"
-    return dedupe(ja, seen)[:limit] + dedupe(en, seen)[:limit]
+    return dedupe(ja, seen, limit) + dedupe(en, seen, limit)

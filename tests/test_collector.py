@@ -112,3 +112,10 @@ def test_update_index(tmp_path):
     for d in ("2026-12-13", "2026-12-14"):
         (tmp_path / f"{d}.json").write_text(json.dumps({"date": d, "outlook": {"tldr": [d]}}))
     assert [e["date"] for e in update_index(tmp_path)] == ["2026-12-14", "2026-12-13"]
+
+
+def test_dedupe_limit_keeps_overflow_unseen():
+    seen: set[str] = set()
+    items = [{"title": f"記事{i}"} for i in range(3)]
+    assert len(sources.dedupe(items, seen, limit=2)) == 2
+    assert [i["title"] for i in sources.dedupe(items, seen)] == ["記事2"]
