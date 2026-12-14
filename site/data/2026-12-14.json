@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T13:18+09:00",
+ "generated_at": "2026-12-14T17:06+09:00",
  "model": "gemini/gemini-flash-latest",
  "sections": {
   "interests": [
@@ -9,67 +9,63 @@
     "items": [
      {
       "label": "市場動向",
-      "tag": "#AI投資対効果",
-      "headline": "企業でAI導入進むも問われる投資対効果",
-      "one_liner": "従業員へのAI普及を進めた企業の間で、期待した投資リターンが得られているか疑問視する声が出ている。",
-      "importance": 3,
-      "summary": "米ウォール・ストリート・ジャーナル紙は、多くの企業が従業員にAIツールの利用を促してきたものの、実際の収益増や生産性向上といった明確なリターンをどこに見いだすべきか頭を悩ませ始めていると報じました。巨額のライセンス費用や開発投資に対し、具体的な業績貢献が追いついていない実態が浮き彫りになっています。",
-      "background": "生成AIブームを受け、多くの企業が競うようにChatGPTなどの業務利用ツールを導入し、業務効率化やイノベーションを狙ってきました。しかし、初期の実験フェーズが終わり本格運用の段階に入ったことで、多額のIT投資に見合う成果（ROI）を厳しく測定する圧力が経営陣にかかっています。",
-      "why_trending": "導入から一定期間が経過し、単に「従業員が使っている」という利用率の段階から、「実際にどれだけコスト削減や売上増につながったか」を評価する決算・予算期を迎えたためです。",
-      "story": "例えば中堅商社のA社では、全社員に有料の生成AIアカウントを配布しました。日々のメール作成や要約には重宝されているものの、年間の高額なツール利用料に見合うだけの新規案件創出や残業代削減などの数値的効果が証明できず、経営会議で次年度の契約更新に待ったがかかっています。",
-      "so_what": "AIを単に導入するだけのブームは終焉を迎え、業務プロセスの根本的な見直しや定量的な成果に直結させられるかどうかが今後のビジネス利用の成否を分けることになります。",
-      "sources": [
-       {
-        "title": "Companies Got Workers to Use AI. Now They’re Wondering Where the Return Is.",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tbnRBVUNwcWhkUWROYW1McV9qalVsTk5oTzhnMEdUMTJUZ2habUlhbHBMMXFGbDhlbkgxbXhVWVIycDM1MFF6LVU1T0Fjc09vamphRTlYX2l4N0J3X1NvdlJ0TzRlMU5NV2RTXzNUd25uRHY3dGMxRjV3dw?oc=5",
-        "tier": "S"
-       }
-      ]
-     },
-     {
-      "label": "市場動向",
       "tag": "#AIと雇用",
-      "headline": "AI影響が大きい職種で初任給1割減、米分析",
-      "one_liner": "生成AIの影響を受けやすい職種で初任給や転職が減少し、賃金交渉で企業優位が進んでいることが分かった。",
+      "headline": "生成AI影響大の職種で初任給11％減",
+      "one_liner": "AI代替が進む職種で初任給や転職が減少し、企業の賃金交渉が有利になっている実態が判明。",
       "importance": 3,
-      "summary": "米国の雇用データを分析した結果、生成AIによる代替リスクや業務影響が大きい職種において、初任給が平均で11%低下していることが明らかになりました。中途採用や転職の流動性も落ちており、労働市場において賃金交渉の主導権が労働者から企業側へとシフトしつつあります。",
-      "background": "文章作成、データ分析、プログラミングといった知的労働領域において、生成AIの実用化が急速に進展しています。これまで高度なスキルとして高賃金が支払われていたエントリーレベルの業務がAIに代替可能となり、新卒・若手層の採用枠や給与設定に影響が出始めていると懸念されていました。",
-      "why_trending": "生成AIが「将来の雇用を奪うかもしれない」という懸念段階から、実際の賃金低下や採用縮小という具体的なデータとして観測され始めたためです。",
-      "story": "例えばWebマーケティング業界を目指す新卒のBさんの場合、従来なら未経験でも初任給30万円前後で募集されていた初級アナリストの求人が減少しました。企業側が「基礎的な分析やレポート作成はAIで十分」と判断した結果、募集枠が絞られ、提示される初任給も引き下げられる現象が起きています。",
-      "so_what": "AIを単に使いこなすだけでは差別化が難しくなり、特に若手や未経験者はAIには担えない対人交渉力や複合的な意思決定能力をどう磨くかが問われます。",
+      "summary": "米国の雇用データを分析した結果、生成AIの代替リスクが高い職種において初任給が平均11％減少していることが明らかになりました。中途採用や転職の機会も縮小傾向にあり、給与の交渉力で企業側が優位に立つ構図が生まれています。AIの浸透が理論上だけでなく、実際の労働市場と賃金水準に本格的な下落圧力をかけ始めていることを示しています。",
+      "background": "生成AIの登場以降、「事務職や初級プログラマーなどの仕事が奪われるのではないか」という懸念が議論されてきました。これまでは雇用減少の兆候は限定的と見られていましたが、実態調査によって新規採用や賃金への具体的なマイナス影響が数値として表れ始めています。",
+      "why_trending": "米国の最新雇用データの大規模分析により、AIが労働条件に直接的な影響を与えている明確な証拠が提示され、ビジネス界や求職者の間で衝撃をもって受け止められています。",
+      "story": "例えば、これまで未経験から初級プログラマーとして年収600万円相当で採用されていたAさんのような若手に対し、企業は「コード生成AIを使えば少人数・低コストで済む」と判断し、提示額を500万円強に引き下げたり採用枠を絞ったりする動きが現実味を帯びています。",
+      "so_what": "AIを単に使う側にとどまる職能は賃金抑制の対象になりやすくなります。AIに代替されない専門性や対人折衝力を磨くこと、またはAIを活用して1人で複数人分の成果を出す働き方への転換が急務になります。",
       "sources": [
        {
         "title": "生成AIの影響が大きい職種、初任給が11%減……中途も 転職も減り、賃金交渉で企業側有利 米国雇用データ分析",
         "source": "ITmedia",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5",
-        "tier": "A"
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tRDRESVJKaktlaWxtZHVZYzV3Nk1kT1VIRmtrY3BOdXh4YVRESXRZRFdYdlJieERqX2RFYkFiQklVRnpub2Y4cTRuUGFpdFVoY25rZGNqZVB5VDlJckpkeDk2UlJTcktMMlE?oc=5"
        }
       ]
      },
      {
-      "label": "社会・暮らし",
-      "tag": "#子どものAIリスク",
-      "headline": "国連が警告、AIが子どもに与える潜在的リスク",
-      "one_liner": "国連がAI普及による子どもへの危害をまとめた報告書を発表し、保護や利用制限の必要性を訴えた。",
-      "importance": 2,
-      "summary": "国連（U.N.）は、急速に普及するAI技術が子どもに及ぼす潜在的な悪影響や危害についての包括的な報告書を公表しました。学校教育や日常的なネット利用において子どもがAIに接する機会が増えるなか、誤情報の信憑、プライバシー侵害、精神的依存などのリスクへの対策が国際的な急務となっています。",
-      "background": "ChatGPTなどの対話型AIの普及により、日本でも小学校高学年の多くが日常的に利用するなど若年層への浸透が進んでいます。一方で、発達段階にある子どもがAIの出力を過信したり、不適切なコンテンツに触れたりするリスクに対する親や教育現場の防壁はまだ十分に整っていません。",
-      "why_trending": "世界的なAI規制論議が活発化するなか、国際機関として国連が子どもの安全と権利保護の観点から包括的な警鐘を鳴らし、各国政府や開発企業に対応を求めたためです。",
+      "label": "研究成果",
+      "tag": "#OpenAI",
+      "headline": "OpenAIが難問証明をAIで主張",
+      "one_liner": "社内AIがリーマン予想など数学の未解決難問を証明したとする論文12本を公開した。",
+      "importance": 3,
+      "summary": "米OpenAIは、社内開発のAIモデルを用いてリーマン予想やabc予想といった現代数学の超難問を証明したと主張する数学原稿12本を一挙に公開しました。これまでAIによる数学研究は補助的な計算や形式証明の検証にとどまっていましたが、未解決問題の根本的解決に踏み込んだ形です。今後、世界の数学者コミュニティによる査読と厳密な検証が行われる見通しです。",
+      "background": "リーマン予想やabc予想は、何十年・何百年にわたり人類の天才数学者たちが挑み続けてきた未解決の難問です。AIモデルが単なる文章生成を超え、高度な論理的推論や仮説検証を行う「推論特化型AI」へと進化する中で、科学や数学のフロンティアを突破できるかが最大の注目点となっていました。",
+      "why_trending": "世界最高峰の未解決問題に対してAIが作成した証明原稿が一度に大量公開されたことで、数学界のみならずAIの知能到達度を巡る議論が一気に加速したためです。",
       "story": "",
-      "so_what": "今後は教育現場での利用ガイドライン厳格化や、テック企業に対する年齢確認機能・安全対策の義務付けなど、未成年者を保護するための規制が国内外で加速する見通しです。",
+      "so_what": "もし証明の一部でも正しいと認められれば、AIが人間の最高知性を超えて科学的発見を自律的に行う段階に入った証拠となります。学術研究だけでなく創薬や材料開発など幅広い産業への応用期待が高まる一方、証明の真偽を検証する人間の負担増も課題になります。",
       "sources": [
        {
-        "title": "U.N. Outlines A.I.’s Potential for Child Harm in New Report",
-        "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Vbi0td25ha05yNnhOQl9JTzN0ZEdZV0YyZzRlcXN1bjVXLXlfYzB1RXI3ZW5nX1p5UGRzMjJIOXZQaGUyd3BlM2V1SDBWZFhnUjZOOUpFVnQxZWt1M1Z1TUZNbk90SE41eVBFQ2Y0QUlWcHM?oc=5",
-        "tier": "S"
+        "title": "OpenAI、abc予想やリーマン予想の証明を主張する数学原稿12本を公開 社内AIが生成",
+        "source": "ビジネス+IT",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxX1lOMm13ZGgyUmh3ZmRTUVlRSkdSMXlSeHJiUTg5STB0aU83Y3BHS2dfTEI2MU5GTXh0LTlOX1BxX2M0cGJVRDJVcU03RUYweC1R?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "文化・エンタメ",
+      "tag": "#クリエイター保護",
+      "headline": "VRChatが生成AIアバターを停止",
+      "one_liner": "クリエイターの反発を受け、AIアバターの出品停止やAI利用申告制の導入を決定。",
+      "importance": 2,
+      "summary": "ソーシャルVRプラットフォーム「VRChat」は、公式ストアにおける生成AI製アバターの取り扱い停止を発表しました。あわせて、ユーザーが制作する仮想空間（ワールド）でのAI利用についても事前申告制を導入します。背景には、既存のクリエイターの著作物が無断学習されたり、低品質なAI生成物が乱立したりすることへの強い批判がありました。",
+      "background": "VRChatなどのメタバース空間は、熱心な3Dモデラーやアーティストの制作エコシステムによって支えられてきました。しかし画像や3Dモデルの生成AIが普及したことで、他者の作風を模倣したアバターが安価・大量に流通し、人間クリエイターとの間で摩擦が激化していました。",
+      "why_trending": "海外の著名アーティストらによる抗議運動が強まったことを受け、主要プラットフォームが生成AIコンテンツの排除・明示義務化という明確な規約強化に踏み切ったため注目されています。",
+      "story": "",
+      "so_what": "プラットフォーム上での「生成AI野放し」に対する反発が実効性のある規制につながる事例が増えています。クリエイター支援とAI活用の線引きは、今後のデジタルコンテンツ市場全体における重要ルールとなっていく見込みです。",
+      "sources": [
+       {
+        "title": "VRChat、生成AIアバターの取り扱いを停止、ワールドのAI利用も申告制に。背景に海外アーティストの苦言",
+        "source": "Mogura VR",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1Q3Z3aWlTcVhaQU5nQ2JUS1JlLWZ5ME93Q3d0SlMwV2ZBSzdsUU9BcDhwVDZzVWE4bWZHTm5BZnA1bTg4UGJKeWZjNjRuazNvNnFMSGpxYjN1NWtNWUx5NGo3WF9SOGVBLTJrS3RMTEZsTUFSdTBmWF93?oc=5"
        },
        {
-        "title": "小学校高学年の4人に1人近くがChatGPTを日常利用…子供のAI利用に潜む「親が気づきにくいリスク」とは？",
-        "source": "ダイヤモンド・オンライン",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BSUwzSTlxRDVULVpOZEY0dHBrLVBKRUl1UldJR18wc21vSnIybnBCQ000X3cybkNKZnhDZmMzVXZveGdDUDVRVldESjZ3S1ZoZE5OZ3BR?oc=5",
-        "tier": "A"
+        "title": "VRChat、生成AIアバター出品停止とワールドAIラベル導入を発表",
+        "source": "X",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5hYlFsYlJVY0I1a1BYczhiTWZ6VWNwVzh2dE1iOXE4bjVTS3RJbXIwbmJjVVN2cDM5b3lLZUEtWGdmdGRmU1NsXzRBd2EyZmMtZjNpOUxXNA?oc=5"
        }
       ]
      }
@@ -83,68 +79,40 @@
     "topic": "Web3・ブロックチェーン",
     "items": [
      {
-      "label": "事件・事故",
-      "tag": "#テザー不正利用",
-      "headline": "露支援企業が仮想通貨で100億ドル規模の資金洗浄か",
-      "one_liner": "ロシア政府支援のフィンテック企業が、暗号資産テザーを使い100億ドルを不正送金した疑い。",
-      "importance": 3,
-      "summary": "英フィナンシャル・タイムズ紙は、ロシア政府が支援するフィンテック企業が、米ドル連動型ステーブルコイン「テザー（USDT）」を用いて100億ドル（約1.5兆円）規模の資金洗浄を行っていたと報じました。国際的な制裁を回避する手段として暗号資産が悪用された実態が浮き彫りになっています。",
-      "background": "ロシアへの経済制裁が強化されるなか、制裁逃れの手段として暗号資産、特に米ドルと等価で取引されるステーブルコインの利用が懸念されていました。テザーは世界最大級の流通量を誇り、流動性が高いため不正取引に利用されやすい側面があります。",
-      "why_trending": "100億ドルという巨額の不正利用疑惑が大手通信・経済紙で報じられたことで、ステーブルコインに対する国際的な規制圧力がいっそう強まる契機になるとみられています。",
-      "story": "",
-      "so_what": "暗号資産発行企業への監視や国際送金ルールが大幅に厳格化される可能性があり、正規の利用者にとっても本人確認や取引審査の厳罰化など影響が波及する恐れがあります。",
+      "label": "新技術",
+      "tag": "#ステーブルコイン決済",
+      "headline": "松屋銀座でデジタル通貨決済を実験",
+      "one_liner": "JCBなど4社が、松屋銀座でステーブルコインによる決済の実証実験を来年2月まで実施する。",
+      "importance": 2,
+      "summary": "JCBなど4社が松屋銀座において、ステーブルコインを用いた決済の実証実験を開始しました。米ドル連動のUSDCや日本円連動のJPYCに対応し、実店舗での実用性を検証します。実験は来年2月まで行われる予定です。",
+      "background": "価格変動を抑えた暗号資産「ステーブルコイン」は、送金や決済の効率化をもたらす手段として世界で活用が進んでいます。国内でも法改正により流通の土台が整い、日常の店舗でスムーズに使えるかの検証段階に入っています。",
+      "why_trending": "伝統ある百貨店の松屋銀座と国内決済大手のJCBなどが組み、実店舗でのステーブルコイン決済という具体的なユースケースを検証し始めたためです。",
+      "story": "例えば訪日観光客が、自国で保有しているドル連動のデジタル通貨（USDC）を日本円に両替することなく、スマホをかざすだけで百貨店の買い物を済ませられるようになります。",
+      "so_what": "クレジットカードや電子マネーに続く新たな決済手段として、特にインバウンド消費の利便性向上や決済手数料の低減につながるかが今後の注目点です。",
       "sources": [
        {
-        "title": "Kremlin-backed fintech laundered $10bn using Tether",
-        "source": "Financial Times",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZkc4OVFacklDUmlKZ3ZhbVdoZU93SDZHdlYwRFlvQXZxbi15UzA2R21pX3lXcFMtV1haZlRQNkExXzFZNTNISGh5VnNuSmFKU1V5WHMzeFZ0NHNVd19UaGh2WXJxc01aSldweldFYnF1Vk1rVEpKeUs1SmxJTHREeE1qRWk?oc=5",
-        "tier": "S"
+        "title": "松屋銀座でUSDC・JPYC決済が可能に──JCBなど4社が来年2月まで実証",
+        "source": "JinaCoin",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iWXd4UjBJWnhZYmRMRzg0LTlyVW44SklMNVRrZVJJODQtSFV5MVZzdUxOREs4VGFUYTZpZEdDMlp3MjJEWnQ5M3d3bnhjcHgtZ2hKTVkwUElkN213dHpZM3RfM3VZWUxM?oc=5"
        }
       ]
      },
      {
       "label": "市場動向",
-      "tag": "#トランプ暗号資産",
-      "headline": "トランプ氏一族、暗号資産の逆風受け新市場へ方針転換か",
-      "one_liner": "暗号資産や政治面での厳しい風向きを受け、トランプ氏側が新たな市場へ事業転換を模索。",
+      "tag": "#不動産セキュリティトークン",
+      "headline": "都内複合ビルで341億円規模のデジタル証券",
+      "one_liner": "三菱UFJ信託銀など4社が、東京ガーデンテラス紀尾井町を対象に341億円の不動産STを発行完了。",
       "importance": 2,
-      "summary": "米ウォール・ストリート・ジャーナル紙は、トランプ前大統領の一族が暗号資産ビジネスや政治面で強い逆風に直面し、新たな成長市場への方針転換を図っていると報じました。トランプ陣営が主導するWeb3プロジェクトの苦戦が浮き彫りになっています。",
-      "background": "トランプ氏一族は独自の暗号資産プロジェクトを大々的に立ち上げるなど、仮想通貨支持派としての立場を鮮明にしてきました。しかし、利益相反の指摘や専門家からの安全性への疑問など、批判や課題に直面していました。",
-      "why_trending": "政治と暗号資産を組み合わせたビジネスモデルの限界が露呈しつつあることや、トランプ氏陣営の新たな経済戦略の行方に市場の関心が集まっています。",
-      "story": "",
-      "so_what": "米国の政治と暗号資産市場の結びつきに変化が生じる可能性があり、関連銘柄や政治主導のWeb3プロジェクトの評価が見直される契機となります。",
+      "summary": "三菱UFJ信託銀行など4社が、「東京ガーデンテラス紀尾井町」の一部を裏付け資産とする不動産セキュリティ・トークン（ST）の発行を完了しました。発行額は341億円にのぼります。国内の不動産デジタル証券案件として屈指の大型案件となります。",
+      "background": "セキュリティ・トークン（ST）は、ブロックチェーン技術を活用して電子的・小口に発行される有価証券です。巨額の資金が必要な大型優良不動産を細かく分割し、投資家へ販売できる新たな投資商品として市場が拡大しています。",
+      "why_trending": "都心の一等地にある超大型複合施設を対象に、300億円を超える巨額の不動産デジタル証券が組成され、無事に発行完了したため市場の関心を集めています。",
+      "story": "例えば個人投資家の場合、本来なら何百億円もして手が出ない都心の一等地の巨大ビルに、数万円〜数十万円といった比較的小さな金額から共同オーナーのような形で投資し、賃料収入などを得られるようになります。",
+      "so_what": "大手信託銀行による大型案件の成功によって市場の信頼性が高まり、今後も優良不動産を対象としたデジタル証券への投資機会が広がっていくとみられます。",
       "sources": [
        {
-        "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
-        "source": "WSJ",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
-        "tier": "S"
-       }
-      ]
-     },
-     {
-      "label": "新技術",
-      "tag": "#ブロックチェーン銀行",
-      "headline": "現行の銀行制度は時代遅れか　ブロックチェーン銀行が提言",
-      "one_liner": "ブロックチェーン銀行創業者が、現行の部分準備銀行制度は現代の送金速度に合わないと指摘。",
-      "importance": 1,
-      "summary": "ブロックチェーン技術を活用した銀行「N3XT」の創業者らは、預金の一部のみを手元に残す伝統的な「部分準備銀行制度」は、情報や資金が瞬時に移動する現代のスピードに適していないと指摘しました。即時決済が可能な分散型台帳を基盤とする新たな銀行モデルの必要性を訴えています。",
-      "background": "米シリコンバレー銀行の破綻などで見られたように、SNSの拡散やスマホ操作によって瞬時に巨額の預金が引き出される現代では、従来の銀行モデルが抱える流動性リスクが急激に高まっています。現行制度は資金移動に日数を要した時代の設計に基づいています。",
-      "why_trending": "デジタル化と暗号資産技術が進展するなか、金融危機の再発を防ぐための新しいインフラとしてブロックチェーン型銀行のあり方に再び注目が集まっています。",
-      "story": "例えば、SNSで「あの銀行が危ないらしい」と噂が流れたとします。昔なら店舗に並ぶ必要がありましたが、今はスマホ一つで全員が数秒で全額を引き出せます。手元に預金の一部しか残していない伝統的な銀行は、この現代特有の猛スピードに耐えきれなくなっています。",
-      "so_what": "ブロックチェーン技術が投機対象にとどまらず、銀行自体の破綻リスクを構造的に減らす次世代の金融インフラとして実用化されるかどうかが注目されます。",
-      "sources": [
-       {
-        "title": "部分準備銀行制度は今より動きの遅い時代を前提に設計 ブロックチェーン銀行N3XTの創業者らが指摘",
-        "source": "CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZWpORzZBUnZoTmFfMjdBaTJqdGYyZHBkb3FMcXRDbzc4U3NBeXV2RWh5TURnUFJLSENmcHFNSm4yUmZKMjJIVEpqSk1pX3lONHJPc21YQklOUXNLRi0zV1dIQXpFOHBtNWhTRzRkMUFMOUlDZjZpLTZZd1FWclhCa1JBOEFnTGNRaFlXUUxzZTRvbDU2MFRWUndxbEpWWXFTMlZGMElhSEVVMWxBT3dlZ1dPekltNjB5THFKZFJWQjRldTJBQ3JiaXhPLVNaUVEzLWs5amVPZWk?oc=5",
-        "tier": "A"
-       },
-       {
-        "title": "Blockchain-based bank N3XT's founders say fractional-reserve banking is built for a slower world",
-        "source": "CoinDesk",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcDRGXzFTSVphQm9qa2dTajVjekQtNDdnZzVWbU9iQm1zRmV2X1dfNWI3SmtsdTlsc2hMcVpLQ0swVmpJMjg3WlBRWVg3NGQ1c3dob0RtVXVIVzNOdGJVVXg3V0dqNFdYQnFkRlg2UGtUaklGT0h2Qm0wbTViQ0FMU3BMbktmMHpJOVFNVEJrSGRrMDEzYkotTlZnS3dnMWZxelNnVExGbGdOQ1ZjSkYtMUthWjl3OXlWQV9HZWRYMGF5WFptNjJhQmRtYU9FVjJIUlNnUw?oc=5",
-        "tier": "A"
+        "title": "三菱UFJ信託銀行など4社、不動産STの発行を完了。東京ガーデンテラス紀尾井町の一部を対象とするSTの発行額は341億円",
+        "source": "HEDGE GUIDE",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ITnBYX25SYUpOcjJ6ZjNyU05BYUZ5REtuSWtCOU05dk95NWxMcmVTbmZTUU8zUC1heDQ5VEFxMUZpV3NfbHZDQTItWGI5Z1Q3UzZUU0dn?oc=5"
        }
       ]
      }
@@ -154,29 +122,327 @@
   "general": [
    {
     "topic": "国内",
-    "items": []
+    "items": [
+     {
+      "label": "事件・事故",
+      "tag": "#広域強盗事件",
+      "headline": "「ルフィ」渡辺被告に死刑判決",
+      "one_liner": "全国で相次いだ広域強盗の指示役トップとされる被告に、東京地裁が求刑通り死刑を言い渡した。",
+      "importance": 3,
+      "summary": "全国で相次いだ一連の広域強盗事件で指示役「ルフィ」などとされ、東京都狛江市の強盗致死事件などに関与した渡辺優樹被告に対し、東京地裁は求刑通り死刑を言い渡しました。時事通信などが報じました。フィリピンの入管施設から通信アプリを通じて実行役に指示を出していた組織的犯行の重大性が認められた形です。",
+      "background": "2022年から2023年にかけて、SNS上の「闇バイト」で集められた実行役が一般住宅を襲う強盗事件が全国で多発しました。首謀グループがフィリピンを拠点に遠隔指示を出していたことが判明し、強制送還後に裁判が順次進められていました。",
+      "why_trending": "全国を震撼させた一連の強盗事件で、リーダー格と位置づけられた被告に対する第一審の司法判断（死刑判決）が下されたためです。",
+      "story": "",
+      "so_what": "指示役に直接手を下させない匿名・遠隔型の犯罪であっても、組織の頂点に極刑が適用される重い判断が示されました。一方で、同様の手口による闇バイト強盗は依然として後を絶たず、募集の温床となるSNS対策などが引き続き課題となります。",
+      "sources": [
+       {
+        "title": "「ルフィ」渡辺被告に死刑 求刑通り、リーダー格―広域強盗・東京地裁",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYdFV2N0FkT0o1QmtobFlzS1hBZE1ZX1JjZHdneDV4ZHkwazlMYi1ENVNuX2FUNnM1YVozNDN2bk9Benl6MDhtYmhxUGF2Xzdnd0NkTVZHUVk0MGJLT3dUbkctUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "国際情勢",
+      "tag": "#対中ビジネスリスク",
+      "headline": "中国で実刑のアステラス社員帰国",
+      "one_liner": "中国でスパイ行為を疑われ懲役3年6カ月の実刑判決を受けた日本人社員が、刑期を終えて帰国した。",
+      "importance": 2,
+      "summary": "中国で反スパイ法違反などの疑いで拘束され、懲役3年6カ月の実刑判決を受けたアステラス製薬の日本人男性社員が、刑期を満了して帰国しました。男性は「心から安堵している」とのコメントを出しています。",
+      "background": "中国では2014年の反スパイ法施行以降、外国人に対する取り締まりが強化されており、2023年の法改正で対象となる「機密情報」の範囲が一段と広がりました。これまでにも複数の日本人駐在員や研究者が拘束されており、何が違法とされるかの基準が不透明な点が指摘されています。",
+      "why_trending": "大手日本企業の現地幹部が長期間拘束された末、無事に刑期を終えて帰国したことが速報で伝えられたためです。",
+      "story": "例えば、中国市場で新薬の承認手続きを進めるために現地の医療関係者や政府関係者と情報交換をしていた製薬会社の山田さん。通常のビジネス活動として集めた現地の市場データや人脈が、法基準の曖昧な中国当局から「国の安全を脅かす情報収集」と判断され、突然身柄を拘束されてしまうようなリスクが現実のものとなっています。",
+      "so_what": "中国市場でのビジネスにおける情報収集や人脈形成に伴うリスクが改めて浮き彫りになりました。日本企業における現地駐在員の安全確保やリスク管理体制の再点検に影響を与えるとみられます。",
+      "sources": [
+       {
+        "title": "【速報】中国で実刑 アステラス社員が帰国 3年6カ月の刑期終え「心から安堵」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sZnYzNHJENVVpRTlEd0t1VUN3bU5pMnFNTGRLWkoxRjRtTFR2U0QwSnhiZnh1S1BIeDF3b3BraXh4NUd6RW1wa1dnNk9PNU1Q?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "政策",
+      "tag": "#自衛隊監察",
+      "headline": "隊員死亡で特別防衛監察を実施へ",
+      "one_liner": "20代自衛隊員が死亡した私的訓練問題を受け、小泉防衛相が特別防衛監察を行う方針を固めた。",
+      "importance": 2,
+      "summary": "20代の自衛隊員が私的訓練中に死亡した事件を受け、小泉防衛相は省内の独立調査機関である防衛監察本部による「特別防衛監察」を実施する方針を固めました。読売新聞が報じました。非公式な訓練の実態や隠蔽の有無などを徹底調査する構えです。",
+      "background": "自衛隊内ではこれまでにもハラスメントや不適切な規律違反が問題視されてきました。今回の事案は、部隊内で非公式に行われていた過酷な訓練が死亡事故につながった疑いがあり、現場の管理責任や組織体質が問われています。",
+      "why_trending": "防衛省トップが、組織的な調査権限を持つ「特別防衛監察」の実施という強い措置をとる方針を固めたことが明らかになったためです。",
+      "story": "",
+      "so_what": "隊員不足が深刻化する自衛隊において、不適切な私的慣行やハラスメントの根絶は組織維持に直結する重要課題です。独立機関による調査でどこまで実態が解明され、実効性のある再発防止策につながるかが注視されます。",
+      "sources": [
+       {
+        "title": "２０代自衛隊員が死亡した「私的訓練」事件、特別防衛監察を実施へ…小泉防衛相が方針固める",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBuSU9yY21oZkxsbkRRVUd5QUNhRzIwNEFiSnJZVmpzTEVTU0R3ZE5XbWJzMG0zVkhOQU5HNk5pSE5paXl1WWdIaFM4a3Z1STMzS0pUNnNBZWZDclFhTUtYaXJyRjVtbXJxREs5R0JISkVWZw?oc=5"
+       }
+      ]
+     }
+    ]
    },
    {
     "topic": "国際",
-    "items": []
+    "items": [
+     {
+      "label": "国際情勢",
+      "tag": "#米中首脳会談",
+      "headline": "米G20開幕へ、米中首脳は台本なしの夕食会を予定",
+      "one_liner": "トランプ氏の意向が反映されたG20が開幕し、終了後には習近平氏との非公式な首脳会談が予定される。",
+      "importance": 3,
+      "summary": "読売新聞やTBSによると、米フロリダ州マイアミでG20サミットが開幕を迎え、各国首脳が集まっています。サミット終了後には、トランプ米大統領の私邸「マール・ア・ラーゴ」にて、習近平国家主席との今年4回目となる米中首脳会談が少人数の夕食会形式で行われる見通しです。",
+      "background": "トランプ米政権下での国際交渉は従来の多国間枠組みよりも二国間協議やトップ同士の直談判が重視される傾向があります。米中両国は貿易や安全保障面で対立を抱えつつも、直接対話による妥協点を探る動きが続いています。",
+      "why_trending": "定例の国際会議にとどまらず、事前に決まった声明や台本のない形で米中両首脳が差しで協議を行う見通しとなったことで、突発的な合意や対立の行方に注目が集まっています。",
+      "story": "",
+      "so_what": "米中関係の急な変化は、世界的な関税政策やサプライチェーンの再編、為替相場に直結します。首脳会談での合意内容次第では、日本企業の対米・対中ビジネスにも大きな影響を与える可能性があります。",
+      "sources": [
+       {
+        "title": "今年４回目の米中首脳会談は「台本がない会合」に…Ｇ２０終了後「マール・ア・ラーゴ」で少人数の夕食会",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE90UU1CSURRZWlnR2RvUm8xLVdXcEdJWTIxb0ZWYnFpTjBUUEF5TU56ekVCckV4Ul8zVGlxclJrRlJRcFBOYnRxSXhxcmtWQnpOaUVGamlFZGthbWc5MTNtNnd3?oc=5"
+       },
+       {
+        "title": "G20開幕へ 各国首脳が開催地マイアミに続々到着 トランプ氏の意向が色濃く反映された異例の国際会議 米中会談やプーチン氏との協議も（TBS NEWS DIG Powered by JNN）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SNWFpRHhXcEpjX2Jhcl9aWlpQMTk3alBiei1ZNWg2VDVWTU45dXJZYkM2eGZFQ0M5WUhxOGZFeTFsZUpUazFzVEdyTndtcjdQNjUweFdpdmxrY3RXRUVNLURSUVlkaE9nVkJpOElndXpJWFYyMTZGSDVSNDlzNG8?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "紛争・安全保障",
+      "tag": "#ロシア核戦力",
+      "headline": "プーチン氏、新型ICBM配備表明で欧米を牽制",
+      "one_liner": "ロシアのプーチン大統領が新型ICBMの配備を表明し、ウクライナを支援する欧米諸国への威嚇を強めた。",
+      "importance": 2,
+      "summary": "読売新聞によると、ロシアのプーチン大統領はいかなる侵略行為も撃退する準備があるとし、新型大陸間弾道ミサイル（ICBM）の配備を表明しました。ウクライナへの軍事支援を継続・強化する欧州や米国に対する軍事的な牽制とみられています。",
+      "background": "ウクライナ侵攻の長期化に伴い、ロシアは通常兵器だけでなく核戦力や先進兵器の配備を誇示することで、北大西洋条約機構（NATO）加盟国による介入拡大を抑止しようとする威嚇戦術を繰り返しています。",
+      "why_trending": "欧米諸国による対ウクライナ支援の態勢が見直されるなか、プーチン氏が新型ミサイル配備を明言したことで、安全保障上の緊張が一段と高まったためです。",
+      "story": "",
+      "so_what": "核抑止を巡る米露・欧州の軍事的緊張が高まることで、地政学リスクを意識した原油などのエネルギー価格や防衛関連銘柄の動向に影響が及ぶ可能性があります。",
+      "sources": [
+       {
+        "title": "プーチン氏「いかなる侵略行為も撃退する準備」、新型ＩＣＢＭの配備表明…ウクライナ支援の欧州威嚇か",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15X2JnUHJVQUpIUlBCUjRWaTVuQ2VtR3hUSldfMUtmODRacHQ0cWctM3JrX3RCUW9jSnNSeVl1NDV1OFk0eUVmUkVsTk5kWXJ3WmpDYTdKV1JSMElydlFSUmZ3?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "国際情勢",
+      "tag": "#中東情勢",
+      "headline": "イスラエル新外相、パレスチナ国家樹立を否定",
+      "one_liner": "イスラエル新外相が安全保障を理由にパレスチナ国家樹立を否定し、新首相はトランプ氏との会談を調整中。",
+      "importance": 2,
+      "summary": "時事通信や日本経済新聞によると、イスラエルの新外相は数年以内のパレスチナ国家樹立について「安全保障上非現実的だ」として否定的な見解を示しました。一方でイスラエル新首相は、イラン情勢などを直接協議するためトランプ米大統領との初会談を近く行う方向で調整を進めています。",
+      "background": "国際社会の多くが中東和平に向けて「2国家共存」を支持する一方、イスラエル右派は治安上の懸念などからパレスチナ国家の独立に強い反対姿勢をとってきました。米政権との連携強化を通じて自国の安保戦略を固める狙いがあります。",
+      "why_trending": "新政権の要人が国際的な和平構想を明確に否定したこと、さらに中東政策で親イスラエル路線をとるトランプ米大統領との直接協議が近づいていることで、中東情勢の行方が再注目されています。",
+      "story": "",
+      "so_what": "和平交渉の進展が見通せない状況が続くことで、中東地域全体の不安定化や原油輸送ルートの航行リスクが長引く懸念があります。",
+      "sources": [
+       {
+        "title": "イスラエル新外相、数年内のパレスチナ国家樹立「ない」 「安保上非現実的」（時事通信）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6M2JRSTNmVTZzbkZ6dUFHUFRya0FvTVQzTUQ2UVNkYkExVHpLUnNCNXEzVHNYM1U4TE1Hc3ZodUNjMUlTeUlVZDZNdlpKYlpwS1RPcTFpOHk3RHFQYUowc1EteS1UQU4xQkpDSWxGWmhzQjczQ2oyYkZIeFNwMTg?oc=5"
+       },
+       {
+        "title": "イスラエル新首相、トランプ氏と近く初会談 イラン情勢など直接協議",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0aVllZmRLY1JsTmhQZ0liaWJkQ1JxOHdxcVJPWUNaV1Exc01mZDRwTlQ4S1V1dFRLeXl2bmFYWDhHbzFyUzQ3SFpQTU9ON2FQTEtpRHRLMTJsWUVNX2V3c1luN0N5QkhLZkpKTQ?oc=5"
+       }
+      ]
+     }
+    ]
    },
    {
     "topic": "ビジネス",
-    "items": []
+    "items": [
+     {
+      "label": "市場動向",
+      "tag": "#日銀短観",
+      "headline": "大企業製造業の景況感、35年ぶり高水準に改善",
+      "one_liner": "日銀短観で大企業製造業がバブル期以来の水準となり、AIや半導体需要が景気判断を押し上げました。",
+      "importance": 3,
+      "summary": "日銀が発表した全国企業短期経済観測調査（短観）で、大企業・製造業の業況判断指数がプラス27に達し、約35年ぶりの高水準を記録しました。世界的な生成AI普及に伴う半導体需要の回復や設備投資の活発化が、企業の景況感を大きく支えています。",
+      "background": "日銀短観は、全国の約1万社に景気の良し悪しをアンケートし、景況感を「良い」と答えた企業の割合から「悪い」と答えた割合を引いて算出する重要な経済指標です。これまで原材料高や世界経済の減速懸念が重荷となっていましたが、先端産業を中心に潮目が変わりつつあります。",
+      "why_trending": "調査結果の数値がバブル期の1980年代後半に迫る35年ぶりの高水準を記録したことで、日本経済の本格的な回復や今後の利上げペースを占う材料として市場の関心が一気に高まっています。",
+      "story": "例えば、半導体部品を作るA社では、AIサーバー向けの高度な電子部品の注文が世界中から殺到しています。数年前は景気後退を心配して設備投資を控えていましたが、今では工場をフル稼働させ、増産に向けた新規投資を急ぐなど、景気の良さを肌で実感しています。",
+      "so_what": "企業の好調な業績が賃上げの継続や設備投資の拡大につながる好循環が期待される一方、景気過熱を警戒した日銀の追加利上げ判断にも影響を与える可能性があります。",
+      "sources": [
+       {
+        "title": "日銀短観「大企業・製造業」プラス２７、３５年ぶり高水準…「ＡＩ・半導体」関連需要が景況感押し上げ",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTVIUXFsb3ZTSkdoY1RrRklINnlCNFdxeWZEbml6b3hNTW1wTlNUZVFiZkE4eGFPVUUyZzZTOTBUNW81RlhaYU4yRXJET3Y2WnF0bWhha3h1cHlPeVdVNEJVYTM?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "訴訟",
+      "tag": "#株主代表訴訟",
+      "headline": "ニデック旧経営陣を提訴、香港ファンドが4416億円請求",
+      "one_liner": "香港系ファンドがニデック創業者らに巨額の損害賠償を求め、株主代表訴訟を起こしました。",
+      "importance": 2,
+      "summary": "香港系アクティビスト（物言う株主）のオアシス・マネジメントが、ニデック創業者の永守重信氏ら旧経営陣3人に対し、約4416億円の損害賠償を求める株主代表訴訟を起こしました。買収戦略や経営判断に伴う企業価値毀損を巡り、国内屈指のカリスマ経営者が巨額の責任を追及される事態となっています。",
+      "background": "モーター大手ニデック（旧日本電産）は、積極的な企業買収によって急成長を遂げ、永守氏のカリスマ的リーダーシップが知られてきました。しかし近年は買収先企業の業績不振や減損処理、後継者選びを巡る混乱が続き、株主からの厳しい視線にさらされていました。",
+      "why_trending": "物言う株主が経営陣個人の責任を追及して提起した株主代表訴訟として請求額が4400億円超と異例の規模であり、日本の企業統治（コーポレートガバナンス）のあり方に一石を投じるため注目されています。",
+      "story": "例えば、会社の資金を使って巨額の買い物（企業買収）を繰り返したものの、期待通りの成果が出ず会社に大損害を出してしまった場合、出資者である株主が「経営判断の過失で会社に損をさせた責任を私財から払いなさい」と経営陣個人に迫っているのが今回の状況です。",
+      "so_what": "ワンマン型の創業者経営に対する市場のチェック機能が一段と強まる契機となり、他社の上場企業でも買収判断や後継体制についての情報開示や説明責任がこれまで以上に問われることになります。",
+      "sources": [
+       {
+        "title": "永守重信氏らニデック旧経営陣３人提訴、４４１６億円支払いもとめる…香港系「オアシス」が株主代表訴訟",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sTWpfRnEzZVFHTzMzSHN4TXdyYU9HTDV4T3hCTmFzemFjS1h5dkVkRmJFeVVqLXh1akNVVnJCTkRkU1RveFFxbnNrN2VLWndWYTYyQktCRDM3MExxUXF6Sk1QYXo?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#サイバー攻撃",
+      "headline": "全日空や日本郵便で障害、不正アクセス検知でサービス停止",
+      "one_liner": "航空や物流大手で不正アクセスの検知に伴うシステム停止や配達遅れなどの混乱が発生しました。",
+      "importance": 2,
+      "summary": "全日本空輸（ANA）で会員サービスが停止したほか、日本郵便や佐川急便で荷物の配達遅れが生じるなど、インフラ企業での障害が相次ぎました。外部からの不正アクセスを検知したことによる安全措置や影響調査が要因とみられています。",
+      "background": "近年、社会インフラや大企業の基幹システムを狙った標的型サイバー攻撃が世界的に急増しています。一度システムに侵入されると、個人情報流出にとどまらず、物流や交通など社会活動そのものが麻痺するリスクを抱えています。",
+      "why_trending": "空の便を担う大手航空会社と日本の物流を支える宅配大手がほぼ同時期に障害に見舞われ、一般市民の荷物配送や搭乗関連サービスに直接的な影響が出たためです。",
+      "story": "",
+      "so_what": "荷物の受取や予約変更などに遅れが生じるおそれがあるほか、サプライチェーン全体のセキュリティ対策強化が各企業に急務として求められることになります。",
+      "sources": [
+       {
+        "title": "全日空、会員サービス停止 日本郵便、佐川は配達遅れ 不正アクセス検知で影響",
+        "source": "産経ニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55UDZxUTFqRkJ3a01QN2puVW56ZURDeWhFWFZMSks3SXZ4Y3dwdm9LTjJvYUFtUXc5cmpyQTNOMXlvbzYxVVA5WURORlAwQ041YjNvaHd0T21OVndUZDZTOVZNUjJCdE1CbVlwdkZTUEtIY1dYUWc?oc=5"
+       }
+      ]
+     }
+    ]
    },
    {
     "topic": "テクノロジー",
-    "items": []
+    "items": [
+     {
+      "label": "事件・事故",
+      "tag": "#個人情報流出",
+      "headline": "ヨドバシでメアド1043万件流出",
+      "one_liner": "ヨドバシカメラで外部連携への不正アクセスがあり、顧客のメールアドレス1043万件が流出した。",
+      "importance": 3,
+      "summary": "ヨドバシカメラは、外部サービス連携システムへの不正アクセスにより、顧客のメールアドレス約1043万件が流出したと発表しました。決済情報などの流出は確認されていないとしていますが、規模の大きさから波紋が広がっています。同社は調査と再発防止を進めています。",
+      "background": "ヨドバシカメラは国内有数の家電量販店で、通販サイト「ヨドバシ・ドット・コム」も含め膨大なユーザーを抱えています。近年、本体システムではなく提携先や外部連携ツールの脆弱性を突く「サプライチェーン攻撃」による情報漏洩が企業で相次いでいます。",
+      "why_trending": "1000万件を超える大規模な顧客データ流出が判明し、多くの利用者にフィッシング詐欺などの二次被害が及ぶ恐れがあるためです。",
+      "story": "例えば普段ヨドバシを利用しているAさんの場合、パスワードやカード情報が盗まれていなくても、流出したメアド宛てに「ヨドバシ公式」を装った偽の注文確認メールが届き、詐欺サイトへ誘導されるリスクが高まります。",
+      "so_what": "登録している利用者はヨドバシを装う不審なメールに警戒が必要です。また、他サービスと同じパスワードを使い回している場合は早急な変更が推奨されます。",
+      "sources": [
+       {
+        "title": "ヨドバシ、顧客のメアド1043万件流出 外部サービス連携システムに不正アクセス",
+        "source": "ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14MVZndjkzU1JUN04yMGJfT05sS2FBRHZCanR5bGFpRFRuLVNwVUZrdWlSa2ZkWGRrNzVXV2JlU3BEUTRScEVtMERSOGw1Wk9JRlM2UUpKOVF1andONWNYZjYzZnJZZ3NUc0E?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "市場動向",
+      "tag": "#ファーウェイOS",
+      "headline": "ファーウェイ独自OS、中国でiOS超え",
+      "one_liner": "ファーウェイの独自OS「鴻蒙」の搭載端末が1億台を突破し、中国市場でアップルのiOSを抜いた。",
+      "importance": 2,
+      "summary": "中国通信機器大手ファーウェイの独自基本ソフト（OS）「鴻蒙（HarmonyOS）」の搭載端末が1億台を突破しました。中国国内のスマートフォンOSシェアで米アップルのiOSを逆転したとみられます。米国の制裁を契機に進めた「脱アンドロイド」が国内市場で定着しつつあります。",
+      "background": "米国政府は安全保障上の懸念からファーウェイへの制裁を発動し、米グーグルの「Android」の最新機能やアプリの利用を制限しました。これを受け、ファーウェイはAndroidに依存しない独自OSの開発と自社製品への搭載を急ピッチで進めてきました。",
+      "why_trending": "米国の厳しい制裁下でも独自のエコシステム構築が軌道に乗り、巨大な中国市場において世界標準のiOSを上回るシェアを獲得したことが確認されたためです。",
+      "story": "",
+      "so_what": "米中対立によるテクノロジーの分断（デカップリング）が一段と進んでいます。世界展開を目指すアプリ開発者やIT企業は、中国向けに独自OS対応を迫られる場面が増えそうです。",
+      "sources": [
+       {
+        "title": "ファーウェイOS「鴻蒙」1億台、中国でiOS超え 米制裁で脱Android",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wMGxDTk0yWHViNE5GMENpMzkzdzNDcmN3LW9pbnJnTHF0T0gyWmFucVMtM0Y5RFpINFE5MkJXUU5MTEhuUlQ5dVNHbUlOTzFaSUF4QmJ3aFFJd284UUdnWDlydFBPaUwwRl93TQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#サーバー障害",
+      "headline": "「お名前.com」全サーバーが緊急停止",
+      "one_liner": "GMOのレンタルサーバーで不正アクセスの可能性が生じ、全サーバーを停止する異例の事態となった。",
+      "importance": 2,
+      "summary": "GMOインターネットグループの「お名前.com レンタルサーバー」で不正アクセスの可能性が確認され、安全確保のため全サーバーが緊急停止されました。多くのウェブサイトが表示不能になり、メール送受信にも影響が出ています。同社は復旧と原因調査を進めています。",
+      "background": "「お名前.com」は国内最大級のドメイン登録およびホスティングサービスで、個人ブログから中小企業の公式ホームページ、ネットショップまで幅広く利用されています。基盤となる共用サーバーにトラブルが起きると、影響は一斉に広がります。",
+      "why_trending": "国内の多数の企業サイトや業務メールを支える重要インフラが「全停止」するという異例の対応を取らざるを得ない事態となったためです。",
+      "story": "例えば自社の公式ホームページや顧客窓口メールをお名前.comで運用していたB社の場合、突然サイトが真っ白になり、取引先からのメールも届かなくなって商機損失や問い合わせ対応に追われることになります。",
+      "so_what": "単一のクラウドやサーバー事業者に依存するリスクが再認識されています。自社の重要システムやデータのバックアップ体制、緊急時の代替手段を点検する契機となります。",
+      "sources": [
+       {
+        "title": "GMO系「お名前.com レンタルサーバー」全サーバ停止 サイト表示できず……不正アクセスの可能性",
+        "source": "ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kRWxwWFBiNFFvb2haSVNRZ21kMWNrOWZfT0ZKb0J0eVowczVfWFBVMWIyN0NfdGZZeVlQaFpmR3BnT21SbC15RmdxOEJQS3J5Y0lidUFZWDJybG96THFIZkVjeUtVd2JWa3c?oc=5"
+       }
+      ]
+     }
+    ]
    }
   ]
  },
- "outlook": null,
+ "outlook": {
+  "tldr": [
+   "AI普及で賃金下落と反発が起きる一方、学術・製造業需要は爆発。",
+   "不動産STや実店舗決済などWeb3技術の実体経済浸透が加速。",
+   "国内インフラで不正アクセス頻発、サイバー防衛が喫緊の課題に。"
+  ],
+  "big_picture": "生成AIは単なる技術実験を超えて、実体経済の賃金構造を押し下げ、文化圏での反発を招くなど社会摩擦を顕在化させ始めています。一方でその基盤を支えるハードウェア需要は製造業を35年ぶりの好況へと押し上げ、数学フロンティアの拡張にも寄与しています。同時に、ステーブルコインやデジタル証券（ST）を通じたWeb3技術の伝統インフラ統合が進む一方、基幹サービスへの相次ぐ不正アクセスが示唆するように、デジタル社会全体の脆弱性と主権分断リスクが急激に高まっています。",
+  "currents": [
+   {
+    "title": "AIの現実浸透と軋轢の顕在化",
+    "description": "高度知能の実証（難問証明）と半導体特需が進む裏で、ホワイトカラーの初任給低下やクリエイターコミュニティの自衛的規制など、AIの実装に伴う経済的・文化的な摩擦が表面化しています。",
+    "evidence": [
+     "生成AI影響大の職種で初任給11％減",
+     "OpenAIが難問証明をAIで主張",
+     "VRChatが生成AIアバターを停止",
+     "大企業製造業の景況感、35年ぶり高水準に改善"
+    ]
+   },
+   {
+    "title": "Web3の機関化・日常経済への定着",
+    "description": "投機主導のフェーズが終わり、現実資産（RWA）の大規模デジタル証券化や、実店舗でのステーブルコイン決済実験など、規制と既存インフラに準拠した社会実装が本格化しています。",
+    "evidence": [
+     "都内複合ビルで341億円規模のデジタル証券",
+     "松屋銀座でデジタル通貨決済を実験"
+    ]
+   },
+   {
+    "title": "デジタルインフラ防衛と主権の二極化",
+    "description": "中国での独自OS普及に見られる技術圏の分断と並行し、国内では決済・ホスティング・物流などの重要インフラが同時多発的に攻撃を受けており、レジリエンス確保が国家・企業共通の命題となっています。",
+    "evidence": [
+     "ファーウェイ独自OS、中国でiOS超え",
+     "全日空や日本郵便で障害、不正アクセス検知でサービス停止",
+     "ヨドバシでメアド1043万件流出",
+     "「お名前.com」全サーバーが緊急停止"
+    ]
+   }
+  ],
+  "forecasts": [
+   {
+    "horizon": "3ヶ月",
+    "prediction": "AI生成コンテンツへの反発が他プラットフォームにも波及し、来歴証明（Provenance）や真正性検証ソリューションの需要が急増する。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "1年",
+    "prediction": "百貨店や大手チェーンでのステーブルコイン決済法制化・実用化が進み、暗号資産を意識しない日常的決済手段として定着し始める。",
+    "confidence": "中"
+   },
+   {
+    "horizon": "5年",
+    "prediction": "知的労働市場の二極化が決定的となり、AIを前提とした少数精鋭の自律型組織が主流化し、従来の年功序列や新卒一括採用は大幅に縮小する。",
+    "confidence": "中"
+   }
+  ],
+  "watch_points": [
+   "OpenAIの数学証明に対する学術コミュニティの査読結果と信頼性評価",
+   "ステーブルコイン決済実証実験（松屋銀座等）の利用規模と手数料・税制面の課題整理",
+   "一連の国内大規模不正アクセス（お名前.com、大手物流等）のインシデント原因とセキュリティ規制強化の動き",
+   "米中首脳夕食会およびG20後のハイテク輸出規制・関税方針"
+  ],
+  "for_you": "AI領域では単に「業務効率化」を謳うプロダクトはコモディティ化し賃金低下圧力を受けるため、人間の真正性証明やコミュニティガバナンス（VRChatのような反発を抑える仕組み）に勝機があります。また、大規模RWA（不動産ST）やステーブルコイン決済の進展は、ブロックチェーン技術が法制度・金融機関と噛み合った証拠です。Web3スタートアップは投機的DAppsから脱却し、コンプライアンスを前提とした実体経済の決済・証券化インフラ構築に焦点を当てるべきタイミングです。"
+ },
  "errors": [
-  "スタートアップ: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=startup+OR+startups+%28site%3Anytimes.com+OR+site%3Abbc.com+OR+site%3Atheguardian.com+OR+site%3Aeconomist.com+OR+site%3Acnbc.com%29+when:1d&hl=en-US&gl=US&ceid=US:en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "国内: gemini 呼び出し失敗: Client error '429 Too Many Requests' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "国際: gemini 呼び出し失敗: Client error '429 Too Many Requests' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "ビジネス: gemini 呼び出し失敗: Client error '429 Too Many Requests' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "テクノロジー: gemini 呼び出し失敗: Client error '429 Too Many Requests' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-  "世界情勢: gemini 呼び出し失敗: Client error '429 Too Many Requests' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+  "スタートアップ: gemini 呼び出し失敗: Client error '429 Too Many Requests' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
  ]
 }
