@@ -1,0 +1,495 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T10:47+09:00",
+ "model": "gemini/gemini-flash-latest",
+ "sections": {
+  "interests": [
+   {
+    "topic": "生成AI",
+    "items": [
+     {
+      "label": "市場動向",
+      "tag": "#Adobe生成AI",
+      "headline": "アドビ、制作ソフトで生成AIの「一括オフ」機能を提供",
+      "one_liner": "Photoshopなどで生成AIを一括無効化できるようになり、使わない選択肢が広がる。",
+      "importance": 3,
+      "summary": "アドビは「Photoshop」や「Lightroom」などの主要ソフトで、生成AI機能を一括して無効化できる設定の提供を始めました。AI機能を誤って利用する事故を防ぎたいプロのクリエイターや、AI生成物の混入を禁じるクライアントワークに配慮した措置です。生成AIを積極的に組み込んできた同社が「AIを使わない権利」を明確に認めた動きとして注目されます。",
+      "background": "アドビ製品には独自AI「Firefly」が深く統合されてきました。しかし、著作権やオリジナリティを重んじるクリエイターや制作現場からは、意図せずAI機能を使ってしまうことへの不安や、AIに頼らない純粋な制作環境を求める声が根強く上がっていました。",
+      "why_trending": "AIの強制適用に対するユーザーの反発や契約上の制約に応えるため、大手ソフトベンダーが公式に「AIを拒否できるスイッチ」を設けたことが象徴的な出来事と捉えられています。",
+      "story": "例えばデザイン会社に勤めるAさんの場合、顧客から「契約上、納品物にAI生成要素を一切入れないでほしい」と指示されることがあります。これまではAI関連ツールを誤操作しないよう神経をとがらせていましたが、一括オフ設定のおかげで違反リスクを気にせず作業に集中できるようになります。",
+      "so_what": "今後は他社の業務ツールでも「AIを使うか使わないか」を利用者側が選べる設計が標準化していく可能性があります。",
+      "sources": [
+       {
+        "title": "アドビ、「Photoshop」などで生成AI機能を一括オフ AIを使わない選択肢も提示",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEY2xSZmZzQnpyRmZvWTVIZ0QxM0drMDNXM2dxSTJnZzh0YjlpejNOd3hicmpJWjczcHBEX0xIS0QycE1aUkpQN3FmelZIZ0twdFNPclVRRVVRNERmQXRPMTVqVU80QlBEWS1FWk5lVTFSTWhMeWZRclZhbTVtRDA?oc=5"
+       },
+       {
+        "title": "Adobe、PhotoshopとLightroomに生成AI機能を一括でオフにする設定",
+        "source": "マイナビニュース",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NeTZXeTNoa1c5S0dvN0ZUNE5ZLVhkTDRubDFDcms3dkhrcXdiMWVDZ2Q4NGNHaFl5YkhhVy1rbDM4T3BHTGlLUmVrVkFia3A5bzBCRXJTN3N2MHZj?oc=5"
+       },
+       {
+        "title": "Adobe Creative Cloud全体で生成AIの選択肢、コントロール性、透明性を拡充",
+        "source": "Howl.Link",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5uOE9TVWpKdnZNQ21IdE5KVmVGdkNLZXVwVkpaNzc2dG9aelR4cmJHU0E0a0lERlNBRTVj?oc=5"
+       },
+       {
+        "title": "アドビ、Creative Cloudユーザーに生成AIのオフスイッチを提供 PhotoshopとLightroomから開始",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EeC1mclFQZVJmY3R0cDZLRkJMT2lTRVZuQ1BHODJfWml6N1FWMUEwUGg1N1pQbTlaM1RiQTgzMWRDR21iWW1jOTRpVHEwQklYOWhIRGNQRkVxbGpIZUdtTmRfYzRoWEVFaUJjZnhKaFNBUzRs?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "市場動向",
+      "tag": "#AI疲れ",
+      "headline": "時短のはずが負担増？ 大企業で深刻化する「AI疲れ」",
+      "one_liner": "生成AI導入企業で約4割が「逆に負担が増えた」と感じており、現場の苦悩が浮き彫りに。",
+      "importance": 2,
+      "summary": "生成AIを導入した大企業において、時短を期待したにもかかわらず約4割が「かえって業務負担が増えた」と感じている実態が明らかになりました。AIが出力した誤情報や不自然な文章を人間が確認・修正する作業に追われ、本来の効率化が果たせていない事例が多発しています。ツールの導入だけでなく業務の進め方自体の再設計が課題となっています。",
+      "background": "多くの企業が全社的なDXや効率化を目指して生成AIを急速に配備しました。しかし「AIに任せれば自動的に仕事が減る」という過度な期待が先行し、出力内容の検証（ファクトチェック）にかかる時間や労力が十分に想定されていませんでした。",
+      "why_trending": "生成AI導入ブームが一巡し、現場で使い続けた結果として生じた「AI疲れ」という副作用が具体的なデータとして表面化してきたためです。",
+      "story": "例えば企画職のBさんの場合、報告書の骨子をAIに作らせたものの、業界固有の文脈がズレていたり事実誤認があったりして、修正に普段以上の時間がかかってしまいました。上司からは「AIを使って早く出せ」と催促され、二重のストレスを抱える結果になっています。",
+      "so_what": "AIを何にでも使わせる方針を見直し、得意な定型業務と人間が担うべき判断業務を切り分けて適切に使い分けるリテラシーが各企業で求められます。",
+      "sources": [
+       {
+        "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+        "source": "ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "新技術",
+      "tag": "#音楽生成AI",
+      "headline": "Google、鼻歌から楽曲を作れる音楽AI「Lyria 4」公開",
+      "one_liner": "鼻歌や自分の演奏から楽曲全体を構築し、楽器ごとの部分修正にも対応した新AIが登場。",
+      "importance": 2,
+      "summary": "Googleは新しい音楽生成AI「Lyria 4」を公開しました。ユーザーが入力した鼻歌や楽器演奏をもとに本格的な楽曲を構築できるほか、特定の区間や特定の楽器パートだけを差し替える再編集にも対応しています。テキストからの自動生成にとどまらず、人間の演奏アイデアを直感的に形にできる点が特徴です。",
+      "background": "テキストを入力して音楽を丸ごと生成するAIは急速に進化していますが、従来のツールは曲全体を一括出力するものが多く、「ギターソロだけ変えたい」「サビのコード進行を直したい」といった制作現場で必須の微調整が困難でした。",
+      "why_trending": "クリエイターが思いついたメロディ（鼻歌や生演奏）を起点にしつつ、細部まで手直しできる高い操作性を持った音楽AIが登場したことで、実用的な創作ツールとしての関心が高まっています。",
+      "story": "",
+      "so_what": "専門知識がない人でも直感的に作曲ができるようになる一方、プロの音楽家にとってもデモ制作やアレンジの試行錯誤が大幅にスピードアップしそうです。",
+      "sources": [
+       {
+        "title": "Google、音楽生成AI「Lyria 4」公開―鼻歌や自分の演奏から曲を構築、区間や楽器だけの再編集に対応",
+        "source": "GameBusiness.jp",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAxOWc4UWh6OG5UUHpVbkxPcWhCbHBjSjRjRWR6YkRKZlE3NVd1Ulh0ZXA0M3Rad1QwU194M0x4Q2kwQ3VtRl9lYkNnblhXRUFHMTUwcm93am5JYk9uQzJHbVBHZWVRbXVT?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "スタートアップ",
+    "items": [
+     {
+      "label": "市場動向",
+      "tag": "#IPO",
+      "headline": "期待の大型上場NOT A HOTELが公募割れ、市場の目線厳しく",
+      "one_liner": "注目を集めたNOT A HOTELの運営会社がIPOで公開価格割れとなり、市場に波紋が広がっています。",
+      "importance": 3,
+      "summary": "高級別荘のシェア購入サービスを手がける「NOT A HOTEL」の運営会社が上場したものの、初値が公開価格を下回る「公開価格割れ」となりました。今年最大級のスタートアップIPOとして大きな期待を集めていただけに、新興市場の冷え込みやビジネスモデルへの投資家の慎重姿勢が浮き彫りになっています。",
+      "background": "NOT A HOTELは、富裕層向けにハイエンドな別荘をアプリ上で共同所有・売買できる革新的な仕組みで急成長し、国内スタートアップ界隈を牽引する存在でした。しかし近年は、世界的な金利高などを背景に新興株式市場全体でリスク選好が後退しており、未上場時の評価額と上場市場での実力評価のギャップが課題視されていました。",
+      "why_trending": "今年のスタートアップ上場市場を占う象徴的な大型案件だったため、公開価格割れという結果が今後の未上場企業の資金調達や上場戦略に冷や水を浴びせるのではないかと議論されています。",
+      "story": "例えば、未上場時代に「新しいライフスタイルを創る革新的企業」として多額の資金を集めた企業があったとします。しかし一般投資家が参加する公開市場では、「景気後退でも高級別荘が売れ続けるのか」「黒字化の再現性はあるのか」といったシビアな数字を厳密に精査されることになります。",
+      "so_what": "今後IPOを目指す新興企業にとっては、知名度や事業の先進性だけでなく、早期の確実な黒字化や堅実な財務実績を投資家に証明できるかがこれまで以上に厳しく問われます。",
+      "sources": [
+       {
+        "title": "スタートアップ今年最大級IPO「NOT A HOTEL」運営会社“公開価格割れ“は、なぜ起きた？",
+        "source": "文春オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RTG9GMFAwbWxaRXB0RHRVSFQ0Ump4ellxbXo2ZnBDM2FTRVcwM0NUcXVybFU1TDhZMTBVdnF0WVNybW9NUF9Bajlucw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "政策",
+      "tag": "#ディープテック支援",
+      "headline": "経産省、核融合など先端技術スタートアップへの公的資金供給を提案",
+      "one_liner": "経産省がNEDOを通じてディープテックや核融合分野へ出資する新たな資金供給策を提案しました。",
+      "importance": 2,
+      "summary": "経済産業省は、新エネルギー・産業技術総合開発機構（NEDO）を通じてディープテックスタートアップや核融合（フュージョン）エネルギー分野への出資・資金供給を行う方針を提案しました。事業化に長期間と莫大な費用を要する最先端分野を、国が直接的な出資で後押しする狙いです。",
+      "background": "核融合や量子、新素材といった「ディープテック」は、実用化すれば産業を根本から変える力を秘めていますが、研究開発に10年以上の年月と数百億円単位の資金が必要です。通常数年でのリターンを求める民間ベンチャーキャピタル（VC）だけでは支えきれず、資金が途切れて研究が頓挫する「死の谷」をどう越えるかが長年の課題でした。",
+      "why_trending": "国家の産業競争力や脱炭素化の主導権を握るため、民間の投資リスクを肩代わりする形で政府が直接出資へ踏み込む動きが本格化しているためです。",
+      "story": "例えば、莫大なクリーンエネルギーを生む革新的装置を開発する大学発ベンチャーがあったとします。実験設備を作るだけで100億円かかり、実用化まで15年かかる場合、民間ファンドはリスクが高すぎて投資できません。そこに政府機関が長期的な視点で出資に入ることで、民間マネーも安心して追随できるようになります。",
+      "so_what": "日本が技術的な強みを持つ分野において、資金難で頓挫することなく世界市場へ挑戦できる環境が整い、次世代インフラを担う大型ベンチャーの創出が加速する可能性があります。",
+      "sources": [
+       {
+        "title": "経産省、NEDOのディープテック・スタートアップ出資とフュージョン資金供給を提案",
+        "source": "Tokyo Brief",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdTF5YmtWMnpQTFEtdFZ6eUIyTGtOem1mQ1d4WHk3LU40VHdOZHItdDl6VGpEUC1SWFZVVGJTbXUxRFlueUdtV0YzV1ZYc3d2LTBLdVdXUlFOdWxrUG5Gc1Bjb3hPWnFZdWpTMUxpTEozT0hXTC1UZ2JMSkJ1MjVtOWFRdkVSdw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "資金調達",
+      "tag": "#AIスタートアップ",
+      "headline": "元グーグル重鎮のAI新興、評価額3兆円超で資金調達模索か",
+      "one_liner": "元Google最高科学者率いるAIスタートアップが約3兆円超の企業価値での大型調達を模索しています。",
+      "importance": 2,
+      "summary": "元Googleの首席科学者ジェフ・ディーン氏が率いるAIスタートアップ「Discovery Loop」が、企業価値220億ドル（約3兆4000億円）規模での巨額資金調達を模索していると報じられました。最先端AIのトップ人材を軸に、創業初期から兆円規模の資金が集まる過熱ぶりが続いています。",
+      "background": "近年の高度なAI開発には莫大な計算インフラ（GPU）と膨大なデータが必要であり、研究開発費が天文学的に高騰しています。これに伴い、GoogleやOpenAIなどのメガテックで中核を担った著名研究者が独立して起業し、実績が未知数な段階から巨大テック企業並みの評価額で巨額マネーを調達するケースが相次いでいます。",
+      "why_trending": "世界的なAI開発競争を牽引してきた大物研究者の起業であり、初期段階のスタートアップとしては異例の評価額での資金調達動向に世界の投資家の注目が集まっています。",
+      "story": "",
+      "so_what": "最先端のAI開発は「数千億円規模の巨額資金を動かせる一握りのスーパースター集団」への寡占化が一段と強まっており、今後の技術覇権の行方を左右する動きとなります。",
+      "sources": [
+       {
+        "title": "元Google首席科学者Jeff Dean氏率いるスタートアップ「Discovery Loop」、評価額220億ドルでの資金調達を模索か",
+        "source": "mashdigi.com",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlRkNyUDF6OGhZWWNTYWRnVHpfaE54M1l2Rm8zaUtseWc4WXN0a1Vsa09jVXRHMUo1Vkk3bU1KYUxMUk5NS2ljZ3N4NUVndVh0bGNmRVdqa0UyY1FqSUpMN1VpYUw5T3N6Z0VwRC1BSW5RekhVY1VuRw?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Web3・ブロックチェーン",
+    "items": [
+     {
+      "label": "市場動向",
+      "tag": "#Web3セキュリティ被害",
+      "headline": "暗号資産の不正被害が過去最悪に",
+      "one_liner": "Web3関連のハッキングや詐欺被害が約96億ドルに達し、過去最悪を記録した。",
+      "importance": 3,
+      "summary": "セキュリティ企業CertiKの年次報告によると、Web3分野におけるハッキングや詐欺による損失額が約96億2000万ドルに達し、過去最悪を更新しました。大手取引所バイナンスに関連する事案などが全体の被害額を大きく押し上げた要因となっています。暗号資産市場の拡大に伴い、サイバー犯罪の手口も巧妙化・大規模化しています。",
+      "background": "暗号資産やブロックチェーン技術を活用したWeb3市場では、技術の進歩とともに巨額の資金が動くようになっています。しかし、プログラムの欠陥や管理体制の甘さを突いたハッキング、フィッシング詐欺などが後を絶たず、安全性の確保が業界最大の課題であり続けています。",
+      "why_trending": "専門企業による年間総括レポートが発表され、被害規模が過去最悪水準に膨らんでいる実態が数字として明らかになったため注目を集めています。",
+      "story": "",
+      "so_what": "Web3サービスを利用する個人や企業は、預入先の安全性や二重認証などの防犯対策を一層徹底する必要があります。業界全体としても信頼回復に向けた法規制やセキュリティ基準の厳格化が進むとみられます。",
+      "sources": [
+       {
+        "title": "Web3損失96.2億ドルで過去最悪、バイナンス事件が全体の3分の2＝CertiK年次報告",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mZXRDWHl4Wmg2dXQwal9nNzliRUk2bnVhTzVXb1BNOWRNaEZMaVRvdHNGbkFHUDk5UU9sUlQ5LWVad0dGNWFJZDFzaFZncGlaaHFYcG9TdFhncXVndkhHU3JvTkxJQjJ2WlY5MV9ZZEdnclo0?oc=5"
+       },
+       {
+        "title": "暗号資産のハッキング・詐欺被害、過去最高の96億ドル＝サーティック",
+        "source": "JinaCoin",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tUFlLTGlPSVZCQndDd240MVVkM1NfRDM2WHhuSDdmVjhyakVRTjJLWVgtWkNxVVowT184dWNQMTROUkNMU2h2RWdXdjRQR0xDUnBXeXRRNGlEVi1RWVI4Xw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "政策",
+      "tag": "#資産トークン化",
+      "headline": "国債や株式のデジタル化を推進へ",
+      "one_liner": "自民党PTが国債や株式をブロックチェーン上で扱うロードマップ策定を政府に要請した。",
+      "importance": 2,
+      "summary": "自民党のWeb3プロジェクトチーム（PT）は、国債や上場株式などの伝統的な金融資産をブロックチェーン上でトークン化するためのロードマップ策定を政府に求めました。現実資産のトークン化（RWA）は取引の効率化や24時間即時決済を可能にする技術として世界的に注目されています。日本国内でも法整備や制度設計を前進させ、金融市場の国際競争力を高める狙いがあります。",
+      "background": "不動産や国債などの現実資産をブロックチェーン上の電子データとして発行・管理する「トークン化」は、管理コストの削減や小口投資の実現につながる次世代金融インフラとして各国で実証実験が進んでいます。",
+      "why_trending": "与党の専門チームが政府に対して具体的な工程表の策定を正式に働きかけたことで、政策としての実現に向けた議論が一歩前進したためです。",
+      "story": "例えば国債や株式の取引を行う投資家の場合、現在は取引所の営業時間内での売買や数日かかる受け渡しが一般的ですが、トークン化が実現すれば土日を含め24時間いつでも瞬時に少額から売買できるようになります。",
+      "so_what": "将来的に金融商品の売買手続きが大幅に簡素化され、個人投資家でもより手軽に多様な資産へ分散投資できる環境が整う可能性があります。",
+      "sources": [
+       {
+        "title": "国債や株式のトークン化、自民党PTが政府にロードマップの策定を要請",
+        "source": "JinaCoin",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lWUw2b1BPNjkyTENqdUNxSEFWZGFOaWpDaWhXd29fTnZXc1g3bXl1a2V0Yy1qTDNoei0tblc4TDZqTzZ4QXNpQjlrbU9zWGptTjlXNU5TeHpaYV84bF9WRUtpV2JfZw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "規制・法律",
+      "tag": "#ステーブルコイン規制",
+      "headline": "送金規制を一部デジタル通貨に拡大",
+      "one_liner": "金融庁が信託型ステーブルコインの一部に送金時情報の共有義務を課す改正案を公表した。",
+      "importance": 2,
+      "summary": "金融庁は、法定通貨と価値が連動する「信託型ステーブルコイン」の一部について、送金時に送受金者の情報を通知する「トラベルルール」の適用対象に含める規則改正案を公表しました。マネーロンダリング（資金洗浄）やテロ資金供与の防止に向けた規制強化の一環です。ステーブルコインの実用化が進む中、悪用を防ぐ枠組みの整備が急がれています。",
+      "background": "国際的な金融規制組織（FATF）の要請に基づき、暗号資産の送金時には不正利用を防ぐため送金人・受取人の個人情報を事業者間で共有する「トラベルルール」が導入されています。しかし、新しく登場したステーブルコインはその設計や信託形態によって適用の有無が分かれていました。",
+      "why_trending": "金融庁が具体的なパブリックコメント（意見公募）を伴う規則改正案を公表し、制度の穴を埋める規制強化に乗り出したためです。",
+      "story": "例えばステーブルコインを使って海外の知人へ送金しようとする場合、これまでは簡単な操作で送れたものが、今後は銀行送金のように受取人の氏名や住所などの情報入力を厳格に求められるようになります。",
+      "so_what": "犯罪資金の流入を防ぐ安心感が高まる一方で、利用時の手続きが増えるなど利便性とのバランスや、取り扱い事業者のシステム対応コストが今後の課題となります。",
+      "sources": [
+       {
+        "title": "信託型ステーブルコインの一部もトラベルルール適用へ──金融庁が規則改正案を公表",
+        "source": "JinaCoin",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0WXRUQXlPYWU0bzVIaXctNmwwSXFTUmZERzVlN1UxYjJtMXRWdlFKVk44R2I0R3pRMGF1ZDlfNnQ0SGZUc3E3dktKRHMxck84UnE4all0V2ZSVmhR?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "general": [
+   {
+    "topic": "国内",
+    "items": [
+     {
+      "label": "政策",
+      "tag": "#税制改正",
+      "headline": "法人事業税の地方配分増へ 都は5000億円減収で反発",
+      "one_liner": "政府・与党が法人事業税の地方配分拡大を調整。都知事は反発し首相と会談へ。",
+      "importance": 3,
+      "summary": "政府・与党は、都市部に偏る税収の格差を是正するため、法人事業税の一部を地方へ再配分する割合を現在の3割から5割台へ引き上げる調整に入りました。これにより東京都は約5000億円の減収となる見通しで、強く反発する小池知事は高市首相と会談して見直しを直談判します。",
+      "background": "大企業が集中する東京都などの都市部は法人関係の税収が潤沢な一方、地方自治体は税収不足に悩まされています。国はこの偏りを埋めるため、本来は地方税である法人事業税の一部をいったん国税として吸い上げ、地方へ配分し直す仕組み（地方法人特別税・法人事業税交付金など）を運用してきました。",
+      "why_trending": "年末の税制改正論戦が大詰めを迎える中、地方への再配分率を大幅に引き上げる具体案が急浮上し、最大の減収影響を受ける東京都のトップが首相に直接抗議する異例の展開となったためです。",
+      "story": "例えば東京都に本社を置くA社の場合、自社が納めた税金のうち都の予算に使われる割合が減り、より多くの額が地方交付金などの原資として地方自治体に回るイメージです。結果として都の手元に残る財源が削られることになります。",
+      "so_what": "東京都独自の高校授業料実質無償化や子育て支援策の財源に影響が及ぶ可能性がある一方、地方自治体にとっては財源強化の追い風となります。都市の国際競争力維持と地方創生のどちらを優先すべきか、対立が激化しそうです。",
+      "sources": [
+       {
+        "title": "法人事業税、地方への再配分を「3割→5割台」へ 政府・与党が調整 5000億円減に反発の小池都知事 きょう高市総理と会談へ",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VYUpyazNtUUxEOHhveEEyX1VmaDlRNDBGLU9QNzA5ZFJfc0hETGo3ZmlFaUlERDctWVhKVi1aclpxaU9GYVRfNFRWd01uemhBOUtXN3EwZ29GN0FPN1B1RDdqTkh6TmpvMDNDenViWE9INEdDRTExSWZFT0FJZzQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "政策",
+      "tag": "#安保3文書",
+      "headline": "安保3文書が18日閣議決定へ 非核三原則の例外は見送り",
+      "one_liner": "防衛指針の安保3文書が18日閣議決定へ。非核三原則の「例外」明記は見送られました。",
+      "importance": 3,
+      "summary": "政府は改定を進める「国家安全保障戦略」など安保関連3文書について、18日にも閣議決定する方針を固めました。焦点の一つだった非核三原則への「例外」規定の明記は見送られ、自民党と日本維新の会が大筋で了承する見通しです。",
+      "background": "安保3文書は日本の防衛政策の基本方針を定めた最重要文書です。厳しい安全保障環境を背景に、防衛力の抜本的強化や反撃能力（敵基地攻撃能力）の保有などが議論されてきました。その中で、米国の「核の傘」の有効性確保などを巡り、非核三原則の扱いについても一部で議論が浮上していました。",
+      "why_trending": "与党と連携協議を進めていた日本維新の会が大筋了承するめどが立ち、18日という具体的な閣議決定日程が見えたことで、改定作業が最終局面を迎えたためです。",
+      "story": "",
+      "so_what": "今後の防衛費の使い道や自衛隊の防衛体制の枠組みが正式に確定します。日本の安全保障方針が大きく前進する一方、財源確保の議論や周辺諸国との外交関係への影響が引き続き問われます。",
+      "sources": [
+       {
+        "title": "安保３文書１８日にも閣議決定、非核三原則「例外」明記見送り…自民と維新が大筋了承へ",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CX0RCdG5EcTNTU0ljSmZ5THM0SkJXWWl3cDVXbnVCZ3o1M3ByWE9IUXVhRGFnVEVobGVWQllRUnpDX3hrb3dTbTNXeHdSdk9kRU1RMkF0Z3FKR1dCTHNEdHBlY2s5Zw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#三幸製菓",
+      "headline": "三幸製菓の火災公判 元幹部ら罪認める 同様火災6回放置",
+      "one_liner": "6人が死亡した米菓工場火災の初公判で、元幹部4人が過失を認め過去の火災放置も判明。",
+      "importance": 2,
+      "summary": "2022年に新潟県で6人が死亡した三幸製菓の工場火災を巡り、業務上過失致死などの罪に問われた元幹部4人が初公判で起訴内容を認めました。過去に同種の火災が6回も発生していたにもかかわらず、十分な安全対策を怠っていた実態が法廷で明らかになりました。",
+      "background": "2022年2月、米菓大手・三幸製菓の荒川工場（新潟県村上市）で深夜に火災が発生し、清掃や製造作業に当たっていたアルバイトや従業員6名が亡くなりました。乾燥機周辺にたまる煎餅くずの発火リスクが以前から指摘されていました。",
+      "why_trending": "刑事責任を追及する裁判が本格化し、元幹部らが過失を認めたこと、さらに過去6回の火災という重大な危険の兆候を放置していたずさんな管理実態が公に示されたため注目を集めています。",
+      "story": "",
+      "so_what": "「過去に火災が起きても大事故にならなかったから大丈夫」という現場の慢心が最悪の結果を招いた事例です。製造業のみならず、あらゆる企業においてヒヤリハットの軽視や安全管理体制の不備が経営陣の刑事責任に直結することが改めて浮き彫りとなりました。",
+      "sources": [
+       {
+        "title": "６人が死亡した三幸製菓の工場火災、元幹部４人が業務上過失致死認める…同様の火災６回発生も対応怠る",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4d2ZZbERCQmNUUnphdm9YSzk3ZTJoV3BReVhIVXAxZkY3cVRKT2FINjVKdmdVUlEyQ01TcjdTSmRraHhTQWpOdk1MLWhna3Z0UmV3Q1lpODl1SnZ3RVVCM0lLVjhiSWFuaWJDSFgxUUZYUQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "国際",
+    "items": [
+     {
+      "label": "国際情勢",
+      "tag": "#G20サミット",
+      "headline": "G20閉幕、ウクライナ情勢や協調巡り首脳間の溝浮き彫り",
+      "one_liner": "トランプ氏のロシア寄り発言に欧州が反発するなど、G20首脳宣言を巡り各国の足並みの乱れが鮮明となった。",
+      "importance": 3,
+      "summary": "BBCやロイター通信などによると、閉幕したG20サミットではトランプ米大統領が「プーチン氏が和平を求めている」と発言したのに対し、フランスのマクロン大統領が反論するなど対立が表面化しました。またFNNなどが報じたところでは、首脳宣言の署名を巡ってもブラジルが拒否するなど、国際社会の合意形成の難しさが際立つ結果となりました。",
+      "background": "ロシアによるウクライナ侵攻以降、欧米諸国はロシア制裁とウクライナ支援で協調してきましたが、新興国との温度差が常に課題となっていました。さらに米国の政権交代を背景に、対露政策や多国間協調のあり方を巡って欧米間でも方針の食い違いが深刻化しています。",
+      "why_trending": "主要国が集まるG20の舞台で、首脳宣言がすんなりまとまらず、首脳同士が公の場で和平の責任や主導権を巡り牽制し合う異例の展開となったため注目を集めています。",
+      "story": "",
+      "so_what": "主要国による国際秩序の維持や結束が一段と難しくなり、地域紛争の調停や多国間ルールの運用が停滞するリスクが高まっています。",
+      "sources": [
+       {
+        "title": "トランプ氏、和平求めているのはプーチン氏でゼレンスキー氏ではないと主張　G20閉幕",
+        "source": "BBC",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ed3g2WGM0MkhkVldPTWdpQll4cUc5Tk1rWDhvT3lYa1pnX0hYVU5FYUZrbE95cEpGdks2WTF3anZQVEhsaFoyVkJ4UjBpMzRkS3Vpa28zT1VpVXJnN2VJctIBZkFVX3lxTFBqVEZqTDFONHRuWm1hNHJRM045eU9CazU0OTZmNi1PQUhUdzlWbzI4QTNxSE9pYl80NV9kMzFleDIwaWpzV2hYaUJQdjlTSml6bjlJUXk4VkJYVGNMandzQTA1S0QyZw?oc=5"
+       },
+       {
+        "title": "国際影響力の低下浮き彫り トランプ氏、欧州・新興国と溝―米国抜きで連携も・Ｇ２０",
+        "source": "時事ドットコム",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9qWDRyc0g1c3VLUnlZa00tb0NyZ3YwNF9EV0ZTSllibkJLLVV3M1NOWkxBY2RoelVpMVdLakk5LVRLZFc0TlVHbmpkdGpqRzNZSGpwUU90cE8zSzlfRkJ5VDltVQ?oc=5"
+       },
+       {
+        "title": "G20閉幕 首脳宣言で足並み乱れ ブラジルは署名拒否 米中首脳会談は半導体協力で合意 高市総理は35分間トランプ氏と会談し協力要請（FNNプライムオンライン（フジテレビ系））",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OV214U3ZGR29tNDNNbGo4eWtlWnVxS3JmLXVNMTFYMDIxZ2dORTZVSl9JbkhiVzV3d2hteGhMX2N6T3FXcGQ2ZkdhLU5LeHdBSzg2NGRsQzhneXlaM3BoOTFPX19JOGJoMGQ5c0Fxd0hRa3dXbGhxMDJUZWRwcEU?oc=5"
+       },
+       {
+        "title": "マクロン氏「平和望むのはウクライナ」、トランプ氏発言を暗にけん制",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTV8zZG54Mzhpam9Rdkxid0NaU1NYdkNzenlOaVgwSlR5NXRfdkhUUDM4amdaZmNYeWRxM1lHQ3c2NDJ2N0NlRURHTk43VXFKSXMwb2wtT29qMkxMelNKMzhSblF6akc4VzM0dW8xdmU2eHAxZ2VXbWExd082R09Yb1liTEZOdw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "紛争・安全保障",
+      "tag": "#ホルムズ海峡",
+      "headline": "ホルムズ海峡でタンカー爆発、イラン情勢受け緊張高まる",
+      "one_liner": "要衝ホルムズ海峡でタンカーが爆発炎上し、イランも軍事作戦命令を出すなど中東の緊張が急激に高まっている。",
+      "importance": 3,
+      "summary": "ロイター通信によると、世界の石油輸送の要所であるホルムズ海峡でタンカー4隻が爆発・炎上したとイラン革命防衛隊が発表しました。TBSなどの報道によれば、イラン軍事当局は米軍の海上封鎖を打破する作戦命令を出したとされ、エネルギー輸送路周辺での偶発的な衝突や供給リスクへの懸念が急速に強まっています。",
+      "background": "中東ではイスラエルと周辺勢力との武力衝突が続いており、対立の構図がイランや米国を巻き込む形で拡大してきました。ホルムズ海峡は世界の原油輸送の約2割が通過する重要航路であり、同海峡の封鎖や治安悪化は世界経済に直接的な打撃を与えます。",
+      "why_trending": "原油輸送の心臓部で実際にタンカーの被害が確認され、軍事的対立が物流遮断の段階へ発展する現実味を帯びてきたためです。",
+      "story": "",
+      "so_what": "中東依存度の高い原油の輸入価格が跳ね上がり、ガソリン代や電気・ガス料金の再上昇など家計や企業コストに波及する恐れがあります。",
+      "sources": [
+       {
+        "title": "ホルムズ海峡でタンカー4隻が爆発・炎上、イラン革命防衛隊が発表",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSlE3bUZSMFN6elU3V2lWZ2pST0tlWVJ2b09tRnFCc3pyMW1vNU5rMHQyUVAtQUhwRDJ0N2NhbWljeno3ZGsxd3NPbnRHSTg4VnlkLTV0SjVVWmcybERKNFhIMmpEODlKNldkaVNuWmI3MWZXMWhMVndKSHZ6X2ZBUE9PdEQ3ZHM?oc=5"
+       },
+       {
+        "title": "イラン「米軍の海上封鎖を打破へ」 軍事当局に作戦命令 緊張高まるおそれ（TBS NEWS DIG Powered by JNN）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wbkVTXzY5d3BxNk9BTmkyamNUZE1Qbm03MG1nU1AzQUdvYUZYMkRkRmp0R0FKZFBQbE5kWEk5YW81dGFPcUxsY016RkhFZDN2YXB6Sm5uc2w0NUNVSkxYREg2UjRkNjlyQ2IzSjdXdGphZzBBSzdQZkdPcVd1SjQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "国際情勢",
+      "tag": "#通商政策",
+      "headline": "ブラジルなど3カ国が連携強化、米関税方針に対抗へ",
+      "one_liner": "米国の関税引き上げ方針に対し、ブラジル・カナダ・メキシコが重要鉱物や貿易での協力枠組みで合意した。",
+      "importance": 2,
+      "summary": "読売新聞の報道によると、トランプ米政権による関税強化策を警戒するブラジル、カナダ、メキシコの3カ国が、貿易や重要鉱物など6分野における協力枠組みで合意しました。米国依存を低減させ、互いの資源や供給網を補完し合うことで通商圧力への対抗力を高める狙いがあります。",
+      "background": "米国第一主義を掲げるトランプ政権は、近隣国や主要貿易相手国に対しても一律の関税引き上げをちらつかせています。これに対し、これまで米国経済圏に深く組み込まれてきた国々が独自に結束を模索する動きが広がっています。",
+      "why_trending": "米国の主要な貿易パートナーである3カ国が、米国抜きの多国間連携で自衛策を打ち出したことで、世界的な通商包囲網の再編が意識されているためです。",
+      "story": "例えば、これまで米国向けに多くの資源を輸出していた部品メーカーの場合、米国から突然重い関税を課されると工場が立ち行かなくなります。そこでカナダやメキシコなど別の大口顧客とあらかじめ融通し合える仕組みを作っておくことで、特定国の関税ショックを和らげようとしています。",
+      "so_what": "世界的なサプライチェーンのブロック化や多極化が進み、企業は従来の米国中心の供給網から多角的な調達ルートへの見直しを迫られます。",
+      "sources": [
+       {
+        "title": "トランプ関税に反発のブラジル・カナダ・メキシコ、貿易や重要鉱物など６分野での協力枠組みで合意",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1rYjFVcDZqMGNmdS1vNzhnc3lsaV9mbnQzZDhWYklhUVlSWTFjWmNrOExBNm1XX19Gc09PckQxc3hJVHB2Wk55bHNuRVBJT1U0LUVkTGxaWnNTTldzZTU0SDh3?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "ビジネス",
+    "items": []
+   },
+   {
+    "topic": "テクノロジー",
+    "items": [
+     {
+      "label": "規制・法律",
+      "tag": "#AI規制",
+      "headline": "EUが「AIによる解雇」禁止へ法案提案",
+      "one_liner": "EUがAIの判断のみによる解雇を禁止する法案を提案。労働者の権利保護へルール整備が進む。",
+      "importance": 3,
+      "summary": "欧州連合（EU）が、AI（人工知能）のアルゴリズムによる判断のみで従業員を解雇することを禁じる法案を提案しました。AIの普及に伴い、雇用現場で働く人々の権利が不当に侵害されるのを防ぐ狙いがあります。成立すれば世界各国の雇用慣行やAI運用ルールにも波及する可能性があります。",
+      "background": "業務効率化を目的に、従業員の業績評価や人員配置にAIを活用する企業が世界的に増えています。一方で、AIがどのような基準で判断を下したのかがブラックボックス化し、不透明なまま解雇されるリスクが懸念されていました。",
+      "why_trending": "世界的な「AI法」を制定するなど規制をリードするEUが、雇用や生活に直結する「AIによる解雇」という具体的な課題に対して法的規制の網をかける動きに出たため注目されています。",
+      "story": "例えばある企業で、人事AIが「最近の業務チャットの送信数が少ない」などのデータだけで特定の社員を低評価とし、上司が理由を吟味せず機械的に解雇通知を出すような事態を防ぐ法案です。解雇には必ず人間による精査と明確な説明が義務付けられます。",
+      "so_what": "AIを使った人事管理・採用ツールの開発や導入に厳格な説明責任が求められるようになります。日本企業も欧州拠点をはじめ、今後の人事評価システムの運用方針を見直す契機になりそうです。",
+      "sources": [
+       {
+        "title": "EU AIによる解雇禁止へ法案提案",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90UUhCNTVDcWxXemZlMlc5a0xEdExfS0gxX1gzdnotMm1KTnJvdU1ESjBOdXZ1MnFsSlJ3QWFtckd4SkU0c19YanNodmF2YjhH?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "市場動向",
+      "tag": "#半導体メモリー",
+      "headline": "AI特需で半導体に異変、汎用メモリーが高騰",
+      "one_liner": "半導体各社がAI向け先端品を優先した結果、供給が絞られた汎用品メモリーの価格が高騰している。",
+      "importance": 2,
+      "summary": "生成AIの普及でサーバー用先端メモリーの需要が急増した影響で、従来の汎用DRAM（記憶保持用半導体）の価格が急上昇する現象が起きています。半導体大手各社が限られた生産ラインを利益率の高い先端品へシフトさせたためです。結果として、旧世代品が品薄になり価格が逆転する異変が生じています。",
+      "background": "生成AIの計算処理には「HBM」と呼ばれる超高速・大容量の先端メモリーが不可欠です。主要な半導体メーカーは生産設備を急速にHBM向けへと切り替えてきました。",
+      "why_trending": "先端品の増産に注力した結果、通常のパソコンや家電などに使われる汎用メモリーの供給が想定以上に細り、足元で汎用品の市場価格が高騰している実態が明らかになったためです。",
+      "story": "例えば、有名レストランのシェフが利益の大きいVIP向けコース料理の仕込みに専念した結果、普段の定番ランチ定食の数が足りなくなってしまい、かえって定食の値段が跳ね上がってしまったような状態です。",
+      "so_what": "AIサーバーだけでなく、一般的なパソコンや家電、車載機器など身近な製品の部材コストが上昇し、今後の製品価格に転嫁される可能性があります。",
+      "sources": [
+       {
+        "title": "AI需要でDRAM価格が「意外な逆転」 先端品の生産優先、汎用品が高騰",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OUGk3clF5VE0zYkNHSW5NNVJHMkNiUWxJRFVMbkN2cFRLT0JvbElCQ2lyZ3NMdUo5N0dsY1Z0emFzb1lWMEZCbmEzN1pKWUVvOFlxMWttTnZyNXhQOEtwbnhVRWpycF8xOEc1Mw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "規制・法律",
+      "tag": "#データセンター",
+      "headline": "AI支えるデータセンター、各地で建設反発や規制",
+      "one_liner": "データセンター急増で排熱や環境への懸念が高まり、欧州での建設中止や日本での住民トラブルが表面化。",
+      "importance": 2,
+      "summary": "生成AIの爆発的普及に伴い世界中でデータセンターの建設ラッシュが続いていますが、環境や周辺環境への負荷を巡る摩擦が深刻化しています。ベルギーでは完成寸前の米グーグルのデータセンターに建設中止命令が出たほか、日本国内でも住宅街近くでの建設に伴う排熱や騒音を巡るトラブルが起きています。法整備やインフラ規制が追いついていない実態が浮き彫りになっています。",
+      "background": "データセンターはAIの高度な計算を支える基盤ですが、膨大な電力と冷却水を消費し、巨大な空調排熱や騒音を発生させます。これまでオフィスビルと同等の扱いで建設できるケースが多く、制度設計が課題視されていました。",
+      "why_trending": "巨大IT企業の大規模投資が環境保護の観点から差し止められた事例や、国内での生活環境悪化の訴えが相次ぎ、AIブームの影のコストとして社会問題化しているためです。",
+      "story": "例えば自宅マンションのすぐ隣の区画に突如データセンターが建設され、24時間稼働する大型冷却ファンの騒音や排熱によって窓が開けられなくなるといった、住民生活への直接的な影響が各地で起きています。",
+      "so_what": "今後はデータセンターの立地規制や環境対策基準が国内外で強化される見通しで、AIインフラの整備コスト増や稼働スケジュールの遅延につながる可能性があります。",
+      "sources": [
+       {
+        "title": "ベルギーで完成寸前のGoogleデータセンターに建設中止命令。原因は…（ギズモード・ジャパン）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0UHMtaXZLcGpIZjdkZmd1cl9EdFhjclcwdU1EaGZSRGtkU1E2TklfaWE3UXN3WUVDbHVhaklBT3JKQnNWRl9na3NreVV1bmdBVy1maTViNF9aTTFxOGQ4Mmw4MklUUWFDTTJxZzRkWEF1WV9WMm9jQ0RLYVZDbEU?oc=5"
+       },
+       {
+        "title": "データセンターが突如マンションに…「床が熱い」「汗だく」暮らしに異変 建設ラッシュも法整備が追い付かず“事務所”扱い【news23】（TBS NEWS DIG Powered by JNN）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fcGFzWU5uVEFmSVhudUNCSWRVUWtvWURLc2RSNlFKMHRqaGo1My1pUkNDTTdXMU1sLWszeW1Yb0daYy10Q3N3UDY2dDA0UHNrZ3BXLXhLSWtrcUV0bVcwSTkzSEFYQmREWlVmSkJ4MEtRSlFId1c3TGVXNnhrSk0?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "outlook": {
+  "tldr": [
+   "AI導入による現場負担や拒絶反応が顕在化し、人間主権の制度化が加速。",
+   "投資市場はトップAI・国策分野への偏重と一般新興の冷え込みに二極化。",
+   "暗号資産不正が過去最悪となる中、国債トークン化など制度統合が進展。"
+  ],
+  "big_picture": "前日に顕在化した物理・インフラ摩擦に加え、現場での「AI疲れ」や「AI不使用の権利（アドビ）」、EUの解雇禁止法案など、技術を受け入れる人間側の拒絶反応と制度的防衛が明確な潮流となってきました。地政学的な分断やエネルギー輸送路の緊張が続く中、資本市場では国策ディープテックや極少数のトップAIへ資金が超集中する一方で、一般新興企業への選別が激化しています。Web3領域でも巨額被害という影を抱えつつ、国債のトークン化（RWA）や規制強化を通じた伝統金融インフラへの同化が急速に進んでいます。",
+  "currents": [
+   {
+    "title": "AI熱狂の反動と人間主権",
+    "description": "生産性向上の期待で導入されたAIが確認業務増という「逆摩擦」を生み、クリエイティブや雇用現場で『使わない・頼りすぎない権利』を法や機能として担保する動きが急拡大しています。",
+    "evidence": [
+     "アドビ、制作ソフトで生成AIの「一括オフ」機能を提供",
+     "時短のはずが負担増？ 大企業で深刻化する「AI疲れ」",
+     "EUが「AIによる解雇」禁止へ法案提案"
+    ]
+   },
+   {
+    "title": "資本選別の極大化と国策化",
+    "description": "一般コンシューマー系スタートアップの上場が冷え込む一方、米中対立や国家競争力に直結するフュージョン・基盤AI技術には公的資金や兆円規模の民間マネーが集中し、二極化が決定打となっています。",
+    "evidence": [
+     "期待の大型上場NOT A HOTELが公募割れ、市場の目線厳しく",
+     "経産省、核融合など先端技術スタートアップへの公的資金供給を提案",
+     "元グーグル重鎮のAI新興、評価額3兆円超で資金調達模索か"
+    ]
+   },
+   {
+    "title": "Web3の二層分離と制度統合",
+    "description": "無許可型の暗号資産エコシステムで犯罪被害が過去最悪を更新する一方、国家や金融当局はRWAやトラベルルール適用を通じて、ブロックチェーン技術を既存金融の効率化装置として取り込み始めています。",
+    "evidence": [
+     "暗号資産の不正被害が過去最悪に",
+     "国債や株式のデジタル化を推進へ",
+     "送金規制を一部デジタル通貨に拡大"
+    ]
+   }
+  ],
+  "forecasts": [
+   {
+    "horizon": "3ヶ月",
+    "prediction": "企業向けAIツールにおいて「AI不使用証明」や「オプトアウト機能」の実装がエンタープライズ契約の必須要件となる。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "1年",
+    "prediction": "AIと非AI、ディープテックと一般テックの調達環境格差が拡大し、国内外でミドル・レイタースタートアップの大規模なダウンラウンドや事業売却が頻発する。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "5年",
+    "prediction": "日米欧で国債や投資信託のRWA（オンチェーン化）が標準インフラ化し、パブリックチェーンと許可型チェーンの決済レイヤーが完全に分化して定着する。",
+    "confidence": "中"
+   }
+  ],
+  "watch_points": [
+   "EUにおける「AI解雇禁止法案」の成立可否と他国法制への波及",
+   "自民党Web3 PTによる「国債・株式トークン化」法整備の工程表公表",
+   "ホルムズ海峡情勢の緊迫化に伴うエネルギーコスト急騰と、データセンター電力価格への転嫁動向"
+  ],
+  "for_you": "生成AI領域では、単なる生成機能の追加ではなく「人間の監査負担を最小化するワークフロー再設計」や「AI不使用を保証するガバナンス設計」自体が強力な競合優位性になります。スタートアップやWeb3の文脈では、単なるバズワードによる資金調達環境は完全に終わりました。RWAや国策ディープテックのように、規制に準拠し既存インフラと強固に接続された実需モデルを構築することが、冷え込む市場を生き残る鍵となります。"
+ },
+ "errors": [
+  "ビジネス: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtcGhHZ0pLVUNnQVAB?hl=ja&gl=JP&ceid=JP:ja'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+ ]
+}
