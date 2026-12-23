@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T10:14+09:00",
+ "model": "gemini/gemini-flash-latest",
+ "sections": {
+  "interests": [
+   {
+    "topic": "生成AI",
+    "items": [
+     {
+      "label": "政策",
+      "tag": "#教育とAI",
+      "headline": "学校でのAI利用に新指針、文科省",
+      "one_liner": "文科省が指針素案を改定し、生成AIによる思考力低下への懸念や情報活用能力の育成を盛り込んだ。",
+      "importance": 3,
+      "summary": "文部科学省は、小中高校向けとなる生成AI活用の指針素案を改定し、内容を拡充しました。AIに頼りすぎることで子どもの「思考力の育成が阻害される」リスクを明記し、使いこなすための情報活用能力の育成を求めています。",
+      "background": "文科省は2023年に暫定指針を策定し、学校現場での限定的な活用を認めてきました。しかし現場での利用が急速に広がる一方、宿題の丸投げや読書感想文の自動作成などによる学習効果への悪影響が教育関係者から懸念されていました。",
+      "why_trending": "生成AIの普及スピードに対して学校の教育方針が追いついていない現状を受け、国としてリスク管理と正しい活用のバランスを明確にする必要が生じたためです。",
+      "story": "例えば中学生のA君が国語の課題で「自分の意見」を書く際、最初からAIに答えを尋ねて丸写ししてしまうと、自ら悩んで論理を組み立てる力が育ちません。新指針では、AIの回答を鵜呑みにせず「本当に正しいか」「自分ならどう考えるか」を批判的に検証させる指導が学校に求められるようになります。",
+      "so_what": "子どもの宿題や授業でのAI利用ルールがより具体化されます。親や学校は「一律に禁止する」のではなく、思考力を損なわずに道具として賢く使わせる教育姿勢が求められます。",
+      "sources": [
+       {
+        "title": "生成ＡＩ巡り「思考力の育成が阻害」リスクなど内容拡充…文科省の小中高向け指針の素案「情報活用能力育成を」",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB6OFVUYlVWNHhBNzhFM0JCOTdTcnhMNklBNnNHQVZlYWZpZ3V4cERMaEJ3LV9qVEcwRU83d3dUS2Vlb2NGMy1RN1JySkNzNk8zZk5TVndaVnE5WV9CblhrX2lzN2tZSElXSFJTZ2pGX1MwYlU?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#生成AI悪用",
+      "headline": "生成AIが偽サイト誘導、手口が巧妙化",
+      "one_liner": "生成AIの検索回答を悪用して利用者を偽サイトへ誘い込む手口が約7千件確認され、警戒が強まっている。",
+      "importance": 3,
+      "summary": "生成AIの検索機能などを悪用し、利用者を偽サイトへ誘導する手口が6969件確認されたことが調査で分かりました。AIが提示する自然な要約や参照リンクに悪意あるURLを紛れ込ませるなど、手口の巧妙化が進んでいます。",
+      "background": "近年、従来のキーワード検索に代わり、AIがネット上の情報を集約して回答・参照元を提示する検索サービスが普及しています。利用者はAIの回答を信じ込みやすいため、サイバー犯罪者がその仕組みを逆手に取る攻撃手法が問題視されていました。",
+      "why_trending": "AI検索が一般ユーザーの日常的な調べものツールとして定着したタイミングで、具体的な被害リスクを示す調査データが明らかになったためです。",
+      "story": "",
+      "so_what": "「AIが教えてくれたリンクだから安全」という思い込みは禁物です。振込先や個人情報の入力、ソフトのダウンロードなどを求めるページを開く際は、URLや公式サイトのドメインを必ず直接確認する自衛策が必要です。",
+      "sources": [
+       {
+        "title": "生成AIが偽サイトへ誘導「6969件」、いったい何が起きている？ 調査で分かった“巧妙な手口”（1/2 ページ）",
+        "source": "ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTDB6ZzNlZ2ZHYUtvZWNndWxqWjVPT2RxSV9WZU1wLU9Udk1RN0EtQllhT3pQbDA4NG5SWUt1Q0czMnpIR0REMEw0NFZjd29qaElYTkkwdUhuck1jYlhaRHg0UElNZEJHNnRWT2IwWkpyUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "M&A・提携",
+      "tag": "#車載AI",
+      "headline": "米GM、車載システムにグーグルAI",
+      "one_liner": "米自動車大手GMがGoogleと提携し、車載サービスに生成AI「Gemini」を導入する。",
+      "importance": 2,
+      "summary": "米自動車大手ゼネラル・モーターズ（GM）は米グーグルと提携し、自社の車載コネクテッドサービス「オンスター」に生成AI「Gemini」を導入すると発表しました。音声操作の精度向上や、取扱説明書の検索など運転手への高度な対話型アシスタント機能の提供を目指します。",
+      "background": "自動車業界では、車両の価値がソフトウェアによって決まる「SDV（ソフトウェア定義車両）」への転換が進んでいます。運転中の利便性と安全性を高めるため、音声認識の高度化や車内アシスタントへの生成AI導入で各社が開発競争を繰り広げています。",
+      "why_trending": "巨大IT企業の最先端AIが、自動車という日常のハードウェアの基幹サービスへ本格的に組み込まれる具体的な大型提携事例となったためです。",
+      "story": "",
+      "so_what": "車内での「エアコンをつけて」といった単純操作にとどまらず、「この警告灯の意味は？」「ここから寄れるおすすめの充電スポットは？」といった複雑な対話が自然に行えるようになり、運転体験そのものが大きく変わっていきます。",
+      "sources": [
+       {
+        "title": "ＧＭ、グーグルと提携 オンスターに生成ＡＩ「ジェミニ」導入へ＝米国株個別(株探ニュース)",
+        "source": "Yahoo!ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzVvMHJhS09HQTRLQ210bDR5b2pxcUxacUxxdjhocnMwcVRqSm5nQjFBUmU5ZV9JaVBzVUktd0VmOVVaLU9EcXd0YzBzSWxmdWZsbkdhNTVlQVRlZkRGVkFzQ1FKX2h1MWNaazZKYndFODRXNGM2b3h6OFBySGdfd3k5d2NUU1U?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "スタートアップ",
+    "items": []
+   },
+   {
+    "topic": "Web3・ブロックチェーン",
+    "items": []
+   }
+  ],
+  "general": [
+   {
+    "topic": "国内",
+    "items": []
+   },
+   {
+    "topic": "国際",
+    "items": []
+   },
+   {
+    "topic": "ビジネス",
+    "items": []
+   },
+   {
+    "topic": "テクノロジー",
+    "items": []
+   }
+  ]
+ },
+ "outlook": {
+  "tldr": [
+   "米GMが車載AIにGoogle導入、移動空間のAIインフラ化が加速",
+   "生成AI悪用の偽サイト誘導が多発、検索連動型攻撃の脅威が拡大",
+   "文科省が学校向けAI指針改定、思考力低下の懸念とリテラシー育成"
+  ],
+  "big_picture": "前日に見られた「AIの実体経済浸透」がさらに進み、車載システムや学校教育といった日常のインターフェースへAIが急速に定着しつつあります。しかし、AI検索の信頼性を逆手に取った巧妙なサイバー攻撃が急増するなど、インフラ化に伴う新たな脆弱性が顕在化しています。社会全体がAIを前提とした運用へ移行するなかで、技術の導入スピードに対し、真正性の検証基盤や人間のクリティカルシンキングといった防御機能の構築が追いつかない歪みが生じています。",
+  "currents": [
+   {
+    "title": "日常接点のAIインフラ化",
+    "description": "モビリティや教育といった人々の生活基盤に生成AIが深く組み込まれ始めています。GMのGemini採用に見られるように、ハードウェアの付加価値がソフトウェア・対話型エージェントへと完全に移行しています。",
+    "evidence": [
+     "米GM、車載システムにグーグルAI",
+     "学校でのAI利用に新指針、文科省"
+    ]
+   },
+   {
+    "title": "AI媒介型脅威と信頼の侵食",
+    "description": "自然言語生成や検索要約というAIの利便性が、悪意ある誘導の隠蔽に利用されるケースが急増しています。ユーザーがAIの回答を盲信する心理を突いた攻撃が一般化し、情報検証コストが跳ね上がっています。",
+    "evidence": [
+     "生成AIが偽サイト誘導、手口が巧妙化"
+    ]
+   }
+  ],
+  "forecasts": [
+   {
+    "horizon": "3ヶ月",
+    "prediction": "AI検索や対話型アシスタントを経由するフィッシング詐欺への警戒から、セキュリティ企業やブラウザ各社によるAI回答のURL検証プラグイン需要が急増する。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "1年",
+    "prediction": "車載・家電などエッジデバイスへのLLM統合が標準化し、外部AIエコシステム（Google等）との提携競争がハードウェア産業の勝敗を左右するようになる。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "5年",
+    "prediction": "「AIの出力をそのまま信用できない」前提が定着し、Web3的な公開台帳や分散型ID（DID）を用いたコンテンツ・ドメインの真正性証明インフラが社会基盤として義務化される。",
+    "confidence": "中"
+   }
+  ],
+  "watch_points": [
+   "AI検索エンジン（Perplexity、Google AI Overviews等）に対する各国のセキュリティ・詐欺対策規制",
+   "自動車各社（日欧米）の車載AIプラットフォーム選定（独自開発かBig Tech依存か）",
+   "教育現場における思考力測定の新基準やAIリテラシーカリキュラムの具体化"
+  ],
+  "for_you": "生成AIが生活接点に広がるほど「情報の真正性証明」と「エージェントの安全性監査」が最大の事業機会になります。Web3スタートアップにとっては、AIが参照するURLやデータの改ざんを防ぐ分散型オラクルや、コンテンツの真正性を担保する暗号署名プロトコルをAIネイティブなUIに組み込むプロダクト開発が極めて有望です。"
+ },
+ "errors": [
+  "スタートアップ: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "Web3・ブロックチェーン: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "国内: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "国際: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "ビジネス: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "テクノロジー: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+ ]
+}
