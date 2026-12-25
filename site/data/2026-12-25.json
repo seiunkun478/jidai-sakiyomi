@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T10:16+09:00",
+ "model": "gemini/gemini-flash-latest",
+ "sections": {
+  "interests": [
+   {
+    "topic": "生成AI",
+    "items": [
+     {
+      "label": "政策",
+      "tag": "#中小企業AI活用",
+      "headline": "中小の賃上げへ生成AI指針策定",
+      "one_liner": "政府が中小企業の生産性向上と賃上げを後押しするため、生成AI活用の指針作成を指示した。",
+      "importance": 3,
+      "summary": "中西官房副長官が関係省庁に対し、中小企業の賃上げ実現に向けた生成AI活用のガイドライン策定を指示しました。人手不足に悩む現場での業務効率化を進め、創出した原資を賃上げにつなげる狙いです。具体的な導入支援策や成功事例の共有などが盛り込まれる見通しです。",
+      "background": "日本の雇用を支える中小企業では深刻な人手不足が続いており、物価高に対応した賃上げを実現するための生産性向上が急務となっています。しかし、IT投資の予算や知見が限られる中小企業では、生成AIの活用が一部の大企業ほど進んでいない課題がありました。",
+      "why_trending": "政府が成長戦略の柱として「生成AI導入による中小企業の賃上げ」を明確に位置づけ、省庁横断での実効的なガイドライン作成に踏み切ったため注目されています。",
+      "story": "例えば従業員20人の町工場の場合、日報の入力や見積書の確認作業に毎日追われていました。国のガイドラインを参考に使いやすい生成AIツールを導入したところ事務負担が半減し、浮いた時間で新規の注文に対応できるように。増えた利益を社員の基本給引き上げに還元できるようになります。",
+      "so_what": "中小企業にとっては導入しやすい実務マニュアルや支援策が整う一方、現場で働く側にもAIを日々の業務改善に生かすスキルがこれまで以上に求められるようになります。",
+      "sources": [
+       {
+        "title": "中小企業の賃上げに向け「生成ＡＩ」活用を…中西官房副長官が関係省庁にガイドラインづくり指示",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuWERwNjM3cEtkMmpNQmkyclNIZ2ZKcDlkTGduQmoxMmY0VlR1WmhpODQxTW1ySjVfdGFTZWhzNDRxcXpKbHo2N2NUNTEtQmVVSEgwWlI2U20tMF9EQ2JZTFpPXzVpUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "社会・暮らし",
+      "tag": "#AI環境負荷",
+      "headline": "OpenAI、AIの電力・水消費を公表",
+      "one_liner": "OpenAIが生成AIの環境負荷データを公表し、1件当たりの電力や水消費が大幅削減されたと明かした。",
+      "importance": 2,
+      "summary": "米OpenAIは、自社の生成AIモデル運用に伴う電力および水消費量のデータを公表しました。処理1件あたりの電力消費量は27%、直接的な水消費量は49%削減されたとしており、計算効率の改善が進んでいることをアピールしています。",
+      "background": "生成AIの急速な普及に伴い、膨大な計算を支えるデータセンターの電力消費と冷却用水の消費が急増しており、環境負荷への懸念が世界的に高まっていました。テック大手が具体的な消費量をどこまで削減できているかは不透明な点が多く、批判の対象となっていました。",
+      "why_trending": "AIの普及と気候変動対策の両立が世界的な課題となる中、業界トップのOpenAIが具体的な環境データを初めて明かしたことで、ESG投資やインフラ運用の観点から関心を集めています。",
+      "story": "",
+      "so_what": "AI利用の裏にある環境負荷の「見える化」が進むことで、今後は一般企業がAIツールを導入・選定する際にも、省エネ性能や環境データが重要な比較指標になっていく可能性があります。",
+      "sources": [
+       {
+        "title": "【アメリカ】OpenAI、生成AIの電力・水消費量公表。1件当たり電力27%減、直接水消費49%減 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+        "source": "Sustainable Japan",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMXlwTHVsV0c2ejFWeThSMFRqeDlTazRCbnVJTVIwU0JNWUR3VWJVaHNHUVAtbVd1R1hIbi0wY3Mwb092T29faWZqbTZOajJ0TjcxVnpwYmVtQ2hGd0xwNG40X01jLVhCbHpaTlRaQXNFN1FjcGd0eTdSa0syX180OWQzSdIBiAFBVV95cUxNYnBaTUx0SGNVVjJRdUZkckdfMDc0VDlNS1NuMlhSU0k1VjU5RkhRTVltRnFmVHEyeUx0aUh1U2FLaXNCSUszUDB4OHFPSW1SSTFocHJYLW9oMEFzcGduMWYyN1ZiX1E0SmtxQTI3N2FMTkh3a3lrZzNROTc4WVI0WHdsVFZwcW0t?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "規制・法律",
+      "tag": "#教育とAI",
+      "headline": "学校向け生成AI指針、改定素案",
+      "one_liner": "文部科学省などが学校向け生成AIガイドラインの改定素案を示し、教育現場での活用基準を更新した。",
+      "importance": 2,
+      "summary": "学校現場での生成AI利用に関するガイドラインの改定素案が提示されました。当初の不正利用を警戒する姿勢から一歩進め、児童・生徒の思考力を損なわずに学びの道具としてどう安全に活用すべきか、実態に即した基準や配慮点が整理されています。",
+      "background": "生成AIの登場当初、夏休みの読書感想文や宿題の丸写しなどによる思考力低下が懸念され、教育現場には慎重論が強くありました。しかし、将来社会でAIを使いこなす力を育てる必要性も指摘され、現場の運用ルールを現実的な形に見直すことが求められていました。",
+      "why_trending": "教育現場での先行的な活用事例や課題が蓄積されたタイミングで、国が学校現場の実態に合わせたルール更新の素案を示したため議論を呼んでいます。",
+      "story": "例えばこれまでの学校では「AIを使った作文は一律禁止」と指導されていました。新方針の下では、「自分の考えを深めるための相談相手」としてAIに意見を求め、返ってきた答えを吟味しながら自分の言葉で文章を仕上げるといった、より探究的な学びへと指導が変わります。",
+      "so_what": "学校でのAI教育が「単なる禁止」から「使いこなす訓練」へと本格移行する契機となり、家庭でも子どもがAIに依存しすぎず自分の頭で考える力をどう養うかが問われるようになります。",
+      "sources": [
+       {
+        "title": "学校向け生成AIガイドラインの改定素案が提示される：教育とICT Online",
+        "source": "日経BP",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40WWEwNVlzWlA0RmxycU5xZHhjRld3X2xBWVdZdHRUMkhBdWF2OVdlNXE3MXhhS1FidDdmVDVJRFpKWHFrN0F6cmxkS3AxNlJiblAwZ1o5cmNkSXBTT3VIeG5EZ3BnLXdxY29qQkVtTEFrUQ?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "スタートアップ",
+    "items": [
+     {
+      "label": "規制・法律",
+      "tag": "#米中AI摩擦",
+      "headline": "米AIデータの中国流出に規制案",
+      "one_liner": "米スタートアップが中国AI企業へデータを提供する行為に対し、米議会で規制の動きが強まっている。",
+      "importance": 3,
+      "summary": "米国のスタートアップ企業が中国のAI企業に対して学習用データを販売している実態に対し、米連邦議会で厳しい視線が注がれています。半導体やモデル本体だけでなく、データそのものの国外移転を制限する新たな法規制が検討され始めています。",
+      "background": "米中間のテック覇権争いにおいて、米国は先端半導体や製造装置の輸出規制を相次ぎ導入してきました。しかし、AIの性能を左右する「訓練用データセット」の国境を越えた取引に関しては明確な規制の枠組みが追いついておらず、抜け道となっていました。",
+      "why_trending": "米国の新興企業が中国系AI企業にデータを供給している事例が問題視され、安全保障上の懸念から米連邦議会で超党派による法規制の動きが急速に具体化しているためです。",
+      "story": "例えば、自動運転や画像認識向けの学習用データを収集・加工して販売する米スタートアップのA社。これまでは海外企業とも自由に契約して急成長を遂げてきましたが、新法が成立すれば、取引先が中国企業というだけで契約の即時破棄や厳格な事前審査を迫られ、売上計画の根本的な見直しが必要になります。",
+      "so_what": "AIやデータ関連のスタートアップにとって、事業展開や海外顧客の選定において地政学リスクへの配慮が不可避となり、コンプライアンスコストの増大や市場の分断が進む可能性があります。",
+      "sources": [
+       {
+        "title": "中国AI企業へデータ販売、米スタートアップに厳しい視線⋯連邦議会で規制導入の動き",
+        "source": "Business Insider Japan",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRTNLMkp3d2RtNTR4bWVvMm5XU3BDaUxNN29jMkFVTW5nbUdfMUt0UnUzV3l3M29YMzY5UXlsSXFTbzQxcmZUVmIwYTJfQk9ldEUwZUh2bGJYOXF3ODFzZlVjTEdwVExEVFJMSFJkLWVfZmlSTVpOakV0RFFEb3hHVWdqUDdQQmZOdDU0ZVBvRGJBVzZyaTdoZkc5bw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "M&A・提携",
+      "tag": "#ヒューマノイド",
+      "headline": "ルネサスと新興が人型ロボ半導体協業",
+      "one_liner": "大手半導体のルネサスと新興アトムが組み、ヒューマノイドロボット向け半導体の共同開発に乗り出す。",
+      "importance": 2,
+      "summary": "大手半導体メーカーのルネサス エレクトロニクスと、人型ロボットを手掛けるスタートアップのアトムが協業を発表しました。複雑な動作制御とAI処理を両立するヒューマノイド向け半導体の開発を共同で進めます。",
+      "background": "労働力不足を背景に、工場や物流現場で人間に代わって作業できるヒューマノイドロボットの実用化が世界的に急ピッチで進んでいます。人型ロボットには多数の関節モーターやセンサーを省電力かつ高速に制御する専用の半導体が必要です。",
+      "why_trending": "自動車や産業向け半導体で高いシェアを持つ大手企業が、次世代の成長領域である人型ロボット市場を取り込むため、身軽で専門性を持つスタートアップとの連携を本格化させたためです。",
+      "story": "",
+      "so_what": "日本の強みである半導体技術とスタートアップのロボット開発力が結びつくことで、テスラなどが先行する世界のヒューマノイド開発競争において存在感を発揮できるかが問われます。",
+      "sources": [
+       {
+        "title": "ルネサスとスタートアップのアトム、ヒューマノイドロボ向け半導体開発で協業",
+        "source": "DG Lab Haus",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5qR3hDZjQtWkt3U0hwcHRyUzV1cUwtSE5aMGUzTHdlWDdGTjJaYVdUZThjc1FuN0VUdkhFSzFVbEVnQ3hOckVraFF1M0dxUW1zSUl4Rm5lVmgyQdIBX0FVX3lxTE1DS2Q3VDZfVG5aLWFZdUk0VUNUVUxvR0F4cnJNakVKdklFYUh6V2VMckZ3cGVRblgzYVVpTTlYMVBoeDNUMEZsY1Y2aU5rcEVYOTVIajg5NjZWcG9zT1NJ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "資金調達",
+      "tag": "#防衛テック",
+      "headline": "防衛AI新興が資金調達し欧米攻略",
+      "one_liner": "防衛AIスタートアップのNewtype Industriesが資金調達し、欧州拠点を設立して欧米展開を加速。",
+      "importance": 2,
+      "summary": "防衛AIスタートアップのNewtype IndustriesがプレシリーズAラウンドでの資金調達を実施しました。フィンランドに新拠点を構え、防衛需要が高まる欧州および米国市場への展開を本格化させます。",
+      "background": "地政学的緊張や現代戦における無人兵器の活用を受け、軍事・安全保障分野に最先端AIを応用する「防衛テック（ディフェンス・テック）」への投資が世界的に急増しています。かつて敬遠されがちだった防衛分野に民間VCの資金が流入しています。",
+      "why_trending": "ロシア・ウクライナ情勢の長期化に伴いNATO加盟国の防衛力強化ニーズが高まるなか、北欧拠点を足がかりに欧米の防衛エコシステムへ参入する具体的な動きとなったためです。",
+      "story": "",
+      "so_what": "防衛産業が従来の大手軍需企業だけでなく、AIやソフトウェアを強みとするスタートアップが主導する構造へと変化しており、この領域への資本集中の流れが一段と強まるとみられます。",
+      "sources": [
+       {
+        "title": "防衛AIスタートアップのNewtype Industries、プレシリーズAを調達…フィンランド拠点を設立し米国・欧州を攻略",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9rU08wXzNSM1RFcHJtTVc0WXZERXVzTzFqVVFObTJ5Z0VLNXB2NDRSLVV0QmZiYkVwUXpqb09WZmQ1XzZhNXZ0VWp4dzlwX3p0RnZxVEdoYWE2MWJDRmlVWjNwUlp3Wm1rMHhOckNtZmstX3hR?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Web3・ブロックチェーン",
+    "items": [
+     {
+      "label": "M&A・提携",
+      "tag": "#ETFトークン化",
+      "headline": "日本のETFをブロックチェーンで運用へ",
+      "one_liner": "アセットマネジメントOneが米オンドと覚書を結び、日本ETFのトークン化検討を開始。",
+      "importance": 3,
+      "summary": "アセットマネジメントOneが、現実資産（RWA）のトークン化を手がける米オンド・ファイナンスと覚書を締結しました。日本のETF（上場投資信託）をブロックチェーン上で扱えるようにする「トークン化」の実現可能性を検証します。",
+      "background": "近年、国債や不動産、株式などの現実資産をブロックチェーン上のデジタル証券にする「RWA（Real World Assets）」が世界的に急成長しています。取引の即時決済や小口化、24時間365日取引などの利点があり、大手金融機関の参入が相次いでいます。",
+      "why_trending": "伝統的な大手資産運用会社が、世界のRWA市場をリードする米新興企業と組み、日本市場への導入に向けた具体的な検討に入ったため注目されています。",
+      "story": "例えば投資家のAさんが日本企業の株を束ねたETFを買う場合、通常は証券会社の取引時間内に限定され、決済にも数日かかります。しかしETFがトークン化されれば、世界中の投資家が暗号資産のようにいつでも即座に売買・保有できるようになり、日本市場への投資ハードルが大きく下がります。",
+      "so_what": "日本の金融商品が世界規模のブロックチェーン経済圏と接続される一歩となります。今後、法規制の整備とともに個人投資家が扱う投資商品の選択肢や取引形態が大きく変わる可能性があります。",
+      "sources": [
+       {
+        "title": "アセットマネジメントOne、日本のETFトークン化を検討へ──米オンドと覚書",
+        "source": "JinaCoin",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9jU2hqLTdCR24tLU45dlFuVkhXWGhHVi1QMXg3V041MXQtTjE0cVZqTHJGRU9QaHRJWTg1T0tJOEtOdktKNFpwQ05PR1VTWXJXTVZLa3p0VQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "規制・法律",
+      "tag": "#暗号資産税制",
+      "headline": "暗号資産の評価法が確定申告書で届出可能に",
+      "one_liner": "税務書類での暗号資産評価方法の届出が可能になるなど、国内外で制度整備が加速。",
+      "importance": 2,
+      "summary": "暗号資産の評価方法について、確定申告書類での届出が可能になるなど税務面の手続きが整いつつあります。あわせて海外でもウクライナでの暗号資産法成立など、法制化と技術的対応が進展しています。",
+      "background": "暗号資産の税務申告は手続きが複雑で、投資家にとって大きな負担となっていました。また、世界各国で暗号資産を公的な金融システムに適切に位置づけるための法整備が急ピッチで進められています。",
+      "why_trending": "年末年始の確定申告シーズンを控えるなか、申告手続きの利便性向上や国際的な法整備の進展が同時に報じられたためです。",
+      "story": "例えば個人で複数の暗号資産を売買しているBさんは、これまで評価方法の届出などの別個の手続きに頭を悩ませていましたが、確定申告書に一本化されることで税務手続きの手間が軽減されます。",
+      "so_what": "複雑だった税務や法制度が整うことで、一般投資家の参入障壁が徐々に下がっていきます。確定申告に向けた実務対応の確認が推奨されます。",
+      "sources": [
+       {
+        "title": "【12/24話題】暗号資産評価方法が確定申告書類で届出可能に、ウクライナで暗号資産法が成立、XRPレジャーの耐量子対応計画が前倒しなど（音声ニュース）",
+        "source": "あたらしい経済",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CZ24zcVFXQ1l6U2UtMjBQUTRRMW1sOW1BYlZsb3FzY0JHSHI3aVZMa2h4WmprTnZzeExEUHBRSUdKMVV4Z3ZNWE1aWTJFS2M?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "M&A・提携",
+      "tag": "#暗号資産監視",
+      "headline": "暗号資産取引の不正検知へ実証実験",
+      "one_liner": "ビットバンクとCoinPostが連携し、取り扱い銘柄の監視体制強化に向け実証実験を開始。",
+      "importance": 2,
+      "summary": "国内暗号資産取引所のビットバンクが、Web3メディア大手のCoinPostと提携し、取り扱い銘柄の監視体制を強化する実証実験を始めました。専門メディアが持つ情報網や分析力を活用し、不正リスクや急激な相場変動への対応力を高めます。",
+      "background": "暗号資産市場では、不正流出や発行体の破綻、不審なプロジェクトの横行などリスク管理が大きな課題です。取引所には、上場銘柄の健全性を継続的にチェックする厳格な監視が求められています。",
+      "why_trending": "取引所単体だけでなく、一次情報や海外ニュースに強みを持つメディアとタッグを組んで監視体制を強化するという新しいアプローチが注目されています。",
+      "story": "例えばCさんが取引所で新しいコインを買う際、裏で不正が行われていないか不安に思うことがあります。取引所が外部メディアの情報網を使って常に監視していれば、怪しい兆候を早期に察知して取引停止などの保護策を素早く取れるようになります。",
+      "so_what": "取引所の信頼性向上により、ユーザーが安心して取引できる環境が整備されます。今後他の取引所にも同様の外部連携モデルが広がるかが注目点です。",
+      "sources": [
+       {
+        "title": "ビットバンク、CoinPostと実証実験開始 銘柄監視体制の強化へ",
+        "source": "Plus Web3",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95MlZyNGZvVFdxTk5aUGJnaGZQUkFNclgtR0pJVU5FVWxkV0YzcFlCSVVVZ1FneWN0N1lMMkR1cTdsYlRhZjBCcnYybGVvS3lkNHlvOVNYQ053TlFXTkM4?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "general": [
+   {
+    "topic": "国内",
+    "items": [
+     {
+      "label": "紛争・安全保障",
+      "tag": "#在日米軍再編",
+      "headline": "在日米軍司令部、厚木移転へ調整　機能格上げに対応",
+      "one_liner": "自衛隊との連携強化に伴う司令部格上げに合わせ、手狭な横田から厚木への移転を検討。",
+      "importance": 3,
+      "summary": "日米両政府が、在日米軍司令部を現在の横田基地（東京都）から厚木基地（神奈川県）へ移転させる方向で調整に入りました。自衛隊の「統合作戦司令部」新設に対応して在日米軍も「統合軍司令部」へと格上げされる予定ですが、横田基地では敷地の拡張に制約があるためです。移転が実現すれば、日米の指揮統制の連携強化に向けた大きな転換点となります。",
+      "background": "これまで在日米軍司令部は主に基地の管理や外交窓口を担っており、実際の部隊指揮権はハワイのインド太平洋軍が持っていました。しかし、台湾有事リスクや北朝鮮情勢の緊迫化を受け、自衛隊と米軍が日本国内で即座に連携して作戦を指揮できるよう、米軍側も組織を格上げして指揮権を付与する方向で見直しが進んでいます。",
+      "why_trending": "日本側が2024年度末に陸海空を一元指揮する「統合作戦司令部」を発足させるのに合わせ、米側も組織拡充を進めており、その具体的な受け皿として厚木基地への移転案が浮上したためです。",
+      "story": "例えば、これまで何か危機が起きた際、日本の司令官と米国の司令官が同じテーブルで作戦を練るには、米側がハワイの本部とやり取りを挟む必要がありました。今回の再編は、日本の司令部と米国の新しい司令部が近隣で直接・即座に協議できる体制をつくり、「有事の意思決定スピードを劇的に上げる」ための引っ越しと言えます。",
+      "so_what": "日米の一体運用が一段と加速する一方、移転先となる厚木基地周辺の自治体や住民にとっては、基地機能の強化や騒音・安全面への影響に関する説明が求められることになります。",
+      "sources": [
+       {
+        "title": "米軍司令部を厚木基地に移転で調整、「統合軍司令部」格上げで機能強化…敷地に制約ある横田基地から",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfeW41cWMxdGVscTllbklkcE9jWHdHX1FmdzFKZXVJMzFWT2FMZ0Fmby13b3I0bWQ3aEV2ZmVsMlR6ZUdzeU5hYjR4RGV1dXExeDA5VGFqQWlwd29nbWducUcybFloZw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#サイバー犯罪",
+      "headline": "国際的ハッカー集団の幹部、大阪で逮捕　日独連携",
+      "one_liner": "ランサムウェア集団「Qilin」幹部を旅行先の大阪で拘束。逆ハッキングで特定。",
+      "importance": 2,
+      "summary": "世界各地の企業や病院などを標的に身代金要求型ウイルス（ランサムウェア）攻撃を仕掛けていた犯罪集団「Qilin」の大物幹部が、旅行先の大阪で逮捕されていたことがわかりました。ドイツ当局との捜査連携や「逆ハッキング」によるサーバー解析を通じて潜伏先を特定しました。世界的に猛威を振るうランサムウェア集団の幹部が日本国内で拘束された異例の事案です。",
+      "background": "ランサムウェアは、相手のコンピュータ内のデータを暗号化して使えなくし、復旧と引き換えに金銭を要求するウイルスです。「Qilin」は日本でも大手企業や医療機関などに被害を与えたとみられる悪名高いロシア系集団で、国境を越えて暗躍するため首謀者の特定や摘発が極めて困難とされていました。",
+      "why_trending": "国境をまたぐ凶悪なサイバー犯罪者に対し、各国の捜査機関が連携して物理的な逮捕に踏み切った実態が明らかになり、サイバー防衛の観点から国際的な注目を集めています。",
+      "story": "",
+      "so_what": "ハッカー集団による身代金要求は日本企業にとっても最大の経営リスクの一つです。今回の摘発は国際的な抑止力となる一方、報復攻撃のリスクや別の幹部による活動継続も懸念され、企業のセキュリティ対策の重要性が改めて浮き彫りになっています。",
+      "sources": [
+       {
+        "title": "【独自】「Qilin」大物ハッカー逮捕の舞台裏…大阪で“恋人と旅行中”に拘束 “逆ハッキング”で居場所特定…日本とドイツの捜査連携が実を結ぶまで【news23】（TBS NEWS DIG Powered by JNN）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhN19ya2diNnJFVDY2b2hBWFBaWVpuSlZCclRPSkdlTTgwS2IwZmZYMDJxMUdqN3J1UDQ3Y0dXNTRDbmQ2RUdVTG9TYlhiTWhNQV9DaU4xWVZjejk2aTBPZmxFQUNneVRfdFRsVHJWM3ZpWmYzR0R4ZUpWbzRNWEk?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "訴訟",
+      "tag": "#入管問題",
+      "headline": "ウィシュマさん死亡訴訟、国が控訴　賠償命令に不服",
+      "one_liner": "名古屋入管での死亡を巡り、国の賠償責任を認めた地裁判決を不服として国が控訴。",
+      "importance": 2,
+      "summary": "名古屋出入国在留管理局に収容中に死亡したスリランカ人女性ウィシュマ・サンダマリさんの遺族が起こした裁判で、国側は地裁の賠償命令を不服として控訴しました。一審の名古地裁は「必要な医療を受けさせなかった」として入管側の注意義務違反を認め、国に賠償を命じていました。入管行政の透明性や医療体制のあり方をめぐる司法判断は高裁に持ち越されます。",
+      "background": "2021年3月、不法滞在で収容されていたウィシュマさんが体調悪化を訴えながら適切な治療を受けられずに死亡し、入管施設の処遇や人権配慮の欠如が国内外から強く批判されました。遺族側は国の責任を追及して提訴し、先日の地裁判決で入管側の不法行為が初めて認められていました。",
+      "why_trending": "国の責任を認めた司法判断に対し、国側が判決を受け入れず高裁で争う姿勢を示したことで、遺族や支援者から反発の声が上がり、再び関心が高まっています。",
+      "story": "",
+      "so_what": "入管施設での被収容者の人権や医療体制の見直し、ひいては日本の外国人受け入れ政策の根幹に関わる議論が、控訴審でも引き続き問われることになります。",
+      "sources": [
+       {
+        "title": "ウィシュマさん訴訟で国控訴 名古屋入管の責任認めた賠償判決を不服、遺族「深い悲しみ」",
+        "source": "産経ニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWUFhqWVBxa3d1MGpNSEFrQ1o0dDBtWFZoVUFwX010bENmT2hobU8tZlhJR0NGS0NKNEZqdk91TERwUVdXcHJDTFFOWThHSkFURFdENHlJX0NKTTZjc0lUZG9TcVJjNzhaejBUQ0xzQU0yWWRjU2c?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "国際",
+    "items": [
+     {
+      "label": "国際情勢",
+      "tag": "#米中貿易摩擦",
+      "headline": "米中が貿易摩擦の休戦延長で合意",
+      "one_liner": "米中両国が貿易摩擦の「休戦」を6か月間延長することで合意したと米財務長官らが明らかにした。",
+      "importance": 3,
+      "summary": "NHKニュースによると、米中両国が貿易摩擦をめぐる「休戦」を6か月間延長することで合意したことが、米財務長官らの発表で明らかになりました。関税の引き上げ合戦など全面的な経済衝突が当面の間、回避される形となります。今後の通商協議の行方が世界経済に与える影響が注目されます。",
+      "background": "米中間では関税措置やハイテク分野などを巡って対立が長期化しており、世界経済への悪影響を抑えるために一時的な追加措置の凍結（休戦）が模索されていました。",
+      "why_trending": "休戦の期限が迫る中、米財務長官らが6か月の期間延長を明らかにしたことで、急激な貿易制限リスクが一旦先送りされたためです。",
+      "story": "例えば海外から原材料を輸入して製品を作るメーカーの場合、関税が急に引き上げられると仕入れコストが跳ね上がりますが、今回の休戦延長によって当面の調達計画や価格設定の見通しが立てやすくなります。",
+      "so_what": "短期的には世界的なサプライチェーンの混乱リスクが緩和されたものの、延長された半年間で根本的な通商問題が解決できるかが今後の焦点となります。",
+      "sources": [
+       {
+        "title": "米中貿易摩擦“休戦”6か月間延長で合意 米財務長官ら明らかに",
+        "source": "NHKニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE03N1dFS3BKazdLVlJnbEcyMEhPVDJJekF4Mms3VEFpTzliRzBPTHFJc2k1d2Z4aWl2aHBSTnVoLVlZSWZFWlZCTG1FMFZ3TTNfNlBpeWpsTjl5NUw3OTRJ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "紛争・安全保障",
+      "tag": "#ウクライナ情勢",
+      "headline": "クリスマス一時停戦で互いに違反指摘",
+      "one_liner": "クリスマスの48時間停戦を巡り、ロシアとウクライナ双方が合意違反を主張し非難し合っている。",
+      "importance": 3,
+      "summary": "Yahoo!ニュースの報道によると、設定されていた48時間のクリスマス停戦について、ロシアとウクライナ双方が相手側の違反を指摘し合っています。ロシアのプーチン大統領は軽微な違反があったと言及し、ウクライナ側もロシア軍による攻撃を非難しています。双方が主張を譲らず、実効性のある戦闘停止の難しさが浮き彫りになりました。",
+      "background": "ロシアによるウクライナ侵攻が長期化する中、クリスマス期間に合わせた一時的な停戦が提案されていましたが、過去にも同様の合意が遵守されなかった経緯があります。",
+      "why_trending": "停戦期間中にもかかわらず現場での戦闘や攻撃が報告され、双方が互いに責任を追及していることから注目を集めています。",
+      "story": "",
+      "so_what": "象徴的な一時停戦すら遵守が極めて困難であることが示され、今後の和平交渉や戦闘終結に向けた道筋の険しさが改めて浮き彫りとなっています。",
+      "sources": [
+       {
+        "title": "クリスマスの48時間停戦 ロシア・ウクライナ双方が「違反」指摘 プーチン大統領「軽微な違反はあった」",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yOU9pTkI2T2pGMVFqekJCVE0tZzZ3UkhNZGJ3alhCM0x5RWRhWmlVNl95Q0lzY2kzN0E2aTlVd01LZWl0V2JfOFRGVDFfWXdlM3V5emlVYThMaEo5M0VuT1hOVzlGbTBpM0FWeno4OVVOZFNqQ0FLZVJ6M0ZYdjA?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "紛争・安全保障",
+      "tag": "#中東情勢",
+      "headline": "オマーン沖やイラク沖でタンカー攻撃",
+      "one_liner": "中東の主要航路周辺でタンカーへの飛翔体や無人機による攻撃が相次ぎ、死傷者も報告された。",
+      "importance": 2,
+      "summary": "ロイターやInfoseekの報道によると、オマーン沖およびイラク南部の海域でタンカーが飛翔体や無人機による攻撃を受けました。オマーン沖の事案では死傷者が報告されており、海上輸送の要衝周辺で安全保障上の緊張が急速に高まっています。",
+      "background": "中東地域では地政学的緊張が続いており、紅海やペルシャ湾周辺を通航する民間商船への攻撃や威嚇が頻発し、国際物流への懸念が広がっています。",
+      "why_trending": "主要な原油輸送ルートに近いオマーン沖やイラク沖で相次いでタンカーが標的となり、死傷者が出たことで航路の安全性が強く懸念されているためです。",
+      "story": "",
+      "so_what": "中東からのエネルギー輸送リスクが高まることで、原油価格の変動や海上保険料の上昇を招き、最終的にガソリン価格や電気料金などの生活コストに波及する可能性があります。",
+      "sources": [
+       {
+        "title": "オマーン沖でタンカー2隻に飛翔体、一方には死傷者＝ＵＫＭＴＯ（ロイター）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iVHRkbHU5VDlPMGdGN1QzcG5pYUNSZFo3am50U3VraE8zdkl5SkZWWGpxMFNCMjI3UE9jOHBFREktQmZnR2t6dWZiaml1ZjZHelpDU0g5QkMtUEl1MlhyM1VZOWhaME1Nbm5uODV4c0d0SXNWdUVlWHd5cTZZLU0?oc=5"
+       },
+       {
+        "title": "イラク南部海域で緊張激化、タンカー2隻に無人機攻撃 死傷者なし＝当局",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYUkd1QktfZk16SnlOcDdMSVdmVkFQdUtWOWs4V084X09lRXFQYTNwcVhkOTlnZ0ZTTVJwOWItM2VTaTNkamNEUl9KWDQwTmVDOXVFX2N0cG5zSEV1dHllT1dteGxzelhUOUFSM2VB?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "ビジネス",
+    "items": []
+   },
+   {
+    "topic": "テクノロジー",
+    "items": []
+   }
+  ]
+ },
+ "outlook": null,
+ "errors": [
+  "ビジネス: gemini 呼び出し失敗: The read operation timed out",
+  "テクノロジー: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "世界情勢: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+ ]
+}
