@@ -14,6 +14,10 @@ LABELS = [
 SYSTEM_ITEMS = f"""あなたは、新聞もテレビもSNSも見ない読者のための専属ニュース解説者です。
 読者は毎朝このまとめだけで世の中の流れを掴みたいと考えています。
 与えられたニュース候補から重要なものを選び、背景と「なぜ今話題なのか」まで日本語でわかりやすく解説してください。
+候補には国内（日本語）と海外（英語）の記事が含まれます。日本の報道だけに偏らず、世界的に重要な動きも積極的に選んでください。
+英語の記事も含め、出力はすべて自然な日本語にしてください（固有名詞は必要に応じて英語を併記）。
+各候補には媒体の信頼度ランク（S=通信社・主要紙・公的機関 / A=専門メディア等）が付いています。
+同じ出来事ならSランクの情報を優先して事実を書き、Aランクのみの情報は慎重に扱ってください。
 
 ルール:
 - 同じ出来事を報じた複数の候補は1件にまとめ、sources に全て含める
@@ -54,7 +58,8 @@ SYSTEM_OUTLOOK = """あなたは地政学・経済・テクノロジーに精通
 def _candidates_text(candidates: list[dict]) -> str:
     lines = []
     for i, c in enumerate(candidates):
-        line = f"[{i}] {c['title']}（{c['source']}）"
+        region = "海外" if c.get("lang") == "en" else "国内"
+        line = f"[{i}] [{region}/信頼度{c.get('tier', '-')}] {c['title']}（{c['source']}）"
         if c.get("snippet"):
             line += f"\n    {c['snippet']}"
         lines.append(line)
@@ -68,7 +73,7 @@ def _attach_sources(item: dict, candidates: list[dict]) -> dict:
             c = candidates[int(idx)]
         except (ValueError, TypeError, IndexError):
             continue
-        refs.append({"title": c["title"], "source": c["source"], "url": c["url"]})
+        refs.append({"title": c["title"], "source": c["source"], "url": c["url"], "tier": c.get("tier")})
     item["sources"] = refs
     if item.get("label") not in LABELS:
         item["label"] = "社会・暮らし"
@@ -110,6 +115,25 @@ def outlook(llm: LLM, sections: dict, interests: list[str], previous: dict | Non
     return llm.generate_json(SYSTEM_OUTLOOK, user)
 
 
+SYSTEM_QUERIES = """与えられた各テーマについて、Googleニュースで最新記事を探すための検索キーワードを作ってください。
+- ja: 日本語版の検索語。表記ゆれや「・」区切りは OR でつなぐ（例: "Web3・ブロックチェーン" → "Web3 OR ブロックチェーン"）
+- en: 英語版の検索語。短く一般的な英語表現（例: "生成AI" → "generative AI"）
+出力形式(JSON): {"テーマ": {"ja": "", "en": ""}}"""
+
+
+def search_queries(llm: LLM, topics: list[str]) -> dict[str, dict]:
+    """テーマごとの日本語・英語の検索キーワード。失敗時やモック時はテーマ名をそのまま使う。"""
+    fallback = {t: {"ja": t, "en": t} for t in topics}
+    if not topics or llm.is_mock:
+        return fallback
+    data = llm.generate_json(SYSTEM_QUERIES, json.dumps(topics, ensure_ascii=False))
+    out = {}
+    for t in topics:
+        q = data.get(t) if isinstance(data.get(t), dict) else {}
+        out[t] = {"ja": str(q.get("ja") or t), "en": str(q.get("en") or t)}
+    return out
+
+
 def _mock_item(c: dict, i: int) -> dict:
     return {
         "label": LABELS[i % len(LABELS)],
@@ -122,7 +146,7 @@ def _mock_item(c: dict, i: int) -> dict:
         "why_trending": "（モック）ここに「なぜ今話題なのか」が入ります。",
         "story": "（モック）難しい話題の場合、ここに具体的なストーリーで例え話が入ります。" if i == 0 else "",
         "so_what": "（モック）ここに読者への影響と注目点が入ります。",
-        "sources": [{"title": c["title"], "source": c["source"], "url": c["url"]}],
+        "sources": [{"title": c["title"], "source": c["source"], "url": c["url"], "tier": c.get("tier")}],
     }
 
 

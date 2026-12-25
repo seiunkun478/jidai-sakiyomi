@@ -13,7 +13,10 @@ button { font: inherit; cursor: pointer; }
 .datenav { display: flex; gap: 4px; margin-left: auto; }
 .datenav button, .datenav select { border: 1px solid var(--line); background: #fff; border-radius: 8px; padding: 4px 10px; font: inherit; }
 .datenav button:disabled { opacity: .3; cursor: default; }
-.settings-link { color: var(--muted); text-decoration: none; font-size: .9em; white-space: nowrap; }
+.settings-link { color: #fff; background: #1f2a44; text-decoration: none; font-size: .85em; font-weight: 600; white-space: nowrap; padding: 6px 12px; border-radius: 999px; }
+.settings-link:hover { opacity: .85; }
+.edit-topics { margin-left: auto; font-size: .8rem; font-weight: 600; color: #1f2a44; border: 1.5px solid #1f2a44; border-radius: 999px; padding: 4px 12px; text-decoration: none; white-space: nowrap; }
+.edit-topics:hover { background: #1f2a44; color: #fff; }
 
 main { max-width: 860px; margin: 0 auto; padding: 16px; }
 .tldr { background: #1f2a44; color: #fff; border-radius: 16px; padding: 18px 22px; margin-bottom: 16px; }
@@ -81,3 +84,5 @@ details summary { cursor: pointer; color: var(--accent); font-size: .88rem; marg
 .actions { display: flex; gap: 8px; margin-top: 12px; }
 .status.ok { color: var(--money); } .status.error { color: var(--alert); }
 .presets { padding-top: 8px; border-top: 1px dashed var(--line); }
+.source-list h3 { font-size: .92rem; margin: 14px 0 6px; }
+.source-list .chip { font-size: .78rem; }
