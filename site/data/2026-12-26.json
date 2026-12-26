@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T09:53+09:00",
+ "model": "gemini/gemini-flash-latest",
+ "sections": {
+  "interests": [
+   {
+    "topic": "生成AI",
+    "items": []
+   },
+   {
+    "topic": "スタートアップ",
+    "items": [
+     {
+      "label": "資金調達",
+      "tag": "#フィジカルAI",
+      "headline": "ロボット制御のMujinが268億円調達、産業自動化を加速",
+      "one_liner": "Mujinが268億円の大型調達を実施し、知能ロボットによる現場自動化の展開を強化する。",
+      "importance": 3,
+      "summary": "産業用ロボットの知能化を手がけるMujinが、シリーズDのエクステンションラウンドで268億円を調達しました。同社は「フィジカルAI」と呼ぶ技術を用い、複雑な物流や製造現場の自動化を進めています。国内外で人手不足が深刻化する中、大規模な追加資金を得て事業拡大を加速させます。",
+      "background": "従来の産業ロボットは決められた動作を繰り返すのが得意でしたが、形や配置が異なる荷物を扱うには高度な判断力が必要でした。Mujinは独自のソフトウェアとAIにより、ロボットが自律的に状況を認識して動作する技術を開発し、物流や製造現場から強い支持を集めています。",
+      "why_trending": "世界的に人手不足が深刻化する中、デジタル空間だけでなく現実世界で動く「フィジカルAI」に注目が集まっており、国内発スタートアップとして屈指の大型調達となったためです。",
+      "story": "例えば大手物流倉庫の現場では、毎日届く数万個の段ボールが形も重さもバラバラで、これまで人間の手作業に頼るしかありませんでした。Mujinの知能化ロボットを導入した倉庫では、カメラとAIが瞬時に荷物を判別してロボットアームが的確に荷下ろしを行うため、深夜の作業員確保に悩んでいた管理者の負担が劇的に減っています。",
+      "so_what": "製造業や物流業界における深刻な人手不足の解消が期待されるほか、日本のロボット・AI技術が世界市場で存在感を示せるかの試金石となります。",
+      "sources": [
+       {
+        "title": "フィジカルAIと知能ロボットで産業の自動化を進めるMujin、シリーズDエクステンションラウンドで268億円を調達！エンタメ人材の育成からIP開発・ライブ制作までを手がけるYoyogi Animation Group、シリーズCラウンドで総額127億円を調達！【最新スタートアップニュース】",
+        "source": "STARTUP DB ENTERPRISE",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHanFobjE4S1B5YklGM1pjRHZzQ1F1VGRNY3JVY2NBWDJTQ3liUWFiNVQ1LVVXR0hoQzg1dGhiZlo5UWlVanNRal9rU0NXalZVb21WRm8wN0t0OWJCLWphWGxhbGQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "市場動向",
+      "tag": "#スタートアップ淘汰",
+      "headline": "韓国でスタートアップ廃業が急増、4年で2倍超に",
+      "one_liner": "韓国で今年258社のスタートアップが廃業し、大型調達企業の倒産も相次いでいる。",
+      "importance": 2,
+      "summary": "韓国で今年廃業したスタートアップが258社に達し、4年間で2.1倍に急増したことが分かりました。過去に100億ウォン（約11億円）規模の資金を調達した有望企業でも破綻するケースが相次いでいます。世界的な金融引き締めに伴う投資マネーの縮小が、新興企業の経営を直撃しています。",
+      "background": "世界的な低金利時代にはスタートアップへの投資マネーが急増し、売上規模の成長を最優先にする企業が多く生まれました。しかし、金利上昇や景気減速を機に投資家が収益性を厳しく見極めるようになり、赤字を前提に資金調達を繰り返していた企業が行き詰まるケースが世界中で増えています。",
+      "why_trending": "スタートアップ先進国として成長を牽引してきた韓国において、過去に大型資金を得ていた中堅・有望株の倒産が目立ち始めたことで、市場の淘汰が一段と進んでいる現実が浮き彫りになったためです。",
+      "story": "例えば、急激なユーザー拡大を目指して多額の広告費を投じていたアプリ開発企業は、以前なら「成長性」を評価されて次の出資を受けられました。しかし投資環境が冷え込んだ現在、投資家から「黒字化の道筋」を厳しく問われ、追加資金が尽きて事業継続を断念せざるを得ない状況に直面しています。",
+      "so_what": "スタートアップ業界が「成長スピード重視」から「早期の収益化と健全な財務」を求める時代へ完全に移行したことを示しており、日本を含む各国の企業や投資戦略にも影響を与えます。",
+      "sources": [
+       {
+        "title": "韓国で今年スタートアップ258社が廃業…4年で2.1倍、100億ウォン調達企業も相次ぎ破綻",
+        "source": "BigGo ファイナンス",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3Mnk1TW5sTGZHS3c0OFhfOGp2ZmhMUzZ6U291WFI3Q1FqUVBscmVkZlA5WVdLN3hRcFJSZ2I5VWwwQkxiVHZWYmR3VXpNRG5QTXVOV2d5d0JuYUcxN01kS2RKUmw5Y1QzTjQ5Z3A3eHRCTjkw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "資金調達",
+      "tag": "#自動化ラボ",
+      "headline": "AI実験ロボの中国企業、約320億円を巨額調達",
+      "one_liner": "中国MEGAROBOが約320億円を調達、AIによる実験の自動化技術を拡大する。",
+      "importance": 2,
+      "summary": "AIとロボットで実験を自動化する中国スタートアップ「MEGAROBO」が、約320億円の資金調達を実施しました。同社はAIが実験を設計しロボットが実行する自動化ラボを展開しています。創薬やバイオ研究の効率を飛躍的に高める基盤として巨額の資金が集まりました。",
+      "background": "バイオテクノロジーや新薬の開発では、数万回に及ぶ試薬の調合や培養といった実験作業が研究者の大きな負担となっています。近年、AIによるデータ解析とロボットの精密操作を融合させ、研究プロセスそのものを無人化・自動化する技術に投資マネーが集まっています。",
+      "why_trending": "生成AIのブームが現実の研究・産業現場の自動化へと波及する中、300億円超という国際的にも極めて大規模な調達が成立したことで関心を集めています。",
+      "story": "",
+      "so_what": "創薬や新材料開発のスピードが数倍から数十倍に加速する可能性があり、研究開発の主導権争いが自動化インフラの導入度合いに左右される時代に入りつつあります。",
+      "sources": [
+       {
+        "title": "AIが実験を設計、ロボットが実行 中国「MEGAROBO」、自動化ラボで約320億円調達",
+        "source": "36Kr Japan",
+        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvZlZHS0dfeC1qYmpDaWxLR1dHQmJ0d2VjdXY3OHVEYUtheHRjdVpMZHA1M01KM3dzckJF?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "Web3・ブロックチェーン",
+    "items": [
+     {
+      "label": "市場動向",
+      "tag": "#ステーブルコイン",
+      "headline": "松屋銀座、ステーブルコイン決済の実証開始",
+      "one_liner": "松屋銀座がステーブルコイン決済の実証実験を始め、国内外の買い物客の需要を検証する。",
+      "importance": 3,
+      "summary": "松屋銀座でステーブルコインを用いた決済の実証実験が開始されました。価格が安定した暗号資産を活用することで、国内外の利用者の利便性向上や需要の大きさを検証します。老舗百貨店という身近な商業空間での導入検証として注目されています。",
+      "background": "ステーブルコインは米ドルや日本円などの法定通貨と価格が連動するように設計された暗号資産です。価格変動が激しいビットコイン等と比べて決済に向いており、法整備が進む日本でも実店舗での導入に向けた動きが活発化しています。",
+      "why_trending": "訪日外国人観光客の増加やキャッシュレス化が進む中、老舗百貨店である松屋銀座が実店舗での受け入れ検証に踏み切ったためです。",
+      "story": "例えば海外から訪れた旅行者の場合、自国で保有しているステーブルコインをスマートフォン決済でそのまま使えれば、外貨両替の手間や高い為替手数料を気にせず手軽に買い物を楽しむことができます。",
+      "so_what": "実証が順調に進めば、他の商業施設や量販店にも暗号資産決済が広がり、日常の買い物でステーブルコインを使う選択肢が増える可能性があります。",
+      "sources": [
+       {
+        "title": "松屋銀座でステーブルコイン決済の実証開始 国内外の需要を検証",
+        "source": "Plus Web3",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1JdVdPckpheTAtMW1ueGR2RU52V2NsSGQ2VHI3am5tYm9xMW50ZXFUZC05NUVfSTh4UlJRaUU0NHlpbWFYQlp3WkxsT0dDb09fN2c4QmdPM2t5OHlKeGlv?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "資金調達",
+      "tag": "#ステーブルコイン",
+      "headline": "日本円連動コインのJPYC、約66億円を調達",
+      "one_liner": "円連動ステーブルコインを手がけるJPYCが追加調達し、累計調達額は約66億円に達した。",
+      "importance": 2,
+      "summary": "日本円連動型ステーブルコインを発行するJPYCがシリーズBラウンドで追加資金調達を実施しました。これにより、同ラウンドでの累計調達額は約66億円規模に達しました。国内の法制度に即したステーブルコインの普及に向け、開発や体制強化を加速させます。",
+      "background": "日本では2023年に改正資金決済法が施行され、電子決済手段としてのステーブルコインの法的位置づけが明確になりました。これを受けて各社が本格的な事業参入を準備しており、JPYCはその先駆けとして市場開拓を進めています。",
+      "why_trending": "日本発のステーブルコイン事業に対して国内外の投資家から大型の資金が集まっており、本格的な実用化フェーズに入りつつあることが示されたためです。",
+      "story": "",
+      "so_what": "企業間決済や送金サービスの効率化に向けた基盤整備が進み、将来的に銀行振込に代わる安価で即時性の高い送金手段として普及するかが注目されます。",
+      "sources": [
+       {
+        "title": "JPYCが追加資金調達 シリーズB累計約66億円に",
+        "source": "Plus Web3",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ca1Y5T0o1dG1mdjZMQVhPRnNwRjVaRENwd3dYVUF0dWtLNjlzMWtxcnpwbzlsUzN6b256YjdzX3hmdU1JVW1nUDdFUy1NRXh6Ymx6SkFFZW9iNGdNeTdj?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#ブロックチェーン障害",
+      "headline": "Web3ゲーム独自チェーンに攻撃、一時停止へ",
+      "one_liner": "ガンジラゲームズの独自ブロックチェーンがサイバー攻撃を受けて停止し、ゲーム側は復旧した。",
+      "importance": 2,
+      "summary": "Web3ゲーム開発のガンジラゲームズが運用する独自ブロックチェーンがサイバー攻撃を受け、チェーンが一時停止する事態となりました。ゲーム自体の稼働は復旧したものの、インフラの安全性が試されています。独自チェーンを採用するゲームプロジェクトにおけるセキュリティリスクが改めて浮き彫りになりました。",
+      "background": "Web3ゲームでは、高速処理や手数料削減を目的に独自のブロックチェーン（サブネットやアプリ特化チェーン）を構築する事例が増えています。しかし、自前でインフラを管理するため、標的型サイバー攻撃への耐性が大きな課題となっています。",
+      "why_trending": "注目度が高いゲームプロジェクトの基盤インフラがサイバー攻撃によって停止に追い込まれ、Web3ゲームの運用リスクとして関心を集めているためです。",
+      "story": "",
+      "so_what": "ゲーム内資産や取引の安全性をどう担保するかが今後の普及の鍵となり、開発各社には既存の大手ネットワーク依存か独自運用の強化かという設計判断が迫られます。",
+      "sources": [
+       {
+        "title": "ガンジラゲームズ、サイバー攻撃受け独自チェーン停止──ゲームは復旧",
+        "source": "JinaCoin",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rbjZLQWk4U1lzRWRSSS1CRExjWVB1WFZ0UGtUUHpCSWhnMzdnV1dCcnlzUU15TGw1UEtqZjREYmlzUnVjOUd4YnV6X096aXRoZTBJ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "general": [
+   {
+    "topic": "国内",
+    "items": [
+     {
+      "label": "政策",
+      "tag": "#医療費負担",
+      "headline": "高齢者医療費「3割負担」拡大は見送りへ 自民・維新の協議難航",
+      "one_liner": "医療費窓口負担増をめぐる自民と維新の協議は事実上骨抜きとなり、抜本改革は先送りされた。",
+      "importance": 3,
+      "summary": "一定以上の所得がある高齢者の医療費窓口負担を3割へ引き上げる改革を巡り、自民党と日本維新の会の協議は「骨抜き」の表現で決着しました。具体的な改革工程表の合意は見送られ、越年協議となる見通しです。現役世代の負担軽減を目指した制度改革の実現性は不透明になっています。",
+      "background": "急増する社会保障費と現役世代の重い保険料負担を是正するため、現行1〜2割負担となっている高齢者医療費の窓口負担について、対象者を広げて原則3割に引き上げる議論が進められていました。",
+      "why_trending": "衆院選後の国会情勢を受けた自民党と日本維新の会の政策協議において、維新側が求めていた踏み込んだ改革案が受け入れられず、玉虫色の表現で先送りされる舞台裏が明らかになったためです。",
+      "story": "例えば会社員の佐藤さん（40代）の場合、毎月の給料から天引きされる健康保険料は年々重くなっています。今回の改革が進めば、将来的な保険料の引き上げが抑えられると期待されていましたが、政治的判断で見送られたことで、現役世代の負担軽減は再び先送りされる形となりました。",
+      "so_what": "現役世代の社会保険料の負担軽減が遠のいた形です。高齢化がさらに進む中で、医療費の財源を誰がどのように支え合うのかという根本的な議論が今後どこまで再燃するかが問われます。",
+      "sources": [
+       {
+        "title": "事実上“骨抜き”表現で決着 高齢者の医療費窓口負担の3割拡大めぐる自民･維新の舞台裏 越年協議へ…消えたもう一枚の「改革工程表」（TBS NEWS DIG Powered by JNN）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YdU1jV3JzZUhycmNUUDRKWUl2cUxjd0lQczFRYUFsQ2NmZjFibV9pS3VVQUx2Tkl5OEY0R3JqVzdWMDRUaHNMcjM3ZkswNHduZ216NkNPZkU3YXp2NFVJX0FEUFg4VDhubVdwUEpjamNveFZQX25qOVVDaElpNnM?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "紛争・安全保障",
+      "tag": "#思いやり予算",
+      "headline": "「思いやり予算」5年で1.6兆円超 日米合意で日本負担は増額",
+      "one_liner": "来年度から5年間の在日米軍駐留経費負担が約1兆6600億円で合意し、日本側負担が増額された。",
+      "importance": 2,
+      "summary": "日米両政府は、来年度から5年間の在日米軍駐留経費負担（思いやり予算）について、総額約1兆6600億円とすることで合意しました。現行の協定期間と比べて日本側の負担額は大幅な増額となります。厳しさを増す東アジアの安全保障環境や物価高などが反映された形です。",
+      "background": "在日米軍の駐留に必要な経費の一部を日本側が負担する仕組みで、光熱水費や訓練移転費、米軍施設の整備費などが含まれます。通常5年ごとに特別協定を更新して負担水準を決めています。",
+      "why_trending": "現行の協定が期限を迎えるにあたり進められていた日米間の交渉が決着し、防衛費全体の増額議論が進むタイミングで新たな負担規模が確定したためです。",
+      "story": "",
+      "so_what": "日本の防衛予算全体が増加基調にある中、国民負担の妥当性や、増額分が日本の防衛力・抑止力の向上にどう直結するのかについて、今後の国会での使途説明が注目されます。",
+      "sources": [
+       {
+        "title": "来年度から５年間「思いやり予算」１兆６６００億円で日米合意…日本側負担額は大幅に増額",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KODBDYkF3MUhKd1loaDhIRXUxZzlaQjhMQURKNEtxRDB5aVA5RUhpdlRjbzNheW9oWDBLZk1MUnBYSmxra1U5YUNmZTN0VDFYQWpSUjNMeE9CUHdBZlVES0p1VGVidw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "災害・気候",
+      "tag": "#年末寒波",
+      "headline": "年末寒波襲来へ 高速道路の予防的通行止めや運休に警戒呼びかけ",
+      "one_liner": "強い寒波により大雪が予想され、高速道路の予防的通行止めや公共交通機関の乱れへの警戒が高まっている。",
+      "importance": 2,
+      "summary": "強い寒波の襲来に伴い、全国的に大雪や暴風雪への警戒が高まっています。すでに東北地方では在来線の運休や遅れが発生しているほか、西日本の高速道路でも立ち往生を防ぐための「予防的通行止め」が予告されています。帰省や旅行が本格化する年末年始の移動に大きな影響が出る恐れがあります。",
+      "background": "冬型の気圧配置が強まると日本海寒帯気団収束帯（JPCZ）などが形成され、短時間で集中的な大雪をもたらします。近年は高速道路での大規模な車両立ち往生を防ぐため、大雪が見込まれる段階で事前に通行止めを実施する運用が定着しています。",
+      "why_trending": "クリスマスから年末にかけて強い寒波が列島を覆う見通しとなり、交通機関各社が運休や通行止めの可能性を相次いで発表し、年末の帰省シーズンと重なるためです。",
+      "story": "",
+      "so_what": "帰省や旅行、年末の物流に遅延や中止が生じる可能性があります。車を運転する予定がある場合は冬用タイヤやチェーンの携行を徹底し、最新の交通・気象情報を確認して旅程の変更も視野に入れる必要があります。",
+      "sources": [
+       {
+        "title": "週間天気予報 帰省や旅行は雪の影響に注意 大晦日は強雨の可能性も",
+        "source": "ウェザーニュース",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1FdThRSUFtUURfVTNoY2xZRkt2aGRUeGdoNUgtN3VWelBzcFVUZXBmeU40N0tBODRTaHViWXJTb3ltaDY2TndnNW9pa0xZWGNjU3E1bw?oc=5"
+       },
+       {
+        "title": "【大雪】近畿・中国・四国の8高速道路「予防的通行止め」可能性 26日から、ネクスコ西日本",
+        "source": "京都新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kVDN4QldkSlhCaVFSU1JGQWp2RUcybzdjU3RNTHZwT0RBYmQ3T0hDWmpZeVJqUFdOSGNtRkwzSjNXb0pvRGt0cmpaWUV5SFRuZVFVRktjNXk?oc=5"
+       },
+       {
+        "title": "クリスマスは気温急降下 あすから寒波襲来 JPCZ発生か",
+        "source": "テレ朝NEWS",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KbC1OYmFCUVJzY2dxMzRfVlBhdG5uTkt6a01vTV9XaUV6dl9sUlgxNHpPQUZMbDlyR3VkQk9TUHBwYVlTS3FhMHJwUnRvYzZMbjhzU1p1Q2NYNmFYUHlRQUUzMTI4S0dqSHpoTUw4bXJPQQ?oc=5"
+       },
+       {
+        "title": "【まとめ】雪の影響で宮城県内のJR在来線89本が運休、最大4時間50分の遅れで乗客2万4640人の足が乱れる",
+        "source": "河北新報オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zbldycXFncHFRM2VmeU1aRmpRNEdLUmVSeGU0Z0NGc1JtOVNySVJib1I1dlBfZW9URFJDeE1jZm1mWmdCeGplcjlmVjJHZzFwSEZMdFY4ZTNjb00?oc=5"
+       },
+       {
+        "title": "青森市など19市町村に暴風雪警報｜速報｜Web東奥",
+        "source": "東奥日報社",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0zUHdhY3d0MVNaUURiMGJVMEczOGFkYmZpWTZjNzZISWI1b1otZDFPVnhkUTN0MzBDd09SZ3ZqOFRMcGFwU0VPTkNSV0h5bS1xT0hFR1o2RzM?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "国際",
+    "items": [
+     {
+      "label": "国際情勢",
+      "tag": "#米中対立",
+      "headline": "米中貿易戦争の休戦を半年延長",
+      "one_liner": "米中両国が関税の引き上げ合戦を避けるため、休戦を6か月延長することで合意した。",
+      "importance": 3,
+      "summary": "米中両国は激化していた貿易対立について、休戦期間をさらに6か月延長することで合意しました。トランプ米大統領は不必要な市場の混乱を回避する狙いを示していますが、対立の根本的な解消には至っていません。世界経済への急激な悪影響は一時的に先送りされた形です。",
+      "background": "トランプ米政権は巨額の対中貿易赤字や知的財産の保護を理由に高関税措置を発動し、中国側も報復関税で応酬してきました。期限切れによる新たな関税引き上げは世界的な景気減速や物流の混乱を招くと危惧されていました。",
+      "why_trending": "休戦の期限が迫る中、両国首脳が半年間の延長に踏み切ったことで、直近の貿易衝突が回避されたため大きく報じられています。",
+      "story": "例えば中国から部品を調達して国内で家電を組み立てる中小メーカーの場合、関税が上がれば製品価格を大幅に値上げせざるを得ない瀬戸際でした。今回の半年延長で当面の危機は去ったものの、いつ方針が変わるか読めないため、東南アジアなどへの調達先変更を急ぐ警戒態勢が続いています。",
+      "so_what": "急な関税引き上げによる物価高や供給網の混乱は免れましたが、あくまで時間稼ぎに過ぎず、企業はサプライチェーンの脱中国やリスク分散の継続を迫られます。",
+      "sources": [
+       {
+        "title": "米中の貿易戦争「休戦６か月延長」で合意、トランプ氏「不必要な混乱を回避」…先行きは楽観できず",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XZk9qMG1mVGRxeWdid3pPRkg4WVBKMlQ0azFuRERydDRDb1preWFlRndWOERxZXRHQWxtSWx5T21rei1TWF92OFJwUWpPUFRXZTFpWFRoYldNeGRvRlMzdTV0TXg?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "国際情勢",
+      "tag": "#米キューバ関係",
+      "headline": "米政権がキューバ攻撃を検討か",
+      "one_liner": "トランプ政権がキューバへの軍事行動を検討したと報じられ、対中南米政策の緊張が高まっている。",
+      "importance": 2,
+      "summary": "トランプ米政権がキューバへの軍事攻撃を検討したと米紙が報じました。政権中枢から圧力強化の指示が出ている一方、キューバ系であるルビオ国務長官などは慎重な姿勢を示しているとされます。米国の対中南米政策が一気に軍事色を強める懸念が出ています。",
+      "background": "米国とキューバは冷戦期から対立が続いており、経済制裁が長期化しています。オバマ政権下で一度関係修復が進みましたが、トランプ氏は前政権期から強硬路線に戻し、中南米の左派・社会主義政権に対して厳しい姿勢を取り続けています。",
+      "why_trending": "米有力紙の報道により、米政権内でキューバに対する直接的な軍事行動まで検討の俎上に載っていたことが明るみに出たためです。",
+      "story": "",
+      "so_what": "実際に軍事行動へ至らなくても、経済制裁の厳格化や中南米諸国との摩擦激化につながる恐れがあり、周辺地域の地政学リスクとして注視が必要です。",
+      "sources": [
+       {
+        "title": "トランプ政権がキューバ攻撃検討と米紙報道 圧力強化指示、ルビオ国務長官は慎重",
+        "source": "産経ニュース",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYnRGTEFFbGFGTzhyN0VINmdyZnkyblNsWE9TUllGdzVRYV9NUGRGMjJHcDFqMk10N0RVTTJzZThwaUE0UlF1RDF5QzM3R1FJSWkzN1owZ0hvX2JYSjk5YVNZN2JmaldBMFFtVENaMzFUclU3SzlyVTVfM1J4SU5NTzNuRm1HckYtaXdZUg?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "紛争・安全保障",
+      "tag": "#サイバー防衛",
+      "headline": "米国防総省がAI実戦配備の新戦略",
+      "one_liner": "米国防総省が新サイバー戦略を発表し、中国を最警戒標的としてAIの実戦配備を急ぐ方針を示した。",
+      "importance": 2,
+      "summary": "米国防総省は新たなサイバー戦略を発表し、中国を「最も困難な標的」と位置付けました。サイバー攻撃への迎撃や情報戦などの任務全般において人工知能（AI）を実戦配備する方針を明記し、技術的な優位を確保する狙いです。重要インフラや軍事機密の防衛力強化を急ぎます。",
+      "background": "近年、国家主導とみられるサイバー攻撃が世界中で多発しており、送電網や通信インフラへの侵入が深刻な安全保障上の脅威となっています。人手による監視では追いつかない高度な攻撃に対抗するため、米軍はAIを活用した自動防御・検知の導入を進めていました。",
+      "why_trending": "米国が中国を名指しで最大の脅威と位置付け、軍の防衛任務全体にAIを本格導入する方針を公式文書で明確に打ち出したためです。",
+      "story": "",
+      "so_what": "米中の覇権争いがサイバー空間とAI技術に集中していることが鮮明になり、防衛産業だけでなく重要インフラを担う民間企業にも、より高度なAIセキュリティ対策が求められるようになります。",
+      "sources": [
+       {
+        "title": "米国防総省がサイバー戦略発表 中国が「最も困難な標的」 任務全般でAIの実戦配備",
+        "source": "Infoseek",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU2NzRmdDT2Vrcl82ZkFaeHBwckJNbnBNdEx5RUpVUVY5UDJZaE9HM1BsUDhKVUItTzRhZFI1ajZJdWgzcHlOOGlrTHYzdXYyOUZPc1BQc1Z4TEU3TFJDcXFXX213dE9YNWVWRnY5VklKSTlhelB3Q1l2UDBrUDRxNW1qZUc0T1B4YkJJbEpR?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "ビジネス",
+    "items": [
+     {
+      "label": "M&A・提携",
+      "tag": "#ホンダ日産連携",
+      "headline": "ホンダと日産、EV電池で連携へ",
+      "one_liner": "ホンダが日産とEV用電池の連携を検討し、株式取得も視野に交渉する考えを示しました。",
+      "importance": 3,
+      "summary": "ホンダが日産自動車との間で、EV（電気自動車）用電池に関する連携を本格的に検討していることが分かりました。ホンダは日産の株式取得も視野に入れて交渉を進めたい考えです。巨額の開発・調達コストを抑え、台頭する中国勢や米テスラに対抗する狙いがあります。",
+      "background": "世界的なEVシフトの中で、最も巨額な投資が必要とされるのが中核部品であるバッテリーです。中国のBYDや米テスラが低価格や量産規模で先行する中、日本の自動車メーカーが単独で対抗するのは難しくなっており、国内大手同士の協力関係が模索されていました。",
+      "why_trending": "ホンダが日産との間で電池分野での具体的な連携だけでなく、資本関係（株式取得）にまで踏み込んだ交渉を目指す方針が明らかになったためです。",
+      "story": "例えば自動車メーカーが次世代バッテリーの専用工場を1社だけで建てようとすると、数千億円規模の負担と需要変動のリスクを抱えます。しかし、ライバル企業と規格を共通化して共同出資できれば、投資負担を分け合い、大量生産による大幅なコスト削減が可能になります。",
+      "so_what": "日本の自動車2大勢力が資本を含めて結びつけば、手頃な価格の国産EVの登場が早まる可能性があります。提携がどこまで深まるかが今後の注目点です。",
+      "sources": [
+       {
+        "title": "ホンダ 日産とEV用電池で連携を検討 株式取得も交渉したい考え",
+        "source": "NHKニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1pRGVkcTBHS0lBa2xCWlNESzA5bVdjdkVPeHFWZmU2Y21QYXczMmlrWGZGUTV2TzFYS0NsbHNOUVZFQ2tEWW9iZjAwZEJBUkNKajI3dXBkUUF5aDljdVpn?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "市場動向",
+      "tag": "#冬ボーナス過去最高",
+      "headline": "大手の冬ボーナス、過去最高105万円",
+      "one_liner": "大手企業の冬のボーナス平均が約105万円となり、過去最高額を更新しました。",
+      "importance": 2,
+      "summary": "大手企業の今冬のボーナス平均妥結額が104万9991円となり、過去最高を更新しました。好調な企業業績に加え、深刻な人手不足への対策や物価高を受けた賃上げ圧力が背景にあります。高水準の還元が続いています。",
+      "background": "歴史的な物価上昇が長引く中、生活防衛のための賃上げや一時金支給を求める労働側の声が高まっています。企業側も人材の流出防止や採用力強化のために積極的な賃上げ姿勢を示しており、春闘に続き冬のボーナスでもその傾向が反映されています。",
+      "why_trending": "経済団体等の調査により、大手企業の冬のボーナスが平均100万円を超え、過去最高を記録したことが正式にまとまったためです。",
+      "story": "",
+      "so_what": "大手企業では還元が進む一方で、国内雇用の大半を占める中小企業へこの賃上げの波がどこまで広がるか、物価高を上回る実質賃金の改善につながるかが試されます。",
+      "sources": [
+       {
+        "title": "大手企業 冬ボーナス過去最高 平均104万9991円（FNNプライムオンライン（フジテレビ系））",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE50ekF6Z1p5ZzIyQ1pyVk5hbjRSNmMwTkM5S3dGWDNUeW5iYVJUSnVMM1lXNExPZjllWGdhRm5OZEUtRHJQS21jODVJT2N2WC1ZVHRtdzlhT1JqYkxJaHdpWWl3UFViZWozT0JvM3FsX1M2TklwQXc4V2hXQURNNEE?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "M&A・提携",
+      "tag": "#ホームセンター再編",
+      "headline": "ホームセンター大手2社が経営統合へ",
+      "one_liner": "アークランズとジョイフル本田が経営統合に関する最終合意を結びました。",
+      "importance": 2,
+      "summary": "ホームセンター大手の「アークランズ」と「ジョイフル本田」が経営統合に関する最終合意を締結しました。人口減少やネット通販・ドラッグストアとの競争が激化する中、規模拡大によって生き残りを図ります。業界トップ級の巨大チェーンが誕生します。",
+      "background": "ホームセンター業界は国内市場の頭打ちに加え、日用品を安売りするドラッグストアやEC（ネット通販）との激しい顧客獲得競争に直面しています。スケールメリット（規模の経済）を活かして仕入れコストを下げ、プライベートブランド（PB）を強化するための再編が続いています。",
+      "why_trending": "「ムサシ」や「ビバホーム」を展開するアークランズと、北関東を中心に超大型店を展開するジョイフル本田が、統合の最終合意に至ったと発表したためです。",
+      "story": "例えば郊外の大型店舗にとって、近隣にできたドラッグストアが洗剤や食品を大幅値引きすると客足を奪われます。そこで大手2社が合体して仕入れ量を倍増させ、メーカーからより安く仕入れたり、自社オリジナル商品を共同開発したりして価格競争力を高めようとしています。",
+      "so_what": "両社の統合により店舗網や商品ラインナップが統合され、より割安なPB商品の拡充など、消費者の買い物環境にも直接影響を与える可能性があります。",
+      "sources": [
+       {
+        "title": "ホームセンター大手のアークランズとジョイフル本田が経営統合に関する最終合意を締結 | アークランズ株式会社のプレスリリース",
+        "source": "PR TIMES",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50bnZYeERvMExLa3FiYkc1NTVtN2pkQnJWOHVFOVpVUjRPMFh5em0tb3RrVzc4cXhwZGVPWTZ6Ymp1MlViajNGZXdTWjVRQmkxVHBkNl90S1Q1OGlybGEwWmxNN1BnYm1uUVlN?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "テクノロジー",
+    "items": [
+     {
+      "label": "事件・事故",
+      "tag": "#サイバー攻撃",
+      "headline": "マイナポータル不正アクセス、国家規模のサイバー攻撃か",
+      "one_liner": "マイナポータルで約30万人分の情報漏えい懸念。国内外でサイバー攻撃が急増。",
+      "importance": 3,
+      "summary": "行政手続きサイト「マイナポータル」への不正アクセスが判明し、約30万人分の個人情報が流出した恐れが生じています。背景には国家規模の組織的関与が疑われるサイバー攻撃の激増があり、重要インフラ防衛の強化が急務となっています。",
+      "background": "マイナポータルは税や社会保障などの機微な個人情報を扱う国の主要なオンライン窓口です。近年、地政学的対立を背景に、政府機関や社会インフラを狙う標的型攻撃が世界的に急増しています。",
+      "why_trending": "国民の大半が関係する公的基盤への侵入疑惑が表面化し、過去最大規模の漏洩リスクとして社会的関心が一気に高まりました。",
+      "story": "",
+      "so_what": "自身の利用履歴の確認や認証パスワードの点検が求められるとともに、行政や関連企業におけるセキュリティ投資と法規制の厳格化が加速する見通しです。",
+      "sources": [
+       {
+        "title": "マイナポータル不正アクセス 約30万人分 情報漏えいか",
+        "source": "NHKニュース",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NV1JSYUpTczhMQkpmb3l4R1V2TzNiTUpiVXhidlFEaEw1MEo4VjhRb3dOeGRoeEdHeWRZdVdiaXpxQm5fOUp6bFpYU25yLVd4cV9KZGFHMVVVQTZRUDcw?oc=5"
+       },
+       {
+        "title": "「マイナポータル」も…相次ぐサイバー攻撃 11月までに6億7000万件の情報流出か エストニアでは中高生にもIT教育 背景に“国家規模の攻撃”【報道の日】（TBS NEWS DIG Powered by JNN）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fNlExSUhsV1FUaG9wMkRUTXdfMUZQVEdEVG9mcGZyTFpZb0RscGl5Qk9MZERBRmZScXBkaDB1SktDTG13RXF2QkhpemtLbUprWlNlT1pnZ2dtaGtNVEw1TU5vQ0JiNG5acVdzY21jMV9SeWFQTG8zNkVGSjh1YmM?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "国際情勢",
+      "tag": "#米中対立",
+      "headline": "トランプ氏が一転署名へ、対中AI半導体規制が強化",
+      "one_liner": "米トランプ氏が対中AI半導体規制案に署名する見通しとなり、米中対立が一段と激化。",
+      "importance": 3,
+      "summary": "トランプ次期米大統領が一転して対中AI半導体の輸出規制法案に署名する方針を示しました。米議会は2027年に向けた追加規制も視野に入れており、ハイテク分野での米中分断が一段と深まる見通しです。",
+      "background": "米国は中国による先端AIの軍事転用を阻止するため、高性能半導体の対中輸出制限を継続的に強めてきました。トランプ氏の対応が注目されていましたが、議会の対中強硬派に足並みをそろえる形となりました。",
+      "why_trending": "政権移行を控えるなか、規制緩和を期待していた市場の思惑に反して強硬姿勢が明確になり、世界の半導体サプライチェーンに大きな影響を与えるためです。",
+      "story": "例えば先端AIを開発する中国企業の場合、米国製の最新高性能半導体を調達できなくなるため、性能が劣る国内製チップを大量に連結して補う必要が生じ、開発スピードや莫大な電力コストで不利に立たされることになります。",
+      "so_what": "半導体受託製造や製造装置を手がける日米の関連企業は、サプライチェーンの見直しや中国向け売上の減少リスクに備える必要があります。",
+      "sources": [
+       {
+        "title": "トランプが一転、対中AI半導体輸出規制法案に署名へ──米議会は2027年に追加規制を計画",
+        "source": "Forbes JAPAN",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uZUJIaTYwRGJ2azJhM251QWlMdnd5cUE5WEVXRk1aaC1qQTZCSDlXdzFLVkNXenRBQ0RybWpaS0VvVm0wM3RkdFVzc1E0MU93OXJWdXEzZXIydw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "政策",
+      "tag": "#生成AI",
+      "headline": "経産省、新興サカナAIに220億円の大規模支援",
+      "one_liner": "経産省がAI新興「サカナAI」へ220億円支援を決定。国内AI基盤の育成を急ぐ。",
+      "importance": 2,
+      "summary": "経済産業省は、日本発の注目AIスタートアップ「サカナAI」の研究開発に220億円を支援することを決めました。米テック大手が巨額投資を主導する中、独自の省エネ型AI技術を育成し、経済安全保障上の基盤を確保する狙いがあります。",
+      "background": "生成AIの開発には膨大な計算資源と資金が必要で、米オープンAIやグーグルなどの寡占が進んでいます。元グーグルの研究者らが日本で立ち上げたサカナAIは、複数の小型モデルを賢く組み合わせる独自手法で世界から高い注目を集めています。",
+      "why_trending": "国が単一のスタートアップ企業に対して200億円超という異例の大規模支援を打ち出し、国産AI振興の本気度が示されたためです。",
+      "story": "",
+      "so_what": "海外製AIへの過度な依存を脱却する契機となるか、また国内産業の現場で実用的な独自AIの導入が進むかどうかが今後の注目点となります。",
+      "sources": [
+       {
+        "title": "「サカナAI」に220億円 経産省支援、研究開発（共同通信）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kdUMwaG9nNDBDNXFwMHdqMktzVVFmQmpfSlR1U3JTS1YzV3BEUTlKVE9UeVhTZW1tUllSb0lpSVlUTE9PZUxtcC1VWHE4T1ptb3V0LUlJT0RxZTlFR3pYMFZpQXRldFBtdzZvbTNCTkc2WEhsOVZkZkVSQkZkMlU?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "outlook": {
+  "tldr": [
+   "フィジカルAIや国策AIへ巨額投資が集中、一般起業の淘汰が加速",
+   "円建てステーブルコインが実店舗決済へ、日常インフラ化が進展",
+   "米中半導体規制とAI実戦配備で、技術安全保障の分断が決定的に"
+  ],
+  "big_picture": "世界的な金融引き締め環境が続く中、スタートアップ市場では汎用SaaSや単なるWebサービスの淘汰が進み、ロボティクスやバイオなどの「実世界を変革するフィジカルAI」および国家安全保障に直結する基盤技術へ資金が極端に偏重しています。一方で、ステーブルコインは投機から日常の商取引インフラへの移行を加速させていますが、国家関与が疑われるサイバー攻撃の激化により、Web3や基幹システムの強靭性が最大の焦点となっています。",
+  "currents": [
+   {
+    "title": "フィジカルAIと国策資本への集約",
+    "description": "韓国での廃業急増に見られるように安易なVCマネーが枯渇する一方、人手不足を抜本解決するロボット制御（Mujin）や自律実験（MEGAROBO）、経済安全保障に資する国産基盤（サカナAI）には数百億円規模の資金が集中しています。ソフトウェア単体から実世界（物理空間）を動かすAIへのパラダイムシフトが起きています。",
+    "evidence": [
+     "ロボット制御のMujinが268億円調達、産業自動化を加速",
+     "AI実験ロボの中国企業、約320億円を巨額調達",
+     "経産省、新興サカナAIに220億円の大規模支援",
+     "韓国でスタートアップ廃業が急増、4年で2倍超に"
+    ]
+   },
+   {
+    "title": "ステーブルコインの社会実装と脆弱性",
+    "description": "日本円連動型ステーブルコインの大規模調達や百貨店での実証など、暗号資産の決済レイヤーとしての法制度化・日常利用が急ピッチで進んでいます。その一方で、独自チェーンのハッキングや国家関与のサイバー攻撃が多発しており、決済・ゲームインフラのセキュリティ耐性が事業継続の生命線となっています。",
+    "evidence": [
+     "日本円連動コインのJPYC、約66億円を調達",
+     "松屋銀座、ステーブルコイン決済の実証開始",
+     "Web3ゲーム独自チェーンに攻撃、一時停止へ"
+    ]
+   },
+   {
+    "title": "テクノロジーの兵器化と米中新冷戦",
+    "description": "米中貿易休戦が形式上延長されたものの、対中AI半導体規制の強化や米国防総省によるAI実戦配備が示す通り、ハイテク覇権争いは不可逆な対立局面にあります。行政や民間インフラへの国家サイバー攻撃も常態化しており、先端技術開発は地政学的リスクと切り離せなくなっています。",
+    "evidence": [
+     "トランプ氏が一転署名へ、対中AI半導体規制が強化",
+     "米国防総省がAI実戦配備の新戦略",
+     "マイナポータル不正アクセス、国家規模のサイバー攻撃か"
+    ]
+   }
+  ],
+  "forecasts": [
+   {
+    "horizon": "3ヶ月",
+    "prediction": "国内小売り・サービス業でステーブルコイン決済の実証実験がさらに拡大し、メガバンクや大手流通の参入発表が相次ぐ。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "1年",
+    "prediction": "生成AI領域では単なるラッパー系スタートアップの資金ショートが急増し、物理ロボットや専門領域特化型モデルへのM&A・事業再編が加速する。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "5年",
+    "prediction": "米中ブロック経済化が固定化し、AI半導体や重要サプライチェーンが完全に二分されることで、中立的立場のスタートアップの国際展開コストが大幅に上昇する。",
+    "confidence": "中"
+   }
+  ],
+  "watch_points": [
+   "トランプ政権による対中AI半導体規制の具体条項と発効スケジュール",
+   "改正資金決済法に基づく国内認可ステーブルコインの第1号正式発行",
+   "米韓日の金利動向とそれに伴うテック系レイオフ・廃業率の推移"
+  ],
+  "for_you": "生成AI・Web3に関わる起業家やビルダーは、「画面の中だけで完結するプロダクト」から「現場オペレーションや実物資産（RWA）、決済インフラと不可分な領域」へのシフトを急ぐべきです。また、独自チェーンの脆弱性露呈に見られるように、プロダクトの機能性以上に監査やセキュリティ設計が資金調達・事業提携の最大の審査基準になると認識し、早期に対策を講じる必要があります。"
+ },
+ "errors": [
+  "生成AI: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+ ]
+}
