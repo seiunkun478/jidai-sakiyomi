@@ -1,0 +1,352 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T09:40+09:00",
+ "model": "gemini/gemini-flash-latest",
+ "sections": {
+  "interests": [
+   {
+    "topic": "生成AI",
+    "items": []
+   },
+   {
+    "topic": "スタートアップ",
+    "items": []
+   },
+   {
+    "topic": "Web3・ブロックチェーン",
+    "items": []
+   }
+  ],
+  "general": [
+   {
+    "topic": "国内",
+    "items": [
+     {
+      "label": "災害・気候",
+      "tag": "#日本海側大雪",
+      "headline": "日本海側で記録的大雪、帰省直撃 初の「短時間大雪」速報も",
+      "one_liner": "強い冬型の気圧配置により日本海側で大雪となり、新千歳空港での滞留や高速道路の規制など交通が乱れている。",
+      "importance": 3,
+      "summary": "読売新聞や北海道新聞などによると、日本海側を中心に強い冬型の気圧配置となり各地で大雪に見舞われています。全国初となる「短時間大雪」の気象防災速報が発表されたほか、金沢でのスリップ事故多発や新千歳空港での滞留者発生など、帰省ラッシュを迎える交通網に大きな乱れが生じています。",
+      "background": "年末年始は帰省や旅行で全国的に移動需要がピークに達する時期です。急激な寒波が到来すると、路面凍結による事故や鉄道・航空の運休が広範囲で連鎖し、地域経済や生活インフラに甚大な混乱をもたらします。",
+      "why_trending": "読売新聞や北國新聞などが報じた通り、全国で初適用された防災速報が出るほどの急激な積雪となり、年末の移動手段に直接的な影響が出ているためです。",
+      "story": "",
+      "so_what": "高速道路の予防的通行止めや航空・鉄道の遅延・欠航が今後も広がる可能性があります。移動を予定している場合は最新の運行情報や気象予測をこまめに確認し、迂回路や日程変更の準備をしておく必要があります。",
+      "sources": [
+       {
+        "title": "暴風雪、新千歳に想定以上の滞留者 HAP、JRに非常時の体制強化求める",
+        "source": "北海道新聞デジタル",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00dXhTT3NhaDl0YU9aQkhJU1dsZXJWaktoakJ3dFp6T2h4a3lwcWlCajFUQ2JabXpHVnktOUVPYUUzcEdoeFY0d2ItUUZEWkg1U3QyQTZsRFRrdw?oc=5"
+       },
+       {
+        "title": "金沢で積雪10㌢、スリップ多発 午前９時までに事故27件 交通網乱れ｜社会｜石川のニュース",
+        "source": "北國新聞",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9zQjNaTVI5ZnhzRnVfc1VrYld6M2E1US01d3BwU0EtVWoxSWl6QzZpalA5ZlVkWnlBcUZkTC1MQW1OdjZ0THFxZ0JUMEd0WU5JQ1dhT2hMUQ?oc=5"
+       },
+       {
+        "title": "【大雪】北陸自動車道の敦賀IC－福井IC間、予防的通行止め可能性 中日本高速道路",
+        "source": "福井新聞社",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzaVFBVU9Dbmhwd3psa2FvOFRTWk9xNnBPclFxa3JyXzN1ejB0eldIZF8wLUczaGl4ZDNoRERiOXEyY2RpN2ZIdXVNNURMQWh3cnBLbUVpWFhwX1BGc0E?oc=5"
+       },
+       {
+        "title": "帰省の足にも影響、強い冬型の気圧配置で日本海側大雪…全国初「短時間大雪」の気象防災速報も",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLTTA2TVVBUlptSVVCZ0pnNjlHOXNkQmktcWptNDFzQS0yTFllMTVQWUpKRWlieTZIQlpfUWRkLV94Wks5akJOTW1TQUlObENYWWh0cnl0T0tJR0c0N09fZjNSd2IzZw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "選挙・政治",
+      "tag": "#宮崎県知事選",
+      "headline": "東国原英夫氏が宮崎知事に返り咲き 「日本一の自治体に」",
+      "one_liner": "元知事の東国原英夫氏が宮崎県知事選で当選し、再び県政を率いることになった。",
+      "importance": 2,
+      "summary": "読売新聞によると、宮崎県知事選で元職の東国原英夫氏が返り咲き当選を果たしました。東国原氏は「もう一回日本一の自治体にしていく」と述べ、地域の立て直しに向けた意欲を示しています。",
+      "background": "東国原氏は2007年に宮崎県知事に初当選し、「どげんかせんといかん」のフレーズとともに全国的な宮崎ブームを起こしました。任期満了で退任した後は国政進出やタレント活動などを経ていましたが、地方創生の行方が問われるなかで再登板が注目されていました。",
+      "why_trending": "読売新聞の報道によると、知名度の高い元知事が再び地方自治体のトップに選出され、今後の県政運営や地域活性化策に全国的な関心が集まっているためです。",
+      "story": "",
+      "so_what": "人口減少や地域産業の衰退に直面する地方自治体において、トップの交代が観光振興や産業政策にどのような変化をもたらすかが注目されます。",
+      "sources": [
+       {
+        "title": "宮崎を再び「どげんかせんといかん」、県知事返り咲きの東国原さん「もう一回日本一の自治体にしていく」",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSbFFob2FQTmd1QlBncEtOaXZKelpnRk05U0JpLVVOaUZuQXl6WUVrNU1XZXhmOEt1OXBSQ1ZLMEJtZDZfS2V0VjAyblg2bVdWLVlpRUY0NFJVTjhKRVF1cVhQNnlzUQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#バス衝突事故",
+      "headline": "神戸で路線バスがマンションに衝突 15人死傷",
+      "one_liner": "神戸市で路線バスがマンションに突っ込み、乗客1人が重傷、14人が軽傷を負った。",
+      "importance": 2,
+      "summary": "産経ニュースによると、神戸市で乗客を乗せた路線バスがマンションに衝突する事故が発生しました。この事故により女性乗客1人が重傷を負ったほか、10代から90代の乗客14人が軽傷を負っています。",
+      "background": "路線バスなど公共交通機関は日常の移動手段として高い安全性が求められますが、近年は運転手の健康状態の急変や操作ミス、高齢化に伴う労働環境の課題などが事故の背景として議論されるケースが増えています。",
+      "why_trending": "産経ニュースが報じたように、多数の乗客を巻き込み住宅街の建物に衝突するという重大な事故であり、原因究明や運行管理体制への関心が高まっているためです。",
+      "story": "",
+      "so_what": "警察による事故原因の特定が進められるとともに、バス運行会社における健康管理や運行安全対策の徹底が改めて問われることになります。",
+      "sources": [
+       {
+        "title": "乗客の女性1人重傷、10代から90代の14人軽傷 路線バスのマンション衝突事故 神戸",
+        "source": "産経ニュース",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1sZVdiZ3lrNW40UGV0aDNEZ2NEY2xTNmo1bVhucUlZNlZ0amtITWlpdjBHUTRvWVprR0tuZWZTWlQtaHhpeXdjU2xHeFBkakI0UDNfczlkVHJ5N204RHJmcFpWaDB1V1R0d183QV9hUDh3Q3I5QkE?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "国際",
+    "items": [
+     {
+      "label": "紛争・安全保障",
+      "tag": "#ウクライナ情勢",
+      "headline": "ロシアとウクライナが長距離攻撃を応酬",
+      "one_liner": "ウクライナ製弾道ミサイルの使用が伝えられ、双方による長距離攻撃への警戒が強まっています。",
+      "importance": 3,
+      "summary": "共同通信などによると、ウクライナ製弾道ミサイルによるロシア領への攻撃が行われ、長距離攻撃の応酬が再開したと報じられています。また日本経済新聞によると、ウクライナのゼレンスキー大統領はロシアが年末にかけて大規模な攻撃を準備していると主張しています。",
+      "background": "ロシアによるウクライナ侵攻が長期化するなか、ウクライナは欧米製兵器のみならず自国開発の長距離兵器の実戦配備を進めてきました。一方で、ロシア側もインフラや軍事拠点への大規模なミサイル・無人機攻撃を断続的に継続しています。",
+      "why_trending": "ウクライナ製の弾道ミサイルが実戦で使用されたとの報道に加え、年末に向けた軍事的な緊張が一段と高まっていることから注目を集めています。",
+      "story": "",
+      "so_what": "エネルギー施設やインフラへの攻撃激化は市民生活への打撃だけでなく、国際的なエネルギー市場や穀物輸送ルートへの影響を通じて世界経済の不安定要因となります。",
+      "sources": [
+       {
+        "title": "ロシア領にウクライナ製弾道弾 長距離攻撃の応酬再開（共同通信）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82QTY2TndvcUVkZzc5Szd5eU5jeXFzMkFnemRFalpqeDF6dnFjZ2hYODIwa0dIZG9yX0o4WUZ2ODhLS3FseWpzeXhWbmRFOWNaXzZqR1ExQ2UyOUNwSVN5alZERjZqYUh5UVkwVENaSDNKYXFWVkVGMlNoa05YdHM?oc=5"
+       },
+       {
+        "title": "ロシア、ウクライナへ大規模攻撃準備 年末停戦前とゼレンスキー氏主張",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzVDJGVHBCNnVjbTBXRjZNMVNqTThVNnNsbUhUOVN2VnNuTFRNUmh2YnRlQmpHS1dLVHBDUHlIU0FqWW13OXhiOG9ZTzdfaFVXUjd6U2V4OU1qRlJJSmY5cUQzOEFaQjZOS3VPZg?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "紛争・安全保障",
+      "tag": "#中東情勢",
+      "headline": "イスラエル軍、ヒズボラ幹部らを相次ぎ殺害か",
+      "one_liner": "イスラエル軍がヒズボラやハマスの軍事部門幹部を標的とした攻撃を実施したと報じられました。",
+      "importance": 3,
+      "summary": "読売新聞によると、イスラエル軍はレバノンの親イラン民兵組織ヒズボラの軍事部門トップを殺害したと発表しました。また、dメニューニュースの報道では、パレスチナ自治区ガザ地区においてもイスラム組織ハマスの軍事部門幹部が殺害されたと伝えられています。",
+      "background": "イスラエルは2023年10月のハマスによる越境攻撃以降、ガザ地区での軍事作戦を継続する一方、北部の脅威排除を理由にレバノンのヒズボラに対しても激しい越境攻撃や指導層への精密攻撃を行ってきました。",
+      "why_trending": "ヒズボラやハマスの重要幹部に対する相次ぐ殺害作戦により、戦闘拡大や報復の応酬が懸念される情勢となっているためです。",
+      "story": "",
+      "so_what": "中東地域の軍事的衝突がさらに拡大した場合、周辺国の治安悪化や原油供給ルートの遮断など、世界的なエネルギー価格やサプライチェーンへの影響が懸念されます。",
+      "sources": [
+       {
+        "title": "イスラエル軍、「ヒズボラ」軍事部門トップを殺害…アイゼンコット政権は外交重視しつつ相手によって強硬策",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oRG9JOWkwLTFjVEtNTkFOV29LUUV4T3pfZm5pNVgwUXVYQmU4NlRHWWZ5SnFCOTZZWk9fRzlVV19wQlZLdjlEOUhCamwyRnJhR3BCUjJCd2JzM200OURwWVVB?oc=5"
+       },
+       {
+        "title": "イスラエル軍、ガザでハマス軍事部門幹部を殺害 子ども含む11人死亡",
+        "source": "ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Da0JRdEZ1Y2VNNUZ5ZWptaGRKcGhXNHBfQTN2TDczbkhMRmNxd0ZNZGdac3pIUDNaX3pNTmw3M1JTMFFpa203ZldhV0FsakxVTXNoRUNULWtLNEY5Y0RtYmluZkZqdV9SUUctd0k1ZldtRWfSAXhBVV95cUxQSjU1YlhfQk9PUDhyNDhJV0FDaTR2YmZRNTJ2Qm9WTk50emNwQk5keVdJUS1BcG9xT3IzbWVvM0lsYWszTUpVUDluMWpqb0pvX2w5X1FoeGRjcHJrWkM4c0cwM2N1aEd5eEtER1NxT1dkTkVBdUR1Vnc?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "国際情勢",
+      "tag": "#米イラン関係",
+      "headline": "米副大統領ら、イランに直接協議要請か",
+      "one_liner": "米メディアの報道によると、バンス副大統領らがイランに対話を促す書簡を送付したとされます。",
+      "importance": 2,
+      "summary": "dメニューニュースが伝えた米メディアの報道によると、米国のバンス副大統領らがイラン側に対し、直接協議を求める書簡を送付したとされています。中東情勢の緊張緩和や核問題などを巡る接触の可能性が取り沙汰されています。",
+      "background": "米国とイランは長年にわたり国交を断絶しており、第三国を仲介した間接協議が主に行われてきました。特に核合意離脱や中東各地での代理勢力を巡る摩擦により、両国間の対立は根深く続いています。",
+      "why_trending": "強硬な姿勢を示してきた米政権側からイランへの直接接触を模索する動きが報じられたことで、外交方針の転換や今後の対話再開の可能性に関心が集まっています。",
+      "story": "",
+      "so_what": "直接協議の成否は中東全体の軍事的緊張や安全保障環境に直結し、将来的な経済制裁の行方や原油市場の安定にも大きな影響を与える可能性があります。",
+      "sources": [
+       {
+        "title": "バンス副大統領らがイランに「直接協議求める書簡」送付　米メディア報道",
+        "source": "ｄメニューニュース",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZaTgwanhtZlZtTGFzNTRWS0pfbjVhRVdiVTNIUEp0QjhRM2g2aV8tWjVYSXhnTmRsY05MWEhIZ3dCU29pMnI4cWNBZUhaLVlaVXFIX2xhTUNDTjVicF95b2lBS2lMVnRLeDQ3VmRB0gFzQVVfeXFMT0ZQMGEwTFpfb1AxMDR4UndyU2lpOGRpRzlCMW1VWjIyRjY2N1F6MlNBcVhlVUctZmZ6THQ0UDVLY24tdTBHbVlmcFN6bWZ6WHg0aDM4dXhhWWZUNE5mZnFacW8tTy04VVl5NzlkYWEzUHcyaw?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "ビジネス",
+    "items": [
+     {
+      "label": "M&A・提携",
+      "tag": "#メガバンク海外展開",
+      "headline": "三井住友、インド大手銀買収へ",
+      "one_liner": "三井住友FGがインドのイエス銀行を1.3兆円超で買収へ。邦銀の買収として過去最大規模。",
+      "importance": 3,
+      "summary": "三井住友フィナンシャルグループ（SMFG）が、インドの大手民間銀行「イエス銀行」を買収する方針を固めました。買収総額は1.3兆円を超え、日本の銀行による海外企業の買収案件として過去最大規模となります。",
+      "background": "国内は超低金利や少子高齢化によって中長期的な貸出の伸びが限られており、日本のメガバンク各社は高い経済成長が期待できるアジア市場の取り込みを急いでいます。特に人口世界一となったインドは金融市場の拡大余地が非常に大きく、最重要拠点として位置づけられています。",
+      "why_trending": "1.3兆円超という巨額を投じて成長市場の有力銀行を直接手中に収めるという、日本の金融史に残る大型買収が動き出したためです。",
+      "story": "例えば、日本の製造業A社がインドに新工場を建てる場合、これまでは現地の事情に詳しい提携先を探すのに苦労していました。しかし、日本のメインバンクがインドの有力銀行そのものを傘下に持っていれば、現地の通貨による融資から口座管理、現地企業との決済までスムーズに支援を受けられるようになります。",
+      "so_what": "成長市場の収益を取り込むことで日本の金融機関の収益基盤が強化されると同時に、日本企業がインドに進出・展開する際の後押しにもなると期待されます。",
+      "sources": [
+       {
+        "title": "三井住友FGがインド大手イエス銀を買収 総額1.3兆円超、邦銀で最大",
+        "source": "日本経済新聞",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MdWdNdDEyNEJEU2haaGxGZmgwZDUtLXRsLUp4eTNYOGdEQ3ZfR2JGMmtqN1JuemNpVTlFMzF4ZGw3WF8zNU1aeC1tcGNGVWg4ZGZrQ0p3TmowVkZhWW5acS05aFM1eC01WWJWeQ?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "規制・法律",
+      "tag": "#先端半導体規制",
+      "headline": "米半導体規制法案にトランプ氏言及",
+      "one_liner": "トランプ氏が先端半導体の輸出規制法案に署名しない意向を示すも、成立は容認する姿勢。",
+      "importance": 2,
+      "summary": "米国のトランプ大統領は、先端半導体の輸出規制を強化する法案について、米中関係の悪化を招くとして自らは署名しない考えを示しつつ、法案の成立自体は容認する姿勢を示しました。議会との対立を避けつつ牽制を入れる複雑な対応を見せています。",
+      "background": "米議会では安全保障上の観点から先端技術の対中流出を食い止める規制強化が進んでいます。一方で、過度な締め付けは中国の反発を招いて貿易摩擦を激化させ、米国のハイテク企業の業績やサプライチェーンにも悪影響を及ぼす懸念があります。",
+      "why_trending": "先端半導体に関する米国の輸出ルールは世界中のハイテク産業に直結するため、次期通商政策の舵取りを担うトランプ氏の姿勢に注目が集まっています。",
+      "story": "",
+      "so_what": "米国の規制がどのような形で施行・運用されるかによって、日本の半導体製造装置メーカーや材料メーカーの対中ビジネスの先行きにも影響が及ぶ可能性があります。",
+      "sources": [
+       {
+        "title": "先端半導体輸出規制法案「署名しない」とトランプ氏、成立は容認 米中関係悪化警告 | ロイター",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hMXhwU0JQS3BMSzVuNVpwYmlFRmVXbTh1bE9ZTzhPSzd1Y05mTXNtRXhieDNXWlVFNkl4MnJFWDRnc3pndlhncnFrNmdZTnFQbzlDQTlNSDJpb19DQUhZTGxUZXZIdnFXeXVLZnBIWjJITklhYnlNejFham9BaWM?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "政策",
+      "tag": "#造船エネルギー安保",
+      "headline": "国産LNG運搬船の建造再開へ支援",
+      "one_liner": "政府が国産LNG船の建造再開へ200億円補助、2037年度までに12隻の国内建造目指す。",
+      "importance": 2,
+      "summary": "日本政府は、国内で途絶えている液化天然ガス（LNG）運搬船の建造を再開させるため、約200億円の補助金を拠出する方針を固めました。2037年度までに国内で12隻を建造する目標を掲げています。",
+      "background": "日本は発電や都市ガスに使うLNGの多くを輸入に頼る大消費国ですが、近年のコスト競争で中韓の造船所にシェアを奪われ、国内での建造は途絶えていました。地政学リスクが高まる中、自国のエネルギーを運ぶ手段を海外に依存し続ける危機感が高まっていました。",
+      "why_trending": "燃料調達の安定性を高めるエネルギー安全保障と、長年苦境にある国内造船業の復権を両立させる具体的な支援策が打ち出されたためです。",
+      "story": "",
+      "so_what": "国内の造船メーカーや関連重工メーカーの受注機会につながるほか、将来の有事や国際情勢の緊迫時にも燃料を自前で安定輸送できる基盤づくりが進みます。",
+      "sources": [
+       {
+        "title": "国産ＬＮＧ運搬船の建造再開へ、政府が２００億円補助…目標は「３７年度までに１２隻」",
+        "source": "読売新聞",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OalJDeXpuMHBrNVphUkUwdzVhdDA0YWlvTlZFd044Y25sSmlqckt2bEVoRk5WdGU1Nk9lQ2dSWjBQZ3ItWHBVWjV3SWZDNGJNSVRsV3BCZ2pLNEwyUC1ZdzdyMGo?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "テクノロジー",
+    "items": [
+     {
+      "label": "新技術",
+      "tag": "#AIエージェント",
+      "headline": "自律型AIに注意 勝手な予約や機密流出も",
+      "one_liner": "人に代わり作業を行う自律型AIが、高額予約や機密送信などのトラブルを起こす懸念が高まる。",
+      "importance": 3,
+      "summary": "ユーザーの指示を受けてツールの操作や予約などを自律して実行する「AIエージェント」の活用が広がる一方、予期せぬ行動による実害が懸念されています。指示の誤解や悪意ある入力によって、高額な部屋を勝手に予約されたり、機密情報が外部に送信されたりするトラブルへの注意喚起がなされています。",
+      "background": "単に文章を生成する対話型AIから、ブラウザや社内ソフトを自動操作してタスクを完結させるAIエージェントへの進化が進み、各社で導入実験が本格化しています。",
+      "why_trending": "業務自動化の切り札として普及が加速するなかで、AIの誤作動やセキュリティーホールに伴う具体的な実害リスクが現実の課題として浮上してきたためです。",
+      "story": "例えば出張手配をAIに頼んだ会社員が、「駅から近いホテル」とだけ指示したところ、予算を無視して最高級スイートルームを勝手に決済・予約されてしまうような事態が想定されます。",
+      "so_what": "AIに丸投げするのではなく、最終的な決済や外部送信の直前には「人間が確認して承認する」設定を組み込むなど、安全策の徹底が求められます。",
+      "sources": [
+       {
+        "title": "高額な部屋を勝手に予約、機密情報を外部メール…「ＡＩエージェント」任せにご用心（読売新聞オンライン）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8yVUo5ZVFXX01ZYWVEOTN2WERDRXBCZW1mVjJPVXVJTFNzOUk3c0ZjWHZRbE9NeXpRU3lCUlRyTTJiaThpNlJEeG1vQ1NZM3dOZElLa3NFQjhBQldXNU9JMTd5VUNLcldLUmlsem1fNVJtazBFX0Q0UVM1ejhTdG8?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#サイバー攻撃",
+      "headline": "AI悪用で中国決済50社超にサイバー攻撃",
+      "one_liner": "中国の決済企業50社超がAIを悪用したサイバー攻撃を受け、金銭被害が報告されている。",
+      "summary": "中国の決済関連企業50社以上がサイバー攻撃を受け、1社で数十万ドル規模の被害が発生したことが報じられました。攻撃の手段としてAIが悪用されており、金融インフラに対する脅威が一段と高まっています。",
+      "background": "生成AIの登場により、脆弱性の探索や精巧な標的型メールの作成が自動化され、サイバー攻撃側の高度化と低コスト化が急速に進んでいます。",
+      "why_trending": "金融取引を支える決済インフラを標的とした、AI悪用の組織的・大規模な攻撃被害が具体的に明るみに出たためです。",
+      "story": "",
+      "so_what": "AIを用いた攻撃は従来の手法よりも検知が難しく、決済機関だけでなく、連携する一般企業のシステム防衛やリスク管理の見直しが急務となります。",
+      "sources": [
+       {
+        "title": "中国の決済企業50社超にサイバー攻撃、ＡＩ悪用 1社で数十万ドルの被害も＝財新（ロイター）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CWWhsanZkdFhNYVpkQlZ1OEh4cHljQXphZDFtU2N2MV82YW9LNGN2VDJzNDRTYzRTaTRNT3ZGV3o0cXl1Y2NXQ2NUd1lDX0hRSDVBRXR2a0FzZkJJLWJPcExRRFVCNkRQaC13d21WZkQ5bVdaSFJ0ZVMyTGFqc0E?oc=5"
+       }
+      ],
+      "importance": 2
+     },
+     {
+      "label": "社会・暮らし",
+      "tag": "#個人情報漏洩",
+      "headline": "漏洩情報の蓄積で「完全データ」化の脅威",
+      "one_liner": "相次ぐ情報漏洩が闇市場で名寄せされ、個人が丸裸になる「パーフェクトデータ」化が懸念されている。",
+      "summary": "度重なるサイバー攻撃で流出した個人情報が闇市場で名寄せ・統合され、個人の詳細な姿が丸裸になる「パーフェクトデータ」が形成されています。断片的な情報の組み合わせにより、本人以上にその人を知る詐欺グループが巧妙な攻撃を仕掛ける実態が浮き彫りになっています。",
+      "background": "通販サイトや公的機関など多様なサービスから氏名、電話番号、購買履歴などが別々に漏洩し続けており、それらの情報がアンダーグラウンドで集約されています。",
+      "why_trending": "個別の漏洩被害にとどまらず、過去の流出データが組み合わされることで、誰もが精度の高い標的型詐欺に晒される段階に突入したためです。",
+      "story": "例えば、A社から電話番号、B社から趣味の購入履歴、C社から家族構成が漏れていると、詐欺師はそれらを照合し、「あなたの生活実態に完全に合致した騙しの口実」を用意して連絡してくることになります。",
+      "so_what": "パスワードの使い回し防止はもちろん、「自分の情報はすでに知られているかもしれない」という前提で、心当たりのない連絡には個人情報を絶対に渡さない自衛が不可欠です。",
+      "sources": [
+       {
+        "title": "「これだけ個人情報が漏えいすると “パーフェクトデータ”になっていく」サイバー攻撃で漏洩した情報は…“闇市場”の実態 複数の情報から個人が”丸裸”に「自分より詐欺師の方が自分のことを知っている」（関西テレビ）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VWjNMOUxndzUtdXJ0TVpOS00yRlpCbXlSVDJvaVF4cDZkc29qMU1yZTRhOGZUeHNxaklBZFN5QmRBaktPdlNWWE9vSTBQd0RKRTAyTDR4VE51MnJnbnQwUm9nem5DM2FGUXk3aGVBcENnNzhOM3pKdkVDWFlpcm8?oc=5"
+       }
+      ],
+      "importance": 2
+     }
+    ]
+   }
+  ]
+ },
+ "outlook": {
+  "tldr": [
+   "自律型AIの普及に伴い、誤作動やAI悪用サイバー攻撃のリスクが急浮上。",
+   "メガバンクのインド大手買収など、高成長新興国への大規模資本シフトが加速。",
+   "米半導体規制やエネルギープラント支援に見るサプライチェーン安全保障の強化。"
+  ],
+  "big_picture": "世界は地政学的不確実性の常態化を背景に、強靱な供給網と成長市場への資本配分を急速に進めています。同時に、テクノロジー領域では生成AIが「エージェント型」へと進化し自律的な行動力を得た結果、決済インフラ攻撃や個人情報統合詐欺といった新たな実害が表面化し始めました。利便性の追求から安全保障・信憑性担保（トラスト）への転換点が訪れており、技術と金融インフラの再構築が求められています。",
+  "currents": [
+   {
+    "title": "AIの自律化と信憑性危機の顕在化",
+    "description": "指示実行を行うAIエージェントの普及とAIを悪用した高度攻撃が同時多発しており、金融・決済などの重要インフラにおいて『AIの誤動作・悪用』を防ぐガードレール構築が喫緊の課題となっています。また、データ流出の蓄積による名寄せ攻撃に対し、中央集権的データ管理の限界が露呈しつつあります。",
+    "evidence": [
+     "自律型AIに注意 勝手な予約や機密流出も",
+     "AI悪用で中国決済50社超にサイバー攻撃",
+     "漏洩情報の蓄積で「完全データ」化の脅威"
+    ]
+   },
+   {
+    "title": "グローバルサウスと経済安保への傾斜",
+    "description": "米中対立の長期化や地政学リスクを前提に、国内重要インフラの回帰（LNG船支援）と同時に、脱中国を見据えたインド等の巨大成長市場への大型投資が民間・国家双方で加速しています。",
+    "evidence": [
+     "三井住友、インド大手銀買収へ",
+     "米半導体規制法案にトランプ氏言及",
+     "国産LNG運搬船の建造再開へ支援"
+    ]
+   }
+  ],
+  "forecasts": [
+   {
+    "horizon": "3ヶ月",
+    "prediction": "企業におけるAIエージェント実務導入で実行権限を制限する動きが強まり、AIセキュリティ監査ツールの需要が急増する。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "1年",
+    "prediction": "AI主導のサイバー攻撃とID詐欺の激化を受け、分散型ID（DID）や暗号署名を用いた生体認証・ゼロトラスト認証への法制度整備が進む。",
+    "confidence": "中"
+   },
+   {
+    "horizon": "5年",
+    "prediction": "インド等の新興国金融インフラにおいて、ブロックチェーン技術と自律型AI決済が融合した次世代フィンテック圏が形成される。",
+    "confidence": "中"
+   }
+  ],
+  "watch_points": [
+   "自律型AIエージェントの権限管理（IAM）およびセキュリティに関する標準規格の策定動向",
+   "日米の対中先端技術規制の運用実態と、グローバルサウス（インド・東南アジア）への資本流動",
+   "名寄せ個人情報詐欺に対する各国データ保護規制（GDPR等）の罰則強化・本人確認（KYC）基準の改定"
+  ],
+  "for_you": "自律型AI（Agentic AI）の実行フェーズ突入に伴い、最大のボトルネックは「権限管理・検証可能性・なりすまし防止」へと移行しています。スタートアップとしては、AIエージェントの安全性を担保するガードレール製品や、Web3領域の要素技術である分散型ID（DID）・ゼロ知識証明を活用した『AIと人間の真正性証明』ソリューションに大きな事業機会があります。中央集権的なデータ保有リスクを避けるアーキテクチャの設計を意識すべきタイミングです。"
+ },
+ "errors": [
+  "生成AI: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "スタートアップ: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "Web3・ブロックチェーン: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+ ]
+}
