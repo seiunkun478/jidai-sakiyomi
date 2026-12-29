@@ -1,0 +1,282 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T12:35+09:00",
+ "model": "gemini/gemini-flash-latest",
+ "sections": {
+  "interests": [
+   {
+    "topic": "生成AI",
+    "items": [
+     {
+      "label": "政策",
+      "tag": "#教育現場のAI利用",
+      "headline": "学校での生成AI利用、個人情報入力の禁止を文科省が指針案に明記",
+      "one_liner": "文部科学省が学校向け指針案で、教職員に個人情報をAIへ入力しないよう求めたことが判明。",
+      "importance": 3,
+      "summary": "文部科学省がまとめた学校向け指針案で、教職員に対し無料版などの約款型生成AIに児童・生徒の個人情報を入力しないよう求める方針が示されました。業務効率化のために教員がAIを使う動きが広がる一方、情報漏洩や規約違反のリスクを防ぐ狙いがあります。教育現場における安全なAI運用の基準作りが進んでいます。",
+      "background": "教員の働き方改革の一環として、授業準備や校務に生成AIを活用する動きが急速に広がっています。しかし、無料プランなどの一般的な生成AIは入力データがAIの学習に使われる規約（約款）になっていることが多く、成績や個人情報が外部に漏れる危険性が懸念されていました。",
+      "why_trending": "文部科学省がガイドラインの改定・策定作業を進める中で、教職員の不用意なデータ入力を具体的に禁じる指針案が明らかになり、教育関係者の注目を集めています。",
+      "story": "例えば公立小学校の教員が、テストの講評コメントを作るために児童の名前や過去の成績をそのまま無料のAIチャットツールに入力してしまうと、その情報がAIの学習データとして蓄積され、意図せぬ形で他人に漏洩するリスクが生じます。今回の指針案は、そうした「悪気のない情報漏洩」を組織的に防ぐためのルールです。",
+      "so_what": "学校現場でのAI活用は「便利なら何でも使ってよい」段階から、セキュリティが確保された法人契約サービスに限定するなどの統制段階へ移行します。子どもを持つ保護者にとっても、学校側の情報管理体制への安心感につながる動きです。",
+      "sources": [
+       {
+        "title": "約款型生成AIに個人情報を入力しないよう教職員に求める 文科省の学校向け指針案",
+        "source": "Tokyo Brief",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdWNLa3IwTDRVS2hSRWw5Tk9SZmxWdHNCSFB2dlpYdmktQVJiUU1MdFptRUpsdjkzbXZZWHpQOXFlQllGTXk0S0taR0hzSnRuWDRhX0RxUmNqNWcyUnNBenBmc0JNbWtXNVRFbW1nLTFob19aaUd0X3Myd09iczh6RU5XeEQtQVE?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "新製品",
+      "tag": "#アドビAI設定",
+      "headline": "Adobe、画像編集ソフトで「生成AI機能の一括オフ」設定を追加",
+      "one_liner": "PhotoshopとLightroomに生成AI機能群を一括で無効化できる設定が追加された。",
+      "importance": 2,
+      "summary": "米Adobeが、画像編集ソフト「Photoshop」や「Lightroom」において、生成AI関連機能をまとめて無効化できる新設定を追加しました。生成AI機能の積極的な追加を進めてきた同社ですが、ユーザー自身がAIを使わない環境を選択できるよう配慮した形です。不要な機能の非表示や誤操作の防止につながります。",
+      "background": "Adobeは自社開発の生成AI「Firefly」を主要ソフトに統合し、画像の継ぎ足しや不要物消去などを強力にサポートしてきました。一方で、純粋な手作業での編集を重視するクリエイターや、業務規定によりAI生成機能の利用が制限されているプロの間では、機能をオフにしたいという要望が根強くありました。",
+      "why_trending": "生成AIの自動統合が進む中、あえて「AIをオフにする自由」を公式設定としてユーザーに提供した点が、クリエイターコミュニティを中心に話題となっています。",
+      "story": "",
+      "so_what": "AI機能が勝手に動作したり誤って使ったりするリスクを避けたい現場やプロにとって、作業環境を厳格にコントロールできるようになります。AIは「使わされる」ものではなく「選択して使う」段階に入ったことを示しています。",
+      "sources": [
+       {
+        "title": "PhotoshopとLightroomに生成AI機能を一括で無効にする設定をAdobeが追加",
+        "source": "株式会社マイナビ",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xOXpGMWI3b0pvUGhsWnVnRHNDdTYwY3FOOXVKVjQ3Tm1SeEtOOE5zMWhMVWplZV9kYUtzMTdiVzNlVVJjLVhJdjRWLVdMMVBPVzllUEg1WUY5XzFQNjZV?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "市場動向",
+      "tag": "#生成AI利用実態",
+      "headline": "私用での生成AI有料プラン利用は7.7％、若年男性では2割超に",
+      "one_liner": "ドコモの調査で私的な生成AI有料版の利用率は約8％、20代男性では2割を超えることが判明。",
+      "importance": 2,
+      "summary": "NTTドコモ・モバイル社会研究所の調査によると、プライベートで生成AIの有料版を利用している人の割合は全体で7.7％にとどまりました。一方で年代別にみると20代男性では2割を超えており、若年層を中心に日常的な自己投資や趣味、学習ツールとして課金する層が着実に育っています。",
+      "background": "ChatGPTをはじめとする主要な生成AIサービスは、最新モデルの利用や高速レスポンス、専用機能の解放などを有料プラン（月額20〜30ドル程度）として提供しています。企業導入だけでなく、個人が身銭を切って活用するケースがどれほどあるのかに関心が集まっていました。",
+      "why_trending": "生成AIの普及フェーズが「無料でお試し」から「有料でも使い続ける人が定着するか」へと移る中、一般個人の課金実態を示す定量データとして注目されています。",
+      "story": "",
+      "so_what": "全体としてはまだ少数派ですが、若い世代では月数千円を払ってでもAIを生活や学習のパートナーにする人が増えています。世代間でのAI活用スキルの二極化が今後さらに進む可能性があります。",
+      "sources": [
+       {
+        "title": "生成AIの有料版をプライベートで使う人の割合は？ ドコモ調査",
+        "source": "CNET Japan",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sZFIyTmhaT0d1YkNPTzBrNjJCOGhLbVBmdXVwSVVwcHY2Yll1VF90RVNjb0Uya1R0c0txdkdITzh1cXJSU3AtZmRYZERfNzVxeUE?oc=5"
+       },
+       {
+        "title": "生成AIの有料版を私用で使う人は7.7％、20代男性では2割超 ドコモ調査",
+        "source": "ケータイ Watch",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE01blFtLWMxUE1KZlZIVWs4NEhmU3F6RVRwQTJIVlZoSHprWUJxRVVJMGJXekxEU25PU2M1ZjBuRzFrdlNpX3FUYjcwNkxsSjZyOHhHMWFrZjRVYUFKMjBjWlVfQjV4bWc?oc=5"
+       },
+       {
+        "title": "プライベートで生成AIの有料版を使う人は全体の7.7％、男性20代では2割超 NTTドコモ モバイル社会研究所調査",
+        "source": "株式会社インプレス",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56RW85bGhUXzdxb1pydjNtQkQwX3lvQkR1TXgzM3RmdG0xYWtuUng2NjZRSm9jVkNVSjdSQVdhdVJ6T3hySWw3Tk16RVQzS3F1MjdqWGxuRGkyZlhXNE9LalpxNA?oc=5"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "topic": "スタートアップ",
+    "items": []
+   },
+   {
+    "topic": "Web3・ブロックチェーン",
+    "items": [
+     {
+      "label": "市場動向",
+      "tag": "#暗号資産デリバティブ",
+      "headline": "公的な暗号資産先物取引へ検討開始",
+      "one_liner": "東京金融取引所など3社が、暗号資産デリバティブ市場の開設に向けた共同検討を始めた。",
+      "importance": 3,
+      "summary": "東京金融取引所を含む3社が、暗号資産のデリバティブ（金融派生商品）市場の創設に向けた検討を開始しました。公的な取引所インフラを背景に、機関投資家や個人が参入しやすい環境整備を目指します。実現すれば日本の暗号資産市場の成熟に向けた大きな節目となります。",
+      "background": "これまで日本国内における暗号資産取引は現物取引が中心で、先物などのデリバティブ取引は参入障壁や規制の厳しさから限定的でした。一方で海外市場ではビットコインETFや先物市場が整備され、大手機関投資家の参入が進んでいました。",
+      "why_trending": "東京金融取引所という公的な性格を持つ金融インフラの運営主体がデリバティブ市場の共同検討に乗り出したことで、国内における暗号資産の制度化・資産運用の多様化が一気に加速する兆しとして注目されています。",
+      "story": "例えば機関投資家A社の運用担当者の場合、現物のビットコインを直接保有するにはセキュリティや会計管理のハードルが高いものの、公的取引所で扱われるデリバティブ商品であれば、既存の株や債券と同じ枠組みでリスク管理や運用が行いやすくなります。",
+      "so_what": "制度化されたデリバティブ市場が整えば、将来的に国内の機関投資家マネーが本格的に流入し、暗号資産市場全体の安定性や流動性が高まる可能性があります。",
+      "sources": [
+       {
+        "title": "東京金融取引所など3社、暗号資産デリバティブ市場を共同検討",
+        "source": "Plus Web3",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83RWZhNkNyZ3ZDSmFqbV9uS0JTdk9jSVdaLVRQbk1Qd29IaWt4YTVtMlBZdUt6V0pMd2x0QzF2RUkwaVVBQldPMEt3Z1M2WmJNSFBpZHRIQjhMMVlweTRV?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "政策",
+      "tag": "#資産トークン化",
+      "headline": "自民党、金融資産のデジタル化を提言",
+      "one_liner": "自民党が金融資産のトークン化を提言し、Web3技術の社会実装に向けた動きが活発化している。",
+      "importance": 2,
+      "summary": "自民党が金融資産のトークン化に関する政策提言を行い、Web3技術を用いた資産運用の効率化を後押ししています。民間でもポイントサービスとステーブルコイン等の交換が導入されるなど、実用化の動きが拡大しています。国と企業が一体となってデジタル経済圏の拡大を推進しています。",
+      "background": "トークン化（RWA：現実資産のデジタル証券化など）は、不動産や国債などの流動性を高め、少額から投資可能にする技術として世界中で注目されています。日本でも自民党のWeb3プロジェクトチームなどを通じて制度緩和や活用策の議論が続いてきました。",
+      "why_trending": "政権与党による明確な提言が出されたことで、金融機関や事業会社がブロックチェーン技術を活用した新サービスを展開しやすい環境が整いつつあるためです。",
+      "story": "",
+      "so_what": "普段貯めているポイントがステーブルコインに交換できるようになるなど、ブロックチェーン技術が投機目的だけでなく、私たちの身近な金融サービスに溶け込みやすくなります。",
+      "sources": [
+       {
+        "title": "Web3最新ニュースまとめ｜自民党が金融資産のトークン化を提言、アプラスポイントの交換賞品に「JPYSC」追加【2026/12/18-12/24】",
+        "source": "Plus Web3",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95ajl0eEt0UTY0VG5ZTUE3QjhZUVdscF9nRjJnOUFuVGlidkwtUy1LbmF6MW05Z0lISTZ1amxKcE1xT3ZwNGNuVzFwQXhHdzlJWjdIZXNqdVo0OWdPQXgw?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "新製品",
+      "tag": "#通信とWeb3",
+      "headline": "格安SIMにブロックチェーン活用へ",
+      "one_liner": "格安SIMとブロックチェーンを掛け合わせた新しい通信料金プランの登場が明らかになった。",
+      "importance": 2,
+      "summary": "格安SIMの通信サービスにブロックチェーン技術を組み合わせた新たな料金プランが登場することが報じられました。利用状況に応じたトークン付与や分散型データ管理など、新たな価値提供を模索する取り組みとみられます。通信という生活インフラへのWeb3導入事例として関心を集めています。",
+      "background": "格安SIM（MVNO）業界は価格競争が激しく、各社はポイント還元や独自サービスによる差別化を模索しています。一方、Web3業界でも利用者の裾野を広げるため、日常的に使うインフラサービスとの連携が課題となっていました。",
+      "why_trending": "スマホの通信回線という誰もが日常的に使うサービスにブロックチェーンが組み合わされることで、Web3のマスアダプション（一般層への普及）が進む具体例として注目されています。",
+      "story": "",
+      "so_what": "スマホを使うだけでトークンが貯まったり、通信枠を柔軟に管理できるなど、月々の携帯料金支払いが新しいデジタル資産体験につながる可能性があります。",
+      "sources": [
+       {
+        "title": "格安SIMにブロックチェーンを組み合わせた通信料金プランが登場へ",
+        "source": "매일경제",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Ec2NWRGVUeEd0SUVHdUc5Qy1FN01ja2VHLW5fOUtJYTBmYjlYMkpWLXRfWEZfeVVjRXdncTR1YlJvNk0xcmI2X1o0VQ?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "general": [
+   {
+    "topic": "国内",
+    "items": []
+   },
+   {
+    "topic": "国際",
+    "items": []
+   },
+   {
+    "topic": "ビジネス",
+    "items": []
+   },
+   {
+    "topic": "テクノロジー",
+    "items": [
+     {
+      "label": "市場動向",
+      "tag": "#Claude",
+      "headline": "生成AI大手アンソロピックの方針転換に研究者反発",
+      "one_liner": "AIモデル「Claude」を巡る方針転換に対し、研究者から批判やボイコットの声が上がっている。",
+      "importance": 3,
+      "summary": "高性能な対話型AI「Claude」を提供する米アンソロピック社がサービスや規約の方針転換を行い、AI研究コミュニティから強い反発を受けています。一部の研究者の間ではサービスの利用停止や他社製品への移行を呼びかけるボイコットの動きも出ています。オープンで倫理的な姿勢を掲げてきた同社の変化に、開発者や学界から失望と警戒感が広がっています。",
+      "background": "アンソロピックは、OpenAIの元幹部らが安全で制御可能なAI開発を目指して設立した新興企業です。開発した「Claude」は高い論理的思考力と丁寧な回答精度で、特に技術者や研究者の間で絶大な支持を集めてきました。",
+      "why_trending": "商業化を推し進める過程でのルール変更や機能制限などの方針転換が、これまで同社を支持してきたAI研究者の反発を招き、SNSを中心にボイコット運動へと発展しているためです。",
+      "story": "",
+      "so_what": "AI業界で「安全性とオープンさ」を売りに支持を集めた企業でも、巨大資本の競争下で商業主義へと舵を切らざるを得ない現実を示しています。開発者や企業が依存するAIプラットフォームを再考する契機になる可能性があります。",
+      "sources": [
+       {
+        "title": "「さらば、Claude」…アンソロピックの方針転換にAI研究者が猛反発、ボイコットの動きも（海外）（BUSINESS INSIDER JAPAN）",
+        "source": "Yahoo!ニュース",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqTXN1SzNCUDhENXhBNGNoLWwyMlU3dHYwMVNBX3JHUHpvdEVjMnZYbjhXNThCZlZFWnNINW1KWE1CaThkUlBmMWl0WVJ5ajMyMktZSVZwekpHV0FnNzJjZlB4WUdZVHBjU2pMZ0VDbHk5SHNNTHRQV0RXdUF5MGs?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "事件・事故",
+      "tag": "#カード不正利用",
+      "headline": "盗難カードをスマホ登録　認証コード狙う詐欺急増",
+      "one_liner": "盗んだカードをスマホ決済に登録するため、一時認証コードを騙し取る手口が闇サイトで急増中。",
+      "importance": 2,
+      "summary": "盗み取ったクレジットカード情報をApple Payなどのスマホ決済に不正登録する手口が急増しています。登録時にカード会社から本人へ送られる「ワンタイムコード（ワンタイムパスワード）」を騙し取る手口に関する議論が、ダークウェブ（闇サイト）上でこの1年に約3倍に膨らんでいます。一度スマホに登録されると店舗で制限なく決済されてしまうため、カード会社が警戒を強めています。",
+      "background": "従来のカード不正利用は通販サイトでの物品購入が中心でしたが、本人認証（3Dセキュア）の強化により難しくなりました。そこで犯罪グループは、一度スマホに登録してしまえば実店舗でタッチ決済ができてしまうスマホウォレットの仕組みを悪用するようになっています。",
+      "why_trending": "ダークウェブ上で認証コードを自動で騙し取るツールやノウハウの売買が急増しており、手口の組織化・巧妙化がデータとして明らかになったためです。",
+      "story": "例えばAさんが偽の配送業者から届いたSMSに騙され、電話番号やカード情報を入力してしまったとします。その直後、Aさんのスマホにカード会社から「スマホ決済登録用のワンタイムコード」が届きます。Aさんがそれを荷物の再配達手続きだと勘違いして偽サイトに入力すると、犯行グループのスマホにAさんのカードが登録され、コンビニや家電量販店で勝手に高額決済されてしまうのです。",
+      "so_what": "「ワンタイムコード」は決済だけでなく、他人のスマホに自分のカードを丸ごと預けてしまう操作にも使われます。身に覚えのない認証コードや登録確認メールが届いたら、絶対に入力せず直ちにカード会社へ連絡する必要があります。",
+      "sources": [
+       {
+        "title": "盗まれたカードをスマホに登録､狙われるのは｢ワンタイムコード｣…ダークウェブで関連議論が1年で約3倍に",
+        "source": "東洋経済オンライン",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XRHFQTEdyWWJENllwcWl2Sm10UmxjRjZYZ1Y4YUZOMnptc0tTMVFCS1Bja0REMThpeXJaS2FSb1hQcHR3cnV6S0o4dEZVODdTNkYtNG1BVEMwMm9vU1pN?oc=5"
+       }
+      ]
+     },
+     {
+      "label": "M&A・提携",
+      "tag": "#フィジカルAI",
+      "headline": "日立とSakana AI提携　現場AIの停止リスク対策へ",
+      "one_liner": "日立がSakana AIと組み、製造やインフラの現場でAIが誤作動・停止するリスク対策を強化。",
+      "importance": 2,
+      "summary": "日立製作所は、国内発の注目AIスタートアップであるSakana AI（サカナAI）との協業を発表しました。工場や鉄道、エネルギーインフラなど実空間を制御する「フィジカルAI」において、攻撃や誤動作によってシステム全体が停止するリスクを防ぐセキュリティ戦略を共同で推進します。現場の安全性を担保しながら、生成AI技術を基幹インフラへ本格適用することを目指します。",
+      "background": "ChatGPTのような画面内のAIと異なり、ロボットや設備を直接動かす「フィジカルAI」は、一度の誤判断や停止が重大な物理的事故や莫大な経済損失につながります。このため、インフラ分野ではAI導入に対する安全基準が極めて厳しく求められています。",
+      "why_trending": "独自の高効率なAI構築手法で世界的に評価されるSakana AIと、重電・インフラ大手の日立が組み、産業現場の実運用に直結するセキュリティ防御策を打ち出したためです。",
+      "story": "",
+      "so_what": "AIの主戦場が「画面上の情報処理」から「工場や社会インフラの実制御」へと移りつつあります。万一のハッキングや誤作動を防ぐ強固な仕組みが整えば、人手不足が深刻な製造業や交通インフラの自動化が一段と加速するとみられます。",
+      "sources": [
+       {
+        "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+        "source": "ITmedia",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FZE1hVnVMU3BqS0Q4S0o0OFZKWng3VGpDdkQ4cFZMWFhpMEpTVWhVU1JDeFFPbVRlZ1JtWEI4NUp1UDhSWjJmaHQ3U2F5Z0RGeFAwWlhRZFB5azhYUklGS1VXUnh5T0ZGTGEzQS1KV0VadWx2?oc=5"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "outlook": {
+  "tldr": [
+   "AIは熱狂期を終え、ガバナンスとインフラ実装の「選別・制御」期へ突入",
+   "暗号資産・Web3は公的デリバティブや生活インフラとの融合が加速",
+   "認証詐欺の激増で既存デジタル決済の限界が露呈、信頼基盤の再構築急務"
+  ],
+  "big_picture": "前日に指摘した「利便性追求から信憑性・トラスト担保への転換」が、法制度と現場オペレーションの両面で急速に具現化しています。生成AIではAdobeの機能オフ設定や文科省の個人情報規制に見られるように『あえて使わない・統制する権利』が確立されつつあり、同時に基幹インフラへの安全適用がスタートアップ協業の主軸となりました。並行して、Web3は公的先物や格安SIM連携など既存金融・社会インフラの正規機能として制度化が進み、投機から実用経済圏への定着フェーズへ移行しています。",
+  "currents": [
+   {
+    "title": "AIの統制権と実用境界線の画定",
+    "description": "急速な普及の一方で、教育現場での個人情報入力禁止やAdobeのAI一括無効化機能の導入、Anthropicの規約変更に伴う反発など、AIの無秩序な拡大に対する『拒否権』や『統制権』をユーザー側が求める動きが顕在化しています。さらに日立とSakana AIの提携が示すように、社会インフラ現場では性能向上以上に可用性と誤動作防止が最優先課題となり、AIは実務適用に伴うリスクマネジメントの段階に入りました。",
+    "evidence": [
+     "Adobe、画像編集ソフトで「生成AI機能の一括オフ」設定を追加",
+     "学校での生成AI利用、個人情報入力の禁止を文科省が指針案に明記",
+     "日立とSakana AI提携　現場AIの停止リスク対策へ",
+     "生成AI大手アンソロピックの方針転換に研究者反発"
+    ]
+   },
+   {
+    "title": "Web3の公的インフラ化と制度統合",
+    "description": "暗号資産デリバティブ市場の創設検討や自民党による資産トークン化提言、格安SIMでのブロックチェーン活用など、Web3技術が周縁の投機的市場から公的金融および生活基盤へ不可逆的に統合され始めています。既存の決済認証詐欺が急増するなか、耐改ざん性を持つ分散型インフラへの移行圧力が官民双方で高まっています。",
+    "evidence": [
+     "公的な暗号資産先物取引へ検討開始",
+     "自民党、金融資産のデジタル化を提言",
+     "格安SIMにブロックチェーン活用へ",
+     "盗難カードをスマホ登録　認証コード狙う詐欺急増"
+    ]
+   }
+  ],
+  "forecasts": [
+   {
+    "horizon": "3ヶ月",
+    "prediction": "企業・教育機関で『AI利用ガイドライン』の再改定が相次ぎ、特定プロバイダ依存の脱却やオプトアウト機能の標準装備がB2B向けAI製品の必須要件になる。",
+    "confidence": "高"
+   },
+   {
+    "horizon": "1年",
+    "prediction": "日本の公的金融市場において暗号資産先物やセキュリティトークン（ST）の取引制度が固まり、大手金融機関や機関投資家の資金流入が本格化する。",
+    "confidence": "中"
+   },
+   {
+    "horizon": "5年",
+    "prediction": "SMS認証やOTPに基づく旧来のWeb2型ID・決済認証が詐欺急増により淘汰され、分散型ID（DID）やハードウェア隔離型セキュアチップとブロックチェーンを組み合わせた新認証規格が標準化する。",
+    "confidence": "中"
+   }
+  ],
+  "watch_points": [
+   "東京金融取引所等による暗号資産デリバティブ創設のロードマップと金融庁の規制方針",
+   "文科省ガイドライン最終確定に伴う、初等中等教育向けEdTechサービスでのデータ収集制限の影響",
+   "Sakana AIと日立が提示するフィジカルAIのセキュリティ評価フレームワークの国際標準化動向"
+  ],
+  "for_you": "生成AI領域では単なる機能追加ではなく『セキュリティ・オプトアウト・統制機能』を前提にしたプロダクト設計が不可欠です。また、Web3領域では金融資産のトークン化や通信・決済などレガシー産業の基盤刷新を狙うスタートアップに強い追い風が吹いています。技術の尖りだけでなく、公的制度への適応力とトラスト担保を組み込んだ事業モデルの構築を意識してください。"
+ },
+ "errors": [
+  "スタートアップ: gemini 呼び出し失敗: The read operation timed out",
+  "国内: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+  "国際: Client error '429 Too Many Requests' for url 'https://news.google.com/rss/headlines/section/topic/WORLD?hl=ja&gl=JP&ceid=JP:ja'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+  "ビジネス: gemini 呼び出し失敗: Server error '503 Service Unavailable' for url 'https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503"
+ ]
+}
